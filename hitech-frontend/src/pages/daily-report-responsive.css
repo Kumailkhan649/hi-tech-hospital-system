@@ -1,0 +1,406 @@
+
+@media screen {
+  .dr-page {
+    width: auto;
+    max-width: none;
+    min-width: 0;
+    font-size: 14px;
+  }
+
+.dr-page button,
+  .dr-page select,
+  .dr-page input {
+    max-width: 100%;
+  }
+
+.dr-page button:focus-visible,
+  .dr-page select:focus-visible,
+  .dr-page input:focus-visible,
+  .dr-legacy summary:focus-visible {
+    outline: 3px solid #76b5ff;
+    outline-offset: 2px;
+  }
+
+.dr-hero {
+    min-width: 0;
+    height: 136px;
+  }
+
+.dr-hero-title,
+  .dr-hero-title p,
+  .dr-hero-date {
+    min-width: 0;
+  }
+
+.dr-hero h1 {
+    font-size: clamp(26px, 2vw, 32px);
+  }
+
+.dr-hero-title p {
+    line-height: 1.45;
+  }
+
+.dr-kpis {
+    gap: 12px;
+  }
+
+.dr-kpi {
+    min-width: 0;
+    min-height: 110px;
+    height: auto;
+    padding: 14px;
+  }
+
+.dr-kpi-info {
+    min-width: 0;
+  }
+
+.dr-kpi-info > small {
+    font-size: 12px;
+  }
+
+.dr-kpi-info > strong {
+    font-size: clamp(19px, 1.7vw, 28px);
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+.dr-kpi-mint .dr-kpi-info > strong {
+    font-size: clamp(17px, 1.4vw, 24px);
+  }
+
+.dr-kpi-info > span {
+    font-size: 10px;
+    line-height: 1.4;
+  }
+
+.dr-kpi-bars {
+    opacity: .3;
+  }
+
+.dr-filters {
+    grid-template-columns: minmax(125px, .85fr) minmax(155px, 1.05fr) repeat(3, minmax(130px, 1fr)) auto 40px;
+    gap: 10px;
+  }
+
+.dr-filters select,
+  .dr-filters .dr-date-input,
+  .dr-generate,
+  .dr-refresh {
+    min-width: 0;
+    height: 42px;
+    font-size: 12px;
+  }
+
+.dr-filters select:disabled,
+  .dr-date-input:has(input:disabled) {
+    opacity: .65;
+  }
+
+.dr-generate {
+    min-width: 145px;
+    padding-inline: 14px;
+  }
+
+.dr-refresh {
+    width: 40px;
+  }
+
+.dr-charts {
+    gap: 14px;
+  }
+
+.dr-charts > .dr-card {
+    min-width: 0;
+    min-height: 290px;
+  }
+
+.dr-card {
+    min-width: 0;
+    padding: 16px;
+    border-radius: 12px;
+  }
+
+.dr-card > h2 {
+    font-size: 15px;
+    line-height: 1.4;
+  }
+
+.dr-line-chart {
+    height: 220px;
+  }
+
+.dr-line-chart svg {
+    height: 194px;
+  }
+
+.dr-donut-area {
+    min-width: 0;
+    min-height: 220px;
+    gap: 14px;
+  }
+
+.dr-donut-legend {
+    min-width: 0;
+  }
+
+.dr-donut-legend > div {
+    grid-template-columns: 10px minmax(0, 1fr) auto;
+  }
+
+.dr-bars-chart {
+    height: 218px;
+  }
+
+.dr-bar-slot > strong,
+  .dr-bar-slot > small {
+    font-size: 10px;
+  }
+
+.dr-main-grid {
+    min-width: 0;
+    grid-template-columns: minmax(0, 2.2fr) minmax(310px, .9fr);
+    gap: 14px;
+  }
+
+.dr-services-card,
+  .dr-right-stack {
+    min-width: 0;
+  }
+
+.dr-table-scroll {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+.dr-table {
+    min-width: 740px;
+  }
+
+.dr-table th,
+  .dr-table td {
+    padding: 12px 10px;
+    font-size: 12px;
+  }
+
+.dr-quick-actions button {
+    min-height: 40px;
+    line-height: 1.4;
+  }
+
+.dr-recent-list button {
+    min-height: 42px;
+  }
+
+.dr-collection-note p {
+    align-items: center;
+    margin: 0;
+    padding: 7px 0;
+  }
+
+.dr-legacy-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+.dr-api-note,
+  .dr-footnote,
+  .dr-detail-note {
+    line-height: 1.5;
+  }
+}
+
+@media screen and (max-width: 1550px) {
+  .dr-hero {
+    grid-template-columns: minmax(270px, 1.7fr) minmax(100px, .55fr) minmax(100px, .6fr) minmax(100px, .6fr) auto;
+  }
+
+.dr-hero-photo {
+    opacity: .75;
+  }
+
+.dr-kpi {
+    gap: 9px;
+    padding: 11px;
+  }
+
+.dr-kpi-icon {
+    width: 43px;
+    height: 43px;
+  }
+
+.dr-kpi-icon svg {
+    width: 21px;
+    height: 21px;
+  }
+
+.dr-filters {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(130px, auto) 42px;
+  }
+
+.dr-filters .dr-generate {
+    min-width: 0;
+  }
+
+.dr-main-grid {
+    grid-template-columns: minmax(0, 1.8fr) minmax(290px, .88fr);
+  }
+
+.dr-donut {
+    width: 134px;
+    height: 134px;
+  }
+
+.dr-donut-center {
+    width: 88px;
+    height: 88px;
+  }
+}
+
+@media screen and (max-width: 1250px) {
+  .dr-hero {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+.dr-hero-photo,
+  .dr-hero-motto,
+  .dr-hero-care {
+    display: none;
+  }
+
+.dr-kpis {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+.dr-kpi-info > strong {
+    font-size: 26px;
+  }
+
+.dr-charts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+.dr-charts > .dr-card:last-child {
+    grid-column: 1 / -1;
+  }
+
+.dr-main-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+.dr-right-stack {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+
+.dr-right-stack > :last-child {
+    grid-column: 1 / -1;
+  }
+
+.dr-legacy-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .dr-page {
+    margin: -20px;
+    padding: 0 14px 22px;
+  }
+
+.dr-hero {
+    height: auto;
+    min-height: 135px;
+    margin: 0 -14px 14px;
+    padding: 18px 14px;
+  }
+
+.dr-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+.dr-generate {
+    width: 100%;
+    min-width: 0;
+  }
+
+.dr-refresh {
+    width: 100%;
+  }
+
+.dr-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+.dr-charts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+.dr-charts > .dr-card:last-child {
+    grid-column: auto;
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .dr-page {
+    margin: -16px;
+    padding: 0 12px 22px;
+  }
+
+.dr-hero {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+    margin: 0 -12px 14px;
+    padding: 18px 12px;
+  }
+
+.dr-hero h1 {
+    font-size: 26px;
+  }
+
+.dr-hero-date {
+    width: fit-content;
+    max-width: 100%;
+  }
+
+.dr-kpis,
+  .dr-filters,
+  .dr-right-stack,
+  .dr-legacy-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+.dr-kpi {
+    min-height: 94px;
+  }
+
+.dr-kpi-info > strong,
+  .dr-kpi-mint .dr-kpi-info > strong {
+    font-size: 25px;
+  }
+
+.dr-charts > .dr-card,
+  .dr-right-stack > :last-child {
+    grid-column: auto;
+  }
+
+.dr-donut-area {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+.dr-donut-legend {
+    flex-basis: 100%;
+  }
+
+.dr-table th,
+  .dr-table td {
+    padding: 11px 9px;
+  }
+
+.dr-footnote {
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,387 @@
+﻿/* HI TECH - DASHBOARD QUICK ACTIONS */
+
+.htqa-panel {
+  margin: 18px 0 26px;
+  padding: 20px;
+  border: 1px solid #e0eaf7;
+  border-radius: 17px;
+  background: #fff;
+  box-shadow: 0 7px 23px rgba(19,60,120,.06);
+}
+
+.htqa-heading {
+  margin-bottom: 16px;
+}
+
+.htqa-heading h2 {
+  margin: 0 0 4px;
+  color: #0c294e;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.htqa-heading p {
+  margin: 0;
+  color: #6782a1;
+  font-size: 12px;
+}
+
+.htqa-grid {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 12px;
+}
+
+.htqa-tile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  min-height: 88px;
+  padding: 15px;
+  border: 1px solid #e1ecf8;
+  border-radius: 13px;
+  background: linear-gradient(145deg,#f7fbff,#edf5ff);
+  color: #16375c;
+  font-weight: 750;
+  text-align: left;
+  cursor: pointer;
+  box-shadow: 0 4px 9px rgba(20,70,135,.05);
+}
+
+.htqa-tile:hover:not(:disabled) {
+  border-color: #b4d4fa;
+  box-shadow: 0 12px 22px rgba(20,86,174,.11);
+}
+
+.htqa-tile:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+.htqa-tile > span:nth-child(2) {
+  flex: 1;
+  line-height: 1.3;
+}
+
+.htqa-tile small {
+  display: block;
+  margin-top: 4px;
+  color: #7b8da3;
+  font-size: 10px;
+}
+
+.htqa-tile-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 41px;
+  height: 41px;
+  border-radius: 12px;
+  background: #e0eeff;
+  color: #0a75ee;
+}
+
+.htqa-tile--lab .htqa-tile-icon {
+  background: #f0e6ff;
+  color: #813dfa;
+}
+
+.htqa-tile--invoice .htqa-tile-icon {
+  background: #e4f5ed;
+  color: #079c79;
+}
+
+.htqa-tile--appointment .htqa-tile-icon {
+  background: #dff4f1;
+  color: #009b80;
+}
+
+.htqa-arrow {
+  flex-shrink: 0;
+  color: #84a2c3;
+}
+
+/* MODAL */
+
+.htqa-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 3000;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgba(8,26,52,.63);
+  overflow-y: auto;
+}
+
+.htqa-dialog {
+  display: flex;
+  flex-direction: column;
+  width: min(780px,100%);
+  max-height: min(90dvh,850px);
+  overflow: hidden;
+  border: 1px solid #dce9f8;
+  border-radius: 19px;
+  background: #fff;
+  color: #17375b;
+  box-shadow: 0 28px 75px rgba(5,26,56,.26);
+}
+
+.htqa-dialog-header {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  flex-shrink: 0;
+  padding: 18px 22px;
+  border-bottom: 1px solid #e3edf8;
+  background: linear-gradient(110deg,#f2f8ff,#fff);
+}
+
+.htqa-dialog-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 45px;
+  height: 45px;
+  border-radius: 12px;
+  background: #e6f1ff;
+  color: #0977e7;
+}
+
+.htqa-dialog-header > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.htqa-dialog-header h2 {
+  margin: 0 0 4px;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.htqa-dialog-header p {
+  margin: 0;
+  color: #7189a5;
+  font-size: 12px;
+}
+
+.htqa-close {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid #dde8f5;
+  border-radius: 9px;
+  background: #fff;
+  color: #54718e;
+  cursor: pointer;
+}
+
+.htqa-form {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.htqa-dialog-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 21px 23px;
+  scrollbar-color: #bfd4ed transparent;
+}
+
+.htqa-fields {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 15px;
+}
+
+.htqa-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+  color: #315271;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.htqa-field--wide {
+  grid-column: 1 / -1;
+}
+
+.htqa-field input,
+.htqa-field select,
+.htqa-field textarea {
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 12px;
+  border: 1px solid #dbe7f5;
+  border-radius: 9px;
+  background: #fbfdff;
+  color: #17375b;
+  outline: none;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 450;
+}
+
+.htqa-field textarea {
+  resize: vertical;
+}
+
+.htqa-field input:focus,
+.htqa-field select:focus,
+.htqa-field textarea:focus {
+  border-color: #4695f2;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(8,114,234,.11);
+}
+
+.htqa-search-patients {
+  margin-bottom: 17px;
+}
+
+.htqa-search-patients small {
+  display: block;
+  margin-top: 5px;
+  color: #8297ae;
+  font-size: 11px;
+}
+
+.htqa-alert {
+  padding: 11px 13px;
+  border: 1px solid #ffd4d9;
+  border-radius: 9px;
+  background: #fff3f4;
+  color: #a42f45;
+  font-size: 12px;
+}
+
+.htqa-help {
+  margin: 0;
+  color: #6c86a3;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* FOOTER */
+
+.htqa-dialog-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 12px;
+  padding: 14px 23px;
+  border-top: 1px solid #e4edf8;
+  background: #f8fbff;
+}
+
+.htqa-dialog-footer > span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #728aa6;
+  font-size: 11px;
+}
+
+.htqa-dialog-footer > div {
+  display: flex;
+  gap: 10px;
+}
+
+.htqa-dialog-footer button {
+  min-height: 40px;
+  padding: 8px 15px;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.htqa-cancel {
+  border: 1px solid #d7e5f4;
+  background: #fff;
+  color: #53718e;
+}
+
+.htqa-save {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #0868d9;
+  background: #096ce4;
+  color: #fff;
+}
+
+.htqa-dialog-footer button:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+.htqa-dialog button:focus-visible,
+.htqa-tile:focus-visible {
+  outline: 2px solid #3794f9;
+  outline-offset: 2px;
+}
+
+.htqa-spin {
+  animation: htqa-spin 1s linear infinite;
+}
+
+@keyframes htqa-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* RESPONSIVE */
+
+@media (max-width:1100px) {
+  .htqa-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+}
+
+@media (max-width:640px) {
+  .htqa-grid,
+  .htqa-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .htqa-panel {
+    padding: 15px;
+  }
+
+  .htqa-dialog {
+    max-height: calc(100dvh - 20px);
+  }
+
+  .htqa-dialog-header,
+  .htqa-dialog-body,
+  .htqa-dialog-footer {
+    padding: 14px;
+  }
+
+  .htqa-field--wide {
+    grid-column: auto;
+  }
+
+  .htqa-dialog-footer > span {
+    display: none;
+  }
+
+  .htqa-dialog-footer > div {
+    width: 100%;
+  }
+
+  .htqa-dialog-footer button {
+    flex: 1;
+  }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .htqa-spin {
+    animation: none;
+  }
+}

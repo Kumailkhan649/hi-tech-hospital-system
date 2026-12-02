@@ -1,0 +1,275 @@
+
+
+.ht-dashboard .ht-dashboard-kpi {
+  min-height: 136px;
+}
+
+.ht-dashboard-kpi-note {
+  margin: 8px 0 0;
+  color: #526c8e;
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.ht-patient-panel {
+  width: 100%;
+  max-width: 760px;
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: 18px;
+  background: linear-gradient(145deg, #ffffff, #f5f9fe);
+  box-shadow:
+    0 7px 18px rgba(30, 65, 104, 0.07),
+    0 2px 4px rgba(30, 65, 104, 0.03);
+}
+
+.ht-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.ht-panel-heading h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  color: #091d3d;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.35px;
+}
+
+.ht-panel-heading h2 svg {
+  flex-shrink: 0;
+  color: #123d6a;
+}
+
+.ht-period-select {
+  max-width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #e4edf7;
+  border-radius: 9px;
+  background: #f2f7fd;
+  color: #183459;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.ht-period-select:focus-visible,
+.ht-chart-scroll:focus-visible {
+  outline: 2px solid #0878ff;
+  outline-offset: 3px;
+}
+
+.ht-panel-description {
+  margin: 10px 0 22px;
+  color: #607795;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.ht-patient-chart {
+  display: flex;
+  gap: 12px;
+  min-width: 0;
+}
+
+.ht-chart-axis {
+  display: flex;
+  flex: 0 0 28px;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 180px;
+  color: #567091;
+  font-size: 11px;
+  text-align: right;
+}
+
+.ht-chart-scroll {
+  flex: 1;
+  min-width: 0;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+
+.ht-chart-columns {
+  display: grid;
+  gap: 12px;
+  background-image: repeating-linear-gradient(
+    to top,
+    transparent 0,
+    transparent 44px,
+    #e7eef7 44px,
+    #e7eef7 45px
+  );
+  background-position: top;
+  background-size: 100% 180px;
+  background-repeat: no-repeat;
+}
+
+.ht-chart-column {
+  min-width: 0;
+  text-align: center;
+}
+
+.ht-chart-bar-space {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 180px;
+  border-bottom: 1px solid #dce7f4;
+}
+
+.ht-chart-bar {
+  width: 70%;
+  max-width: 42px;
+  border-radius: 7px 7px 0 0;
+  background: linear-gradient(
+    180deg,
+    #a7d2ff 0%,
+    #3895ff 48%,
+    #0878ff 100%
+  );
+  box-shadow: 0 3px 7px rgba(8, 120, 255, 0.16);
+}
+
+.ht-chart-value {
+  position: absolute;
+  top: 4px;
+  left: 0;
+  right: 0;
+  z-index: 1;
+  color: #18385d;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.ht-chart-label {
+  display: block;
+  margin-top: 11px;
+  color: #506987;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.ht-chart-empty {
+  margin: 14px 0;
+  color: #607795;
+  font-size: 13px;
+}
+
+.ht-statistics-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.ht-summary-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  min-width: 0;
+  padding: 14px 12px;
+  border-radius: 12px;
+}
+
+.ht-summary-item > svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.ht-summary-item > div {
+  min-width: 0;
+}
+
+.ht-summary-item--blue {
+  color: #0878ff;
+  background: #eaf4ff;
+}
+
+.ht-summary-item--green {
+  color: #079e80;
+  background: #e8f6f3;
+}
+
+.ht-summary-item--red {
+  color: #ed4f6c;
+  background: #fbedf1;
+}
+
+.ht-summary-item strong {
+  display: block;
+  color: #0a1d3c;
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.ht-summary-item span {
+  display: block;
+  margin-top: 4px;
+  color: #294564;
+  font-size: 11px;
+}
+
+.ht-summary-item small {
+  display: block;
+  margin-top: 5px;
+  color: #526b84;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.ht-panel-footnote {
+  margin: 15px 0 0;
+  color: #61738b;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+@media (max-width: 575.98px) {
+  .ht-patient-panel {
+    padding: 16px;
+  }
+
+.ht-panel-heading h2 {
+    font-size: 16px;
+  }
+
+.ht-chart-columns {
+    gap: 7px;
+  }
+
+.ht-statistics-summary {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+.ht-summary-item {
+    padding: 12px;
+  }
+}
+
+@media print {
+  .ht-patient-panel {
+    max-width: none;
+    box-shadow: none;
+    break-inside: avoid;
+    border: 1px solid #ddd;
+  }
+
+.ht-chart-scroll {
+    overflow: visible;
+  }
+
+.ht-chart-columns {
+    min-width: 0 !important;
+  }
+}

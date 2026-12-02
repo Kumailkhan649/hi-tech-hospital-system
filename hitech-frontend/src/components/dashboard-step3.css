@@ -1,0 +1,297 @@
+
+
+.ht-dashboard .ht-dashboard-hero {
+  min-height: 265px;
+  padding: 32px 34px 58px;
+  background-color: #eaf2fb;
+
+background-image:
+    linear-gradient(
+      90deg,
+      #eef5fe 0%,
+      rgba(238, 245, 254, 0.99) 24%,
+      rgba(238, 245, 254, 0.93) 38%,
+      rgba(238, 245, 254, 0.70) 53%,
+      rgba(238, 245, 254, 0.14) 77%,
+      rgba(238, 245, 254, 0.02) 100%
+    ),
+    url(
+      'https://images.unsplash.com/photo-1758448093806-88b2089068ab?auto=format&fit=crop&w=1800&q=82'
+    );
+
+background-repeat: no-repeat;
+  background-size: cover, cover;
+  background-position: center, 75% center;
+}
+
+.ht-dashboard .ht-dashboard-hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+background: linear-gradient(
+    180deg,
+    rgba(255,255,255,0.08),
+    transparent 55%,
+    rgba(210,230,251,0.10)
+  );
+}
+
+.ht-dashboard .ht-dashboard-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 650px;
+  transform: translateZ(0);
+  transition: transform 260ms ease;
+}
+
+.ht-dashboard .ht-dashboard-hero h1 {
+  color: #081b3b;
+  font-size: clamp(27px, 2.15vw, 36px);
+  line-height: 1.2;
+  text-shadow: 0 1px 0 rgba(255,255,255,0.3);
+}
+
+.ht-dashboard .ht-dashboard-hero h1 span {
+  color: #0878ff;
+}
+
+.ht-dashboard .ht-dashboard-subtitle {
+  max-width: 540px;
+  color: #335176;
+  font-size: 13px;
+}
+
+.ht-dashboard .ht-dashboard-hero-details {
+  align-items: center;
+  gap: 20px 30px;
+  margin-top: 30px;
+}
+
+.ht-dashboard .ht-dashboard-hero blockquote {
+  font-size: 13px;
+  color: #122846;
+}
+
+.ht-dashboard .ht-dashboard-date {
+  padding: 9px 12px;
+
+border: 1px solid rgba(255,255,255,0.64);
+  border-radius: 11px;
+
+background: rgba(255,255,255,0.41);
+
+box-shadow:
+    0 4px 16px rgba(46,87,136,0.055);
+
+backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+
+.ht-dashboard .ht-dashboard-statistics {
+  margin-top: -18px;
+}
+
+@media (hover: hover) and (pointer: fine)
+  and (prefers-reduced-motion: no-preference) {
+
+.ht-dashboard .ht-dashboard-kpis,
+  .ht-dashboard .ht-dashboard-middle-grid,
+  .ht-dashboard .ht-dashboard-bottom {
+    perspective: 1100px;
+  }
+
+.ht-dashboard .ht-dashboard-hero-content,
+  .ht-dashboard .ht-dashboard-kpi,
+  .ht-dashboard .ht-appointments-panel,
+  .ht-dashboard .ht-patient-panel,
+  .ht-dashboard .ht-activities-panel,
+  .ht-dashboard .ht-diagnostics-banner,
+  .ht-dashboard .ht-quick-panel,
+  .ht-dashboard .ht-quick-action,
+  .ht-dashboard .ht-summary-item {
+    backface-visibility: hidden;
+    transform-style: preserve-3d;
+
+transition:
+      transform 260ms cubic-bezier(.2,.65,.25,1),
+      box-shadow 260ms ease,
+      border-color 260ms ease;
+  }
+
+.ht-dashboard
+  .ht-dashboard-hero:hover
+  .ht-dashboard-hero-content {
+    transform:
+      perspective(1000px)
+      translateZ(6px);
+  }
+
+.ht-dashboard .ht-dashboard-kpi,
+  .ht-dashboard .ht-appointments-panel,
+  .ht-dashboard .ht-patient-panel,
+  .ht-dashboard .ht-activities-panel,
+  .ht-dashboard .ht-diagnostics-banner,
+  .ht-dashboard .ht-quick-panel {
+    position: relative;
+  }
+
+.ht-dashboard .ht-dashboard-kpi:hover {
+    z-index: 4;
+
+transform:
+      translateY(-7px)
+      rotateX(3deg)
+      rotateY(-2deg);
+
+border-color: rgba(105,165,245,0.5);
+
+box-shadow:
+      0 20px 32px rgba(19,65,121,0.15),
+      0 4px 10px rgba(19,65,121,0.06);
+  }
+
+.ht-dashboard
+  .ht-dashboard-kpi:hover
+  .ht-dashboard-kpi-icon {
+    transform:
+      translateZ(14px)
+      scale(1.06);
+  }
+
+.ht-dashboard .ht-dashboard-kpi-icon {
+    transition: transform 260ms ease;
+  }
+
+.ht-dashboard .ht-appointments-panel:hover,
+  .ht-dashboard .ht-patient-panel:hover,
+  .ht-dashboard .ht-activities-panel:hover,
+  .ht-dashboard .ht-quick-panel:hover {
+    z-index: 3;
+
+transform:
+      translateY(-4px)
+      rotateX(1deg);
+
+box-shadow:
+      0 16px 30px rgba(28,72,126,0.12);
+  }
+
+.ht-dashboard .ht-diagnostics-banner:hover {
+    z-index: 3;
+
+transform:
+      translateY(-5px)
+      rotateX(1.5deg)
+      rotateY(-1deg);
+
+box-shadow:
+      0 17px 30px rgba(28,72,126,0.15);
+  }
+
+.ht-dashboard .ht-quick-action:hover {
+    transform:
+      perspective(650px)
+      translateY(-5px)
+      rotateX(5deg);
+
+box-shadow:
+      0 12px 22px rgba(17,73,143,0.13);
+  }
+
+.ht-dashboard .ht-summary-item:hover {
+    transform: translateY(-3px);
+  }
+}
+
+@media (max-width: 991.98px) {
+
+.ht-dashboard .ht-dashboard-hero {
+    min-height: 250px;
+    padding: 28px 24px 52px;
+
+background-position:
+      center,
+      69% center;
+  }
+}
+
+@media (max-width: 767.98px) {
+
+.ht-dashboard .ht-dashboard-hero {
+    background-image:
+      linear-gradient(
+        90deg,
+        rgba(238,245,254,0.96),
+        rgba(238,245,254,0.77)
+      ),
+      url(
+        'https://images.unsplash.com/photo-1758448093806-88b2089068ab?auto=format&fit=crop&w=1000&q=78'
+      );
+  }
+
+.ht-dashboard .ht-dashboard-hero-content {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 575.98px) {
+
+.ht-dashboard .ht-dashboard-hero {
+    min-height: 286px;
+    padding: 26px 16px 48px;
+  }
+
+.ht-dashboard .ht-dashboard-hero h1 {
+    font-size: 26px;
+  }
+
+.ht-dashboard .ht-dashboard-hero-details {
+    margin-top: 24px;
+    gap: 12px;
+  }
+
+.ht-dashboard .ht-dashboard-date {
+    padding: 8px 10px;
+  }
+
+.ht-dashboard .ht-dashboard-statistics {
+    margin-top: -12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+.ht-dashboard .ht-dashboard-hero-content,
+  .ht-dashboard .ht-dashboard-kpi,
+  .ht-dashboard .ht-appointments-panel,
+  .ht-dashboard .ht-patient-panel,
+  .ht-dashboard .ht-activities-panel,
+  .ht-dashboard .ht-diagnostics-banner,
+  .ht-dashboard .ht-quick-panel,
+  .ht-dashboard .ht-quick-action {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+@media print {
+
+.ht-dashboard .ht-dashboard-hero {
+    min-height: auto;
+    background: none !important;
+    padding: 16px 0;
+  }
+
+.ht-dashboard .ht-dashboard-date {
+    background: none;
+    backdrop-filter: none;
+    box-shadow: none;
+  }
+
+.ht-dashboard .ht-dashboard-statistics {
+    margin-top: 12px;
+  }
+}

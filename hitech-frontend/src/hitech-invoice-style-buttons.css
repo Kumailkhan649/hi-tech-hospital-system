@@ -1,0 +1,234 @@
+
+/* HITECH INVOICE STYLE BUTTON SYSTEM */
+/* Global content buttons - navigation controls preserved */
+
+html body #root button:not(:is(
+    aside button,
+    nav button,
+    [class*="sidebar"] button,
+    [class*="topbar"] button,
+    [class*="calendar"] button,
+    [class*="date-picker"] button,
+    [class*="datepicker"] button,
+    [role="tablist"] [aria-label],
+    [class*="modal-close"],
+    [class*="icon-only"],
+    [class*="icon-btn"],
+    [class*="pagination"],
+    [class*="page-arrow"],
+    [class*="ht5-bell"],
+    [class*="switch"],
+    [role="switch"],
+    [aria-label="Close"],
+    [aria-label="Previous"],
+    [aria-label="Next"]
+)) {
+    border-radius: 12px !important;
+    font-family: inherit !important;
+    font-weight: 600 !important;
+    font-size: 13px !important;
+    line-height: 1.3 !important;
+
+    background: #ffffff !important;
+    color: #123b70 !important;
+    border: 1px solid #d4e1f2 !important;
+
+    box-shadow:
+        0 4px 11px rgba(30, 75, 137, .11),
+        inset 0 1px 0 rgba(255, 255, 255, .9) !important;
+
+    transition:
+        transform .18s ease,
+        box-shadow .18s ease,
+        background-color .18s ease,
+        border-color .18s ease !important;
+}
+
+/* Regular buttons: invoice-style hover */
+
+html body #root button:not(:is(
+    aside button,
+    nav button,
+    [class*="sidebar"] button,
+    [class*="topbar"] button,
+    [class*="calendar"] button,
+    [class*="date-picker"] button,
+    [class*="datepicker"] button,
+    [class*="modal-close"],
+    [class*="icon-only"],
+    [class*="icon-btn"],
+    [class*="pagination"],
+    [class*="page-arrow"],
+    [class*="ht5-bell"],
+    [class*="switch"],
+    [role="switch"]
+)):hover:not(:disabled) {
+    transform: translateY(-2px) !important;
+    border-color: #afcaec !important;
+
+    box-shadow:
+        0 7px 17px rgba(28, 83, 161, .17),
+        inset 0 1px 0 rgba(255, 255, 255, .85) !important;
+}
+
+/* Active filters and selected tabs */
+
+html body #root button:is(
+    .active,
+    .is-active,
+    .selected,
+    [aria-selected="true"],
+    [aria-pressed="true"]
+):not(:is(
+    aside button,
+    nav button,
+    [class*="sidebar"] button,
+    [class*="topbar"] button,
+    [class*="calendar"] button,
+    [class*="date-picker"] button
+)) {
+    background: #ffffff !important;
+    color: #0865ed !important;
+
+    border: 1px solid #d4e1f2 !important;
+    border-bottom: 3px solid #0869f5 !important;
+
+    box-shadow:
+        0 5px 11px rgba(30, 100, 207, .11) !important;
+}
+
+/* Main action buttons: New / Add / Save / Generate */
+
+html body #root button:is(
+    [type="submit"],
+    [class*="primary"],
+    [class*="new-"],
+    [class*="new_"],
+    [class*="add-"],
+    [class*="create"],
+    [class*="save"],
+    [class*="generate"]
+):not(:is(
+    aside button,
+    nav button,
+    [class*="sidebar"] button,
+    [class*="topbar"] button,
+    [class*="calendar"] button,
+    [class*="danger"],
+    [class*="delete"],
+    [class*="remove"]
+)) {
+    background: linear-gradient(
+        145deg,
+        #1479f6 0%,
+        #0560e7 100%
+    ) !important;
+
+    color: #ffffff !important;
+    border: 1px solid #0862e7 !important;
+
+    box-shadow:
+        0 5px 12px rgba(0, 99, 230, .23),
+        inset 0 1px 0 rgba(255,255,255,.19) !important;
+}
+
+/* Primary button text and icons */
+
+html body #root button:is(
+    [type="submit"],
+    [class*="primary"],
+    [class*="new-"],
+    [class*="add-"],
+    [class*="create"],
+    [class*="save"],
+    [class*="generate"]
+):not(:is(
+    [class*="danger"],
+    [class*="delete"],
+    [class*="remove"],
+    [class*="sidebar"] button,
+    [class*="topbar"] button,
+    aside button,
+    nav button
+)) :is(span, strong, svg) {
+    color: #ffffff !important;
+    stroke: currentColor;
+}
+
+/* Blue primary hover */
+
+html body #root button:is(
+    [type="submit"],
+    [class*="primary"],
+    [class*="new-"],
+    [class*="add-"],
+    [class*="create"],
+    [class*="save"],
+    [class*="generate"]
+):not(:is(
+    [class*="danger"],
+    [class*="delete"],
+    [class*="remove"],
+    [class*="sidebar"] button,
+    [class*="topbar"] button,
+    aside button,
+    nav button
+)):hover:not(:disabled) {
+    background: linear-gradient(
+        145deg,
+        #086dec,
+        #0755cb
+    ) !important;
+
+    color: #ffffff !important;
+
+    transform: translateY(-2px) !important;
+
+    box-shadow:
+        0 9px 19px rgba(0, 87, 210, .30) !important;
+}
+
+/* Destructive actions: distinct red styling */
+
+html body #root button:is(
+    [class*="danger"],
+    [class*="delete"],
+    [class*="remove"]
+):not(:is(
+    aside button,
+    nav button,
+    [class*="sidebar"] button,
+    [class*="topbar"] button
+)) {
+    background: #fff5f6 !important;
+    color: #c42b45 !important;
+    border-color: #f1c3cc !important;
+
+    box-shadow:
+        0 4px 10px rgba(194, 44, 70, .10) !important;
+}
+
+/* Disabled buttons */
+
+html body #root button:disabled {
+    opacity: .52 !important;
+    cursor: not-allowed !important;
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+/* Keyboard accessibility */
+
+html body #root button:focus-visible {
+    outline: 3px solid rgba(25,112,242,.55) !important;
+    outline-offset: 2px !important;
+}
+
+/* Do not animate when reduced motion is requested */
+
+@media (prefers-reduced-motion: reduce) {
+    html body #root button {
+        transition: none !important;
+        transform: none !important;
+    }
+}

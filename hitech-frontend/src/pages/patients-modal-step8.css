@@ -1,0 +1,437 @@
+
+
+.htp-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+
+display: grid;
+  place-items: center;
+
+padding: 22px;
+
+background: rgba(8, 24, 48, 0.63);
+
+overflow-y: auto;
+}
+
+.htp-modal-panel {
+  width: min(860px, 100%);
+  max-height: min(92vh, 880px);
+  min-height: 0;
+
+display: flex;
+  flex-direction: column;
+
+overflow: hidden;
+
+border: 1px solid rgba(214, 230, 250, 0.92);
+  border-radius: 20px;
+
+background: #ffffff;
+
+box-shadow:
+    0 26px 80px rgba(3, 26, 61, 0.26);
+
+color: #123052;
+
+transform-origin: 50% 15%;
+}
+
+.htp-modal-header {
+  flex-shrink: 0;
+
+display: flex;
+  align-items: center;
+  gap: 14px;
+
+padding: 20px 25px;
+
+background: linear-gradient(
+    105deg,
+    #f4f9ff,
+    #ffffff
+  );
+
+border-bottom: 1px solid #e5eef8;
+}
+
+.htp-modal-heading-icon {
+  flex: 0 0 47px;
+  height: 47px;
+
+display: grid;
+  place-items: center;
+
+border-radius: 13px;
+
+background: #e0efff;
+  color: #096ce3;
+
+box-shadow:
+    inset 0 1px rgba(255, 255, 255, 0.8);
+}
+
+.htp-modal-heading-copy {
+  min-width: 0;
+  flex: 1;
+}
+
+.htp-modal-heading-copy h2 {
+  margin: 0 0 3px;
+
+color: #10294b;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.45px;
+}
+
+.htp-modal-heading-copy p {
+  margin: 0;
+
+color: #6e85a2;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.htp-modal-close {
+  flex: 0 0 35px;
+
+width: 35px;
+  height: 35px;
+
+border: 1px solid #e0e9f4;
+  border-radius: 9px;
+
+display: grid;
+  place-items: center;
+
+background: #ffffff;
+  color: #647d99;
+
+cursor: pointer;
+}
+
+.htp-modal-close:hover {
+  color: #0d407a;
+  background: #eaf3ff;
+}
+
+.htp-modal-close:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.htp-modal-form {
+  display: flex;
+  flex-direction: column;
+
+min-height: 0;
+  flex: 1;
+}
+
+.htp-modal-scroll {
+  padding: 7px 25px 23px;
+
+overflow-y: auto;
+  overscroll-behavior: contain;
+
+scrollbar-color:
+    #c6d7ed transparent;
+}
+
+.htp-modal-section-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+margin: 20px 0 15px;
+
+color: #1266b8;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.htp-modal-section-title::after {
+  content: '';
+
+flex: 1;
+  height: 1px;
+
+background: #e8eff8;
+}
+
+.htp-modal-section-title small {
+  order: 1;
+
+color: #a5b5c8;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.htp-modal-grid {
+  display: grid;
+
+grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+gap: 15px 18px;
+}
+
+.htp-modal-field {
+  min-width: 0;
+}
+
+.htp-modal-field--wide {
+  grid-column: 1 / -1;
+}
+
+.htp-modal-field label {
+  display: block;
+
+margin: 0 0 7px;
+
+color: #243e5e;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.htp-modal-required {
+  color: #ef4b65;
+}
+
+.htp-modal-input {
+  display: block;
+
+width: 100%;
+  min-height: 43px;
+
+padding: 10px 12px;
+
+border: 1px solid #dce6f2;
+  border-radius: 9px;
+
+outline: none;
+
+background: #fafdff;
+  color: #193654;
+
+font: inherit;
+  font-size: 13px;
+  line-height: 1.45;
+
+transition:
+    background 0.16s ease,
+    border-color 0.16s ease,
+    box-shadow 0.16s ease;
+}
+
+.htp-modal-input::placeholder {
+  color: #a0aec1;
+}
+
+.htp-modal-input:focus {
+  border-color: #4b99f4;
+
+box-shadow:
+    0 0 0 3px rgba(28, 117, 232, 0.13);
+
+background: #ffffff;
+}
+
+.htp-modal-input[aria-invalid='true'] {
+  border-color: #e97585;
+  background: #fffafa;
+}
+
+.htp-modal-input:disabled {
+  opacity: 0.7;
+}
+
+.htp-modal-field textarea.htp-modal-input {
+  resize: vertical;
+  min-height: 68px;
+}
+
+.htp-modal-error {
+  display: block;
+
+margin-top: 6px;
+
+color: #cd304b;
+  font-size: 11px;
+  line-height: 1.35;
+}
+
+.htp-modal-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+
+margin-top: 17px;
+  padding: 12px 14px;
+
+background: #fff0f2;
+  color: #a62e49;
+
+border: 1px solid #ffd7dd;
+  border-radius: 10px;
+
+font-size: 12px;
+}
+
+.htp-modal-alert svg {
+  flex-shrink: 0;
+}
+
+.htp-modal-footer {
+  flex-shrink: 0;
+
+display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+
+padding: 15px 25px;
+
+background: #f9fcff;
+
+border-top: 1px solid #e6eef8;
+}
+
+.htp-modal-security {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+color: #748ca6;
+  font-size: 11px;
+}
+
+.htp-modal-footer-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.htp-modal-cancel,
+.htp-modal-save {
+  min-height: 40px;
+
+padding: 0 16px;
+
+border-radius: 9px;
+
+display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+font-size: 12px;
+  font-weight: 800;
+
+cursor: pointer;
+}
+
+.htp-modal-cancel {
+  background: #ffffff;
+  border: 1px solid #dce8f5;
+
+color: #56718d;
+}
+
+.htp-modal-cancel:hover {
+  background: #edf5ff;
+}
+
+.htp-modal-save {
+  border: 1px solid #0966e3;
+
+background: #0966e3;
+  color: #ffffff;
+
+box-shadow:
+    0 6px 15px rgba(9, 102, 227, 0.20);
+}
+
+.htp-modal-save:hover {
+  background: #0758c4;
+}
+
+.htp-modal-save:disabled,
+.htp-modal-cancel:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.htp-modal-spinner {
+  animation: htpm-spin 0.85s linear infinite;
+}
+
+@keyframes htpm-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.htp-modal-panel button:focus-visible {
+  outline: 2px solid #2587f8;
+  outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+
+.htp-modal-overlay {
+    padding: 10px;
+  }
+
+.htp-modal-panel {
+    max-height: calc(100dvh - 20px);
+    border-radius: 14px;
+  }
+
+.htp-modal-header,
+  .htp-modal-footer {
+    padding: 15px;
+  }
+
+.htp-modal-scroll {
+    padding: 2px 15px 17px;
+  }
+
+.htp-modal-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+.htp-modal-field--wide {
+    grid-column: auto;
+  }
+
+.htp-modal-heading-copy h2 {
+    font-size: 18px;
+  }
+
+.htp-modal-security {
+    display: none;
+  }
+
+.htp-modal-footer-actions {
+    width: 100%;
+  }
+
+.htp-modal-footer-actions button {
+    flex: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+.htp-modal-input {
+    transition: none;
+  }
+
+.htp-modal-spinner {
+    animation-duration: 1.8s;
+  }
+}

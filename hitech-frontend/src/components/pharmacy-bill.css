@@ -1,0 +1,402 @@
+
+.pb-overlay {
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  background: rgba(12, 28, 57, .63);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 18px;
+  overflow-y: auto;
+}
+
+.pb-modal {
+  width: min(850px, 100%);
+  max-height: 95vh;
+  overflow-y: auto;
+  border-radius: 15px;
+  background: #fff;
+  color: #16335c;
+  box-shadow: 0 20px 80px rgba(0, 0, 0, .28);
+  font-family: inherit;
+}
+
+.pb-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 20px;
+  border-bottom: 1px solid #e4ecf6;
+  background: #fff;
+}
+
+.pb-toolbar strong,
+.pb-toolbar > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.pb-toolbar button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid #d8e4f3;
+  border-radius: 7px;
+  background: #f8fbff;
+  padding: 8px 10px;
+  color: #1157ae;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pb-print-area {
+  padding: 24px 28px;
+}
+
+.pb-head {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 15px;
+  padding-bottom: 18px;
+  border-bottom: 2px solid #133c75;
+}
+
+.pb-head h2 {
+  margin: 0;
+  font-size: 22px;
+  letter-spacing: .3px;
+}
+
+.pb-head p {
+  margin: 5px 0 0;
+  color: #667e9e;
+}
+
+.pb-status {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 7px;
+  padding: 8px 10px;
+  font-weight: 800;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.pb-paid {
+  background: #e0f9e9;
+  color: #087d4c;
+}
+
+.pb-partial {
+  background: #fff4df;
+  color: #a86d07;
+}
+
+.pb-unpaid {
+  background: #ffeded;
+  color: #b53131;
+}
+
+.pb-info {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  padding: 20px 0;
+}
+
+.pb-info > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.pb-info small {
+  color: #69809b;
+}
+
+.pb-info b {
+  overflow-wrap: anywhere;
+}
+
+.pb-scroll {
+  overflow-x: auto;
+}
+
+.pb-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  min-width: 550px;
+}
+
+.pb-table th {
+  background: #edf4fc;
+  text-align: left;
+  color: #224a78;
+  padding: 11px 9px;
+}
+
+.pb-table td {
+  border-bottom: 1px solid #e6ecf5;
+  padding: 12px 9px;
+}
+
+.pb-table td:last-child,
+.pb-table th:last-child {
+  text-align: right;
+}
+
+.pb-totals {
+  max-width: 340px;
+  margin: 20px 0 0 auto;
+}
+
+.pb-totals > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 0;
+  color: #5a7394;
+}
+
+.pb-totals b {
+  color: #17335d;
+}
+
+.pb-totals .pb-grand {
+  border-top: 2px solid #dbe6f5;
+  margin-top: 5px;
+  padding-top: 12px;
+  color: #0e2855;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.pb-totals .pb-due {
+  border-top: 1px solid #dbe6f5;
+  padding-top: 10px;
+  font-weight: 800;
+  color: #a33131;
+}
+
+.pb-payments {
+  margin-top: 20px;
+  border-top: 1px solid #e6edf7;
+  padding-top: 12px;
+}
+
+.pb-payments > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 0;
+  font-size: 12px;
+}
+
+.pb-footnote {
+  text-align: center;
+  font-size: 11px;
+  color: #607999;
+  margin: 27px 0 4px;
+  border-top: 1px dashed #c8d7e9;
+  padding-top: 13px;
+}
+
+.pb-payment-form {
+  border-top: 1px solid #e0ebf6;
+  background: #f5f9ff;
+  padding: 20px 28px;
+}
+
+.pb-payment-form h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  margin: 0 0 4px;
+}
+
+.pb-payment-form > p {
+  font-size: 12px;
+  color: #5c7699;
+}
+
+.pb-fields {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 11px;
+  margin-top: 13px;
+}
+
+.pb-fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.pb-fields input,
+.pb-fields select {
+  min-width: 0;
+  width: 100%;
+  height: 38px;
+  border: 1px solid #d0deef;
+  border-radius: 8px;
+  padding: 8px;
+  color: #15385f;
+  background: #fff;
+}
+
+.pb-pay-button {
+  margin-top: 14px;
+  border: 0;
+  border-radius: 8px;
+  background: #0868ed;
+  color: #fff;
+  padding: 11px 15px;
+  font-size: 12px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.pb-pay-button:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+.pb-error {
+  color: #b73131;
+  font-size: 12px;
+}
+
+@media (max-width: 650px) {
+  .pb-overlay {
+    padding: 6px;
+  }
+
+.pb-modal {
+    max-height: 98vh;
+  }
+
+.pb-toolbar {
+    padding: 12px;
+  }
+
+.pb-print-area,
+  .pb-payment-form {
+    padding: 16px;
+  }
+
+.pb-info {
+    grid-template-columns: 1fr 1fr;
+  }
+
+.pb-fields {
+    grid-template-columns: 1fr;
+  }
+
+.pb-head h2 {
+    font-size: 17px;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+body * {
+    visibility: hidden !important;
+  }
+
+.pb-print-area,
+  .pb-print-area * {
+    visibility: visible !important;
+  }
+
+.pb-print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 0;
+    color: #000 !important;
+  }
+
+.pb-overlay,
+  .pb-modal {
+    position: static !important;
+    display: block !important;
+    overflow: visible !important;
+    max-height: none !important;
+    background: #fff !important;
+    box-shadow: none !important;
+    border: 0 !important;
+    padding: 0 !important;
+  }
+
+.pb-toolbar,
+  .pb-payment-form {
+    display: none !important;
+  }
+
+.pb-head,
+  .pb-table th,
+  .pb-info {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+.pb-table {
+    min-width: 0;
+  }
+
+.pb-head h2 {
+    font-size: 20px;
+  }
+}
+
+.pb-hospital-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.pb-hospital-logo {
+  width: 60px;
+  height: 60px;
+  flex: none;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.pb-hospital-brand > div {
+  min-width: 0;
+}
+
+.pb-hospital-brand h2 {
+  overflow-wrap: anywhere;
+}
+
+@media print {
+  .pb-hospital-logo {
+    width: 52px;
+    height: 52px;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}

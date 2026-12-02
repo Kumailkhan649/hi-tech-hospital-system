@@ -1,0 +1,517 @@
+[
+    {
+        "role": "super-admin",
+        "module": "appointments",
+        "permission": "create-appointments"
+    },
+    {
+        "role": "super-admin",
+        "module": "appointments",
+        "permission": "delete-appointments"
+    },
+    {
+        "role": "super-admin",
+        "module": "appointments",
+        "permission": "edit-appointments"
+    },
+    {
+        "role": "super-admin",
+        "module": "appointments",
+        "permission": "view-appointments"
+    },
+    {
+        "role": "super-admin",
+        "module": "billing",
+        "permission": "create-invoices"
+    },
+    {
+        "role": "super-admin",
+        "module": "billing",
+        "permission": "manage-payments"
+    },
+    {
+        "role": "super-admin",
+        "module": "billing",
+        "permission": "view-invoices"
+    },
+    {
+        "role": "super-admin",
+        "module": "consultations",
+        "permission": "create-consultations"
+    },
+    {
+        "role": "super-admin",
+        "module": "consultations",
+        "permission": "view-consultations"
+    },
+    {
+        "role": "super-admin",
+        "module": "laboratory",
+        "permission": "create-lab-requests"
+    },
+    {
+        "role": "super-admin",
+        "module": "laboratory",
+        "permission": "upload-lab-results"
+    },
+    {
+        "role": "super-admin",
+        "module": "laboratory",
+        "permission": "view-lab-requests"
+    },
+    {
+        "role": "super-admin",
+        "module": "patients",
+        "permission": "create-patients"
+    },
+    {
+        "role": "super-admin",
+        "module": "patients",
+        "permission": "delete-patients"
+    },
+    {
+        "role": "super-admin",
+        "module": "patients",
+        "permission": "edit-patients"
+    },
+    {
+        "role": "super-admin",
+        "module": "patients",
+        "permission": "view-patients"
+    },
+    {
+        "role": "super-admin",
+        "module": "pharmacy",
+        "permission": "dispense-medicines"
+    },
+    {
+        "role": "super-admin",
+        "module": "pharmacy",
+        "permission": "manage-medicines"
+    },
+    {
+        "role": "super-admin",
+        "module": "radiology",
+        "permission": "upload-radiology-reports"
+    },
+    {
+        "role": "super-admin",
+        "module": "radiology",
+        "permission": "view-radiology-requests"
+    },
+    {
+        "role": "super-admin",
+        "module": "reports",
+        "permission": "view-reports"
+    },
+    {
+        "role": "super-admin",
+        "module": "settings",
+        "permission": "manage-settings"
+    },
+    {
+        "role": "super-admin",
+        "module": "users",
+        "permission": "create-users"
+    },
+    {
+        "role": "super-admin",
+        "module": "users",
+        "permission": "delete-users"
+    },
+    {
+        "role": "super-admin",
+        "module": "users",
+        "permission": "edit-users"
+    },
+    {
+        "role": "super-admin",
+        "module": "users",
+        "permission": "manage-users"
+    },
+    {
+        "role": "super-admin",
+        "module": "users",
+        "permission": "view-users"
+    },
+    {
+        "role": "admin",
+        "module": "appointments",
+        "permission": "create-appointments"
+    },
+    {
+        "role": "admin",
+        "module": "appointments",
+        "permission": "delete-appointments"
+    },
+    {
+        "role": "admin",
+        "module": "appointments",
+        "permission": "edit-appointments"
+    },
+    {
+        "role": "admin",
+        "module": "appointments",
+        "permission": "view-appointments"
+    },
+    {
+        "role": "admin",
+        "module": "billing",
+        "permission": "create-invoices"
+    },
+    {
+        "role": "admin",
+        "module": "billing",
+        "permission": "manage-payments"
+    },
+    {
+        "role": "admin",
+        "module": "billing",
+        "permission": "view-invoices"
+    },
+    {
+        "role": "admin",
+        "module": "consultations",
+        "permission": "create-consultations"
+    },
+    {
+        "role": "admin",
+        "module": "consultations",
+        "permission": "view-consultations"
+    },
+    {
+        "role": "admin",
+        "module": "laboratory",
+        "permission": "create-lab-requests"
+    },
+    {
+        "role": "admin",
+        "module": "laboratory",
+        "permission": "upload-lab-results"
+    },
+    {
+        "role": "admin",
+        "module": "laboratory",
+        "permission": "view-lab-requests"
+    },
+    {
+        "role": "admin",
+        "module": "patients",
+        "permission": "create-patients"
+    },
+    {
+        "role": "admin",
+        "module": "patients",
+        "permission": "delete-patients"
+    },
+    {
+        "role": "admin",
+        "module": "patients",
+        "permission": "edit-patients"
+    },
+    {
+        "role": "admin",
+        "module": "patients",
+        "permission": "view-patients"
+    },
+    {
+        "role": "admin",
+        "module": "pharmacy",
+        "permission": "dispense-medicines"
+    },
+    {
+        "role": "admin",
+        "module": "pharmacy",
+        "permission": "manage-medicines"
+    },
+    {
+        "role": "admin",
+        "module": "radiology",
+        "permission": "upload-radiology-reports"
+    },
+    {
+        "role": "admin",
+        "module": "radiology",
+        "permission": "view-radiology-requests"
+    },
+    {
+        "role": "admin",
+        "module": "reports",
+        "permission": "view-reports"
+    },
+    {
+        "role": "admin",
+        "module": "settings",
+        "permission": "manage-settings"
+    },
+    {
+        "role": "admin",
+        "module": "users",
+        "permission": "create-users"
+    },
+    {
+        "role": "admin",
+        "module": "users",
+        "permission": "delete-users"
+    },
+    {
+        "role": "admin",
+        "module": "users",
+        "permission": "edit-users"
+    },
+    {
+        "role": "admin",
+        "module": "users",
+        "permission": "manage-users"
+    },
+    {
+        "role": "admin",
+        "module": "users",
+        "permission": "view-users"
+    },
+    {
+        "role": "manager",
+        "module": "appointments",
+        "permission": "create-appointments"
+    },
+    {
+        "role": "manager",
+        "module": "appointments",
+        "permission": "edit-appointments"
+    },
+    {
+        "role": "manager",
+        "module": "appointments",
+        "permission": "view-appointments"
+    },
+    {
+        "role": "manager",
+        "module": "billing",
+        "permission": "view-invoices"
+    },
+    {
+        "role": "manager",
+        "module": "consultations",
+        "permission": "view-consultations"
+    },
+    {
+        "role": "manager",
+        "module": "laboratory",
+        "permission": "view-lab-requests"
+    },
+    {
+        "role": "manager",
+        "module": "patients",
+        "permission": "create-patients"
+    },
+    {
+        "role": "manager",
+        "module": "patients",
+        "permission": "edit-patients"
+    },
+    {
+        "role": "manager",
+        "module": "patients",
+        "permission": "view-patients"
+    },
+    {
+        "role": "manager",
+        "module": "pharmacy",
+        "permission": "manage-medicines"
+    },
+    {
+        "role": "manager",
+        "module": "radiology",
+        "permission": "view-radiology-requests"
+    },
+    {
+        "role": "manager",
+        "module": "reports",
+        "permission": "view-reports"
+    },
+    {
+        "role": "manager",
+        "module": "users",
+        "permission": "view-users"
+    },
+    {
+        "role": "doctor",
+        "module": "appointments",
+        "permission": "edit-appointments"
+    },
+    {
+        "role": "doctor",
+        "module": "appointments",
+        "permission": "view-appointments"
+    },
+    {
+        "role": "doctor",
+        "module": "consultations",
+        "permission": "create-consultations"
+    },
+    {
+        "role": "doctor",
+        "module": "consultations",
+        "permission": "view-consultations"
+    },
+    {
+        "role": "doctor",
+        "module": "laboratory",
+        "permission": "create-lab-requests"
+    },
+    {
+        "role": "doctor",
+        "module": "laboratory",
+        "permission": "view-lab-requests"
+    },
+    {
+        "role": "doctor",
+        "module": "patients",
+        "permission": "create-patients"
+    },
+    {
+        "role": "doctor",
+        "module": "patients",
+        "permission": "edit-patients"
+    },
+    {
+        "role": "doctor",
+        "module": "patients",
+        "permission": "view-patients"
+    },
+    {
+        "role": "doctor",
+        "module": "radiology",
+        "permission": "view-radiology-requests"
+    },
+    {
+        "role": "receptionist",
+        "module": "appointments",
+        "permission": "create-appointments"
+    },
+    {
+        "role": "receptionist",
+        "module": "appointments",
+        "permission": "edit-appointments"
+    },
+    {
+        "role": "receptionist",
+        "module": "appointments",
+        "permission": "view-appointments"
+    },
+    {
+        "role": "receptionist",
+        "module": "patients",
+        "permission": "create-patients"
+    },
+    {
+        "role": "receptionist",
+        "module": "patients",
+        "permission": "edit-patients"
+    },
+    {
+        "role": "receptionist",
+        "module": "patients",
+        "permission": "view-patients"
+    },
+    {
+        "role": "cashier",
+        "module": "billing",
+        "permission": "create-invoices"
+    },
+    {
+        "role": "cashier",
+        "module": "billing",
+        "permission": "manage-payments"
+    },
+    {
+        "role": "cashier",
+        "module": "billing",
+        "permission": "view-invoices"
+    },
+    {
+        "role": "cashier",
+        "module": "patients",
+        "permission": "view-patients"
+    },
+    {
+        "role": "cashier",
+        "module": "reports",
+        "permission": "view-reports"
+    },
+    {
+        "role": "laboratory_assistant",
+        "module": "laboratory",
+        "permission": "create-lab-requests"
+    },
+    {
+        "role": "laboratory_assistant",
+        "module": "laboratory",
+        "permission": "upload-lab-results"
+    },
+    {
+        "role": "laboratory_assistant",
+        "module": "laboratory",
+        "permission": "view-lab-requests"
+    },
+    {
+        "role": "laboratory_assistant",
+        "module": "patients",
+        "permission": "view-patients"
+    },
+    {
+        "role": "radiology_technician",
+        "module": "patients",
+        "permission": "view-patients"
+    },
+    {
+        "role": "radiology_technician",
+        "module": "radiology",
+        "permission": "upload-radiology-reports"
+    },
+    {
+        "role": "radiology_technician",
+        "module": "radiology",
+        "permission": "view-radiology-requests"
+    },
+    {
+        "role": "radiologist",
+        "module": "patients",
+        "permission": "view-patients"
+    },
+    {
+        "role": "radiologist",
+        "module": "radiology",
+        "permission": "upload-radiology-reports"
+    },
+    {
+        "role": "radiologist",
+        "module": "radiology",
+        "permission": "view-radiology-requests"
+    },
+    {
+        "role": "radiologist",
+        "module": "reports",
+        "permission": "view-reports"
+    },
+    {
+        "role": "physiotherapist",
+        "module": "appointments",
+        "permission": "view-appointments"
+    },
+    {
+        "role": "physiotherapist",
+        "module": "consultations",
+        "permission": "create-consultations"
+    },
+    {
+        "role": "physiotherapist",
+        "module": "consultations",
+        "permission": "view-consultations"
+    },
+    {
+        "role": "physiotherapist",
+        "module": "patients",
+        "permission": "view-patients"
+    }
+]

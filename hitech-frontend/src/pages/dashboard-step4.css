@@ -1,0 +1,263 @@
+﻿/* STEP 4 - PKT Clock and KPI Mini Graphs */
+
+.ht-dashboard .ht-dashboard-date {
+  min-width: 0;
+  align-items: center;
+}
+
+.ht-dashboard .ht-dashboard-time {
+  color: #0c477f;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.ht-dashboard .ht-dashboard-kpi {
+  position: relative;
+  isolation: isolate;
+  min-height: 148px;
+  padding-bottom: 28px;
+  overflow: hidden;
+}
+
+.ht-dashboard .ht-dashboard-kpi-content {
+  flex: 1 1 auto;
+  min-width: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.ht-dashboard .ht-dashboard-kpi-value {
+  font-variant-numeric: tabular-nums;
+}
+
+.ht-dashboard .ht-dashboard-kpi-note {
+  position: relative;
+  z-index: 1;
+  max-width: 142px;
+  margin-top: 8px;
+  line-height: 1.35;
+}
+
+.ht-dashboard .ht-kpi-sparkline {
+  position: absolute;
+  z-index: 0;
+  right: 12px;
+  bottom: 12px;
+  width: clamp(65px, 32%, 112px);
+  color: var(--kpi-color, #0878ff);
+  pointer-events: none;
+}
+
+.ht-dashboard .ht-kpi-sparkline svg {
+  display: block;
+  width: 100%;
+  height: 42px;
+  overflow: visible;
+  filter: drop-shadow(
+    0 3px 3px rgba(8, 80, 180, 0.08)
+  );
+}
+
+.ht-dashboard .ht-kpi-sparkline small {
+  display: block;
+  overflow: hidden;
+  color: #60748e;
+  font-size: 9px;
+  font-weight: 500;
+  line-height: 1.2;
+  text-align: right;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.ht-dashboard .ht-kpi-history-unavailable {
+  position: absolute;
+  right: 13px;
+  bottom: 12px;
+  color: #8b9aaf;
+  font-size: 9px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+@media (max-width: 767.98px) {
+  .ht-dashboard .ht-dashboard-kpi {
+    min-height: 153px;
+  }
+
+  .ht-dashboard .ht-dashboard-kpi-note {
+    max-width: 100%;
+    margin-bottom: 25px;
+  }
+
+  .ht-dashboard .ht-kpi-sparkline {
+    width: 80px;
+    right: 11px;
+    bottom: 8px;
+  }
+
+  .ht-dashboard .ht-kpi-sparkline svg {
+    height: 30px;
+  }
+
+  .ht-dashboard .ht-kpi-history-unavailable {
+    right: 10px;
+    bottom: 7px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .ht-dashboard .ht-dashboard-time {
+    font-size: 11px;
+  }
+}
+
+@media print {
+  .ht-dashboard .ht-dashboard-kpi {
+    overflow: visible;
+  }
+}
+
+/* STEP 7.3 VERIFIED FIX - START */
+
+/* KPI cards: separate text and graph */
+
+body .hitech-shell .ht-dashboard .ht-dashboard-kpi {
+    display: grid !important;
+
+    grid-template-columns: 49px minmax(0, 1fr) !important;
+    grid-template-rows: minmax(0, auto) 36px !important;
+
+    column-gap: 12px;
+    row-gap: 8px;
+
+    align-items: start;
+    align-content: space-between;
+
+    min-width: 0;
+    min-height: 180px;
+
+    padding: 18px 16px 13px;
+}
+
+/* KPI icon */
+
+body .hitech-shell .ht-dashboard .ht-dashboard-kpi-icon {
+    grid-column: 1;
+    grid-row: 1;
+
+    width: 49px;
+    height: 49px;
+    flex: none;
+}
+
+/* KPI text */
+
+body .hitech-shell .ht-dashboard .ht-dashboard-kpi-content {
+    grid-column: 2;
+    grid-row: 1;
+
+    min-width: 0;
+    width: 100%;
+}
+
+/* Mini graph: no absolute positioning */
+
+body .hitech-shell .ht-dashboard .ht-kpi-sparkline {
+    position: static !important;
+    inset: auto !important;
+
+    grid-column: 1 / -1;
+    grid-row: 2;
+
+    justify-self: end;
+    align-self: end;
+
+    width: 105px;
+    max-width: 100%;
+
+    margin: 0;
+    pointer-events: none;
+}
+
+body .hitech-shell .ht-dashboard .ht-kpi-sparkline svg {
+    display: block;
+    width: 100%;
+    height: 25px;
+}
+
+/* No trend history label */
+
+body .hitech-shell .ht-dashboard .ht-kpi-history-unavailable {
+    position: static !important;
+    inset: auto !important;
+
+    grid-column: 1 / -1;
+    grid-row: 2;
+
+    justify-self: end;
+    align-self: end;
+}
+
+/* Desktop appointments table */
+
+@media (min-width: 960px) {
+
+    body .hitech-shell .ht-dashboard .ht-appointments-table-scroll {
+        max-width: 100%;
+        overflow-x: clip;
+    }
+
+    body .hitech-shell .ht-dashboard .ht-appointments-table {
+        width: 100%;
+        min-width: 0 !important;
+        table-layout: fixed;
+    }
+
+    body .hitech-shell .ht-dashboard .ht-appointments-table th,
+    body .hitech-shell .ht-dashboard .ht-appointments-table td {
+        padding-left: 6px;
+        padding-right: 6px;
+        overflow-wrap: anywhere;
+        white-space: normal;
+    }
+
+    body .hitech-shell .ht-dashboard .ht-appointments-table th:nth-child(1) {
+        width: 7%;
+    }
+
+    body .hitech-shell .ht-dashboard .ht-appointments-table th:nth-child(2) {
+        width: 25%;
+    }
+
+    body .hitech-shell .ht-dashboard .ht-appointments-table th:nth-child(3) {
+        width: 18%;
+    }
+
+    body .hitech-shell .ht-dashboard .ht-appointments-table th:nth-child(4) {
+        width: 27%;
+    }
+
+    body .hitech-shell .ht-dashboard .ht-appointments-table th:nth-child(5) {
+        width: 23%;
+    }
+}
+
+/* Preserve responsive cards */
+
+@media (max-width: 575.98px) {
+
+    body .hitech-shell .ht-dashboard .ht-dashboard-kpi {
+        grid-template-columns: 44px minmax(0, 1fr) !important;
+    }
+
+    body .hitech-shell .ht-dashboard .ht-dashboard-kpi-icon {
+        width: 44px;
+        height: 44px;
+    }
+}
+
+/* STEP 7.3 VERIFIED FIX - END */
+

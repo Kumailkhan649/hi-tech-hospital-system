@@ -1,0 +1,169 @@
+.htnc-launch {
+  padding: 10px 15px;
+  border: 1px solid #bad0ec;
+  border-radius: 13px;
+  background: linear-gradient(145deg,#ffffff,#e1edff);
+  color: #174e8a;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 4px 6px 13px rgba(34,91,165,.17);
+}
+.htnc-launch:hover {
+  transform: translateY(-3px);
+  color: #123d74;
+  box-shadow: 6px 10px 20px rgba(34,91,165,.24);
+}
+.htnc-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 18px;
+  background: rgba(10,27,52,.56);
+}
+.htnc-dialog {
+  display: flex;
+  flex-direction: column;
+  width: min(850px,100%);
+  max-height: 90vh;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #f3f7fe;
+  color: #173b67;
+  box-shadow: 0 25px 65px rgba(15,40,83,.3);
+}
+.htnc-header,
+.htnc-toolbar,
+.htnc-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 17px 22px;
+}
+.htnc-header {
+  background: linear-gradient(120deg,#e2efff,#f9fcff);
+}
+.htnc-header h2 {
+  margin: 0;
+  font-size: 21px;
+}
+.htnc-header p {
+  margin: 5px 0 0;
+  color: #6680a0;
+}
+.htnc-dialog button {
+  padding: 9px 14px;
+  border: 1px solid #c4d5eb;
+  border-radius: 11px;
+  background: white;
+  color: #184d87;
+  font-weight: 600;
+  cursor: pointer;
+}
+.htnc-dialog button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 15px rgba(39,92,156,.16);
+}
+.htnc-dialog button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+.htnc-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px 20px;
+}
+.htnc-item {
+  padding: 16px;
+  margin: 10px 0;
+  border: 1px solid #dbe5f4;
+  border-radius: 15px;
+  background: #ffffff;
+  box-shadow: 3px 5px 12px rgba(34,80,145,.09);
+}
+.htnc-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 5px 10px 20px rgba(34,80,145,.15);
+}
+.htnc-item-head,
+.htnc-meta {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.htnc-item p {
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+.htnc-meta {
+  font-size: 12px;
+  color: #657e9d;
+}
+.htnc-unread {
+  color: #0764ad;
+  font-weight: 700;
+}
+.htnc-read {
+  color: #52816c;
+}
+.htnc-error {
+  padding: 12px 22px;
+  color: #b42339;
+}
+.htnc-empty {
+  padding: 30px;
+  text-align: center;
+  color: #6682a4;
+}
+@media(max-width:650px) {
+  .htnc-header,.htnc-toolbar,.htnc-footer {
+    padding: 12px;
+  }
+  .htnc-launch {
+    padding: 7px;
+    font-size: 11px;
+  }
+}
+
+/* Super Admin option inside original notification dropdown */
+.ht5-notifications .htnc-menu-action {
+    display: block;
+    width: 100%;
+    margin: 8px 0;
+    padding: 11px 14px;
+    border: 1px solid #bcd2f1;
+    border-radius: 12px;
+    background: linear-gradient(145deg, #ffffff, #e8f2ff);
+    color: #174e87;
+    font-size: 13px;
+    font-weight: 700;
+    text-align: left;
+    cursor: pointer;
+    box-shadow:
+        3px 5px 12px rgba(28, 80, 150, .12),
+        inset 1px 1px 2px #ffffff;
+}
+
+.ht5-notifications .htnc-menu-action:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(145deg, #ffffff, #dceaff);
+    color: #103f77;
+    box-shadow: 5px 8px 17px rgba(28, 80, 150, .19);
+}
+
+.ht5-notifications .htnc-menu-action:focus-visible {
+    outline: 3px solid #528fe1;
+    outline-offset: 2px;
+}
+/* HITECH STEP58B — Super Admin history filtering */
+.htnc-filters {display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:11px;padding:0 22px 13px}
+.htnc-filters label {display:grid;gap:4px;color:#567390;font-size:12px;font-weight:650}
+.htnc-filters select {min-width:0;width:100%;border:1px solid #c5d8ee;border-radius:10px;padding:9px 10px;background:#fff;color:#184d87}
+.htnc-item {transition:transform .2s ease,box-shadow .2s ease}
+.htnc-filters select:focus-visible {outline:2px solid #4385e3;outline-offset:2px}
+@media(max-width:650px) {.htnc-filters{grid-template-columns:1fr;gap:8px;padding:0 12px 12px}}
+@media(prefers-reduced-motion:reduce) {.htnc-item{transition:none}.htnc-item:hover{transform:none}}

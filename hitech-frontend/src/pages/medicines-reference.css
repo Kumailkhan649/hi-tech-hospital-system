@@ -1,0 +1,611 @@
+
+.hm-page{--hm-navy:#0c2856;--hm-blue:#0868f5;--hm-border:#e5edf7;--hm-muted:#63799f;color:var(--hm-navy);padding:0 22px 30px;min-width:0;font-family:inherit}
+.hm-page *{box-sizing:border-box}
+.hm-page button,.hm-page input,.hm-page select{font:inherit}
+.hm-page button{cursor:pointer}
+.hm-page button:disabled{cursor:not-allowed;opacity:.5}
+.hm-hero{position:relative;display:flex;align-items:center;gap:24px;min-height:150px;margin:0 -22px 16px;padding:22px 24px;overflow:hidden;background:linear-gradient(105deg,#f8fbff 0%,#e8f5ff 47%,#d9effc 75%,#f5fbff 100%)}
+.hm-heading{position:relative;z-index:2;flex:1 1 38%;min-width:280px}
+.hm-breadcrumb{display:flex;align-items:center;gap:7px;color:#526d9a;font-size:12px;margin-bottom:9px}
+.hm-breadcrumb a{color:#526d9a;text-decoration:none}
+.hm-breadcrumb strong{color:var(--hm-navy)}
+.hm-heading h1{font-size:31px;line-height:1.15;letter-spacing:-.7px;margin:0 0 7px;font-weight:800}
+.hm-heading p{font-size:13px;color:#44618f;margin:0}
+.hm-hero-quote{position:relative;z-index:2;font-size:15px;line-height:1.35;font-style:italic;font-weight:600;min-width:146px}
+.hm-hero-quote span{display:block;margin-top:10px;width:30px;height:3px;background:#118bff;border-radius:8px}
+.hm-hero-art{position:relative;align-self:stretch;flex:1;min-width:155px;display:flex;align-items:center;justify-content:center;gap:12px;color:#158bce;filter:drop-shadow(0 9px 14px #258dd433)}
+.hm-hero-art>svg{position:relative;z-index:1;transform:rotate(-27deg)}
+.hm-hero-art>svg+svg{transform:rotate(5deg);color:#22c6c1}
+.hm-orbit{position:absolute;border:1px solid #58c5ea55;border-radius:50%;background:#fff7}
+.hm-orbit-one{width:170px;height:93px;transform:rotate(-25deg)}
+.hm-orbit-two{width:240px;height:125px;transform:rotate(22deg);background:none}
+.hm-hero-end{z-index:2;display:flex;align-items:center;gap:12px;min-width:160px;font-size:14px;font-weight:600;font-style:italic}
+.hm-hero-end svg{color:#007cff;filter:drop-shadow(0 4px 5px #1368d366)}
+.hm-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:14px}
+.hm-stat{position:relative;text-align:left;border:1px solid var(--hm-border);background:#fff;border-radius:12px;min-height:106px;display:flex;align-items:center;gap:12px;padding:16px;box-shadow:0 4px 15px #264d7a0a;overflow:hidden;color:var(--hm-navy);transition:border-color .15s,box-shadow .15s}
+.hm-stat:hover,.hm-stat.hm-active{border-color:#b9d8ff;box-shadow:0 5px 18px #0873fa1a}
+.hm-stat-icon{width:49px;height:49px;border-radius:50%;display:grid;place-items:center;flex:none}
+.hm-blue .hm-stat-icon{background:#e3f0ff;color:#0774f7}
+.hm-green .hm-stat-icon{background:#dff9ee;color:#07b87e}
+.hm-orange .hm-stat-icon{background:#fff0dc;color:#ff9b12}
+.hm-red .hm-stat-icon{background:#ffecf0;color:#f83c69}
+.hm-stat-copy{position:relative;z-index:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.hm-stat-copy small{font-size:12px;color:#253d65;font-weight:600}
+.hm-stat-copy strong{font-size:27px;letter-spacing:-1px;line-height:1.2}
+.hm-stat-copy>span{font-size:10px;color:#6d83a6}
+.hm-stat-bars{position:absolute;right:14px;bottom:12px;display:flex;align-items:end;gap:4px;height:35px;opacity:.65}
+.hm-stat-bars i{display:block;width:8px;border-radius:5px 5px 2px 2px;background:linear-gradient(0deg,#b6e1ff,#388ffe)}
+.hm-stat-bars i:nth-child(1){height:10px}
+.hm-stat-bars i:nth-child(2){height:18px}
+.hm-stat-bars i:nth-child(3){height:34px}
+.hm-stat-bars i:nth-child(4){height:23px}
+.hm-green .hm-stat-bars i{background:linear-gradient(0deg,#a7f5d7,#06c793)}
+.hm-orange .hm-stat-bars i{background:linear-gradient(0deg,#ffd5aa,#ff9b4c)}
+.hm-red .hm-stat-bars i{background:linear-gradient(0deg,#ffccd9,#f64d79)}
+.hm-toolbar{display:grid;grid-template-columns:minmax(190px,2.4fr) minmax(130px,1.05fr) minmax(135px,1.05fr) minmax(145px,1.1fr) auto auto;align-items:center;gap:10px;padding:10px;background:#fff;border:1px solid var(--hm-border);border-radius:12px;margin-bottom:12px;box-shadow:0 3px 12px #2a518509}
+.hm-search{display:flex;align-items:center;gap:8px;padding:0 12px;color:#315d99;background:#f7faff;border:1px solid #edf2fa;border-radius:8px;min-width:0;height:38px}
+.hm-search input{width:100%;border:0;outline:0;background:transparent;color:var(--hm-navy);font-size:12px;min-width:0}
+.hm-search input::placeholder{color:#8497b5}
+.hm-toolbar select,.hm-pagination select{appearance:auto;height:38px;border:1px solid #e4ebf5;border-radius:8px;background:#fff;color:#274270;padding:0 9px;font-size:12px;min-width:0;width:100%}
+.hm-primary,.hm-reset{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid transparent;border-radius:8px;padding:0 14px;height:38px;white-space:nowrap;font-size:12px;font-weight:600}
+.hm-primary{background:#0967f0;color:#fff;box-shadow:0 4px 11px #1371ef25}
+.hm-primary:hover{background:#0058dc}
+.hm-reset{background:#fff;border-color:#e5edf7;color:#25416e}
+.hm-reset:hover{background:#f4f8ff}
+.hm-notice{margin:9px 0;padding:10px 12px;border-radius:8px;display:flex;align-items:center;gap:8px;font-size:12px;border:1px solid}
+.hm-notice button{margin-left:auto;border:0;background:transparent;color:inherit;font-weight:700}
+.hm-success{color:#127548;background:#edf9f3;border-color:#b9e5cf}
+.hm-error{color:#b12d3c;background:#fff2f4;border-color:#f4bcc5}
+.hm-layout{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(310px,.9fr);gap:14px;align-items:start}
+.hm-panel{min-width:0;background:#fff;border:1px solid var(--hm-border);border-radius:12px;box-shadow:0 4px 18px #345d930a;overflow:hidden}
+.hm-panel-top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:15px 16px 13px}
+.hm-panel-top h2{display:flex;align-items:center;gap:8px;margin:0;font-size:15px;font-weight:800;color:var(--hm-navy)}
+.hm-panel-top h2 svg{color:#076bea}
+.hm-panel-top h2 span{color:#637fa8}
+.hm-refresh{display:grid;place-items:center;width:27px;height:27px;border:1px solid #e1ebf8;background:#f7fbff;border-radius:6px;color:#0870ee}
+.hm-table-wrap{width:100%;overflow-x:auto}
+.hm-table{border-collapse:collapse;width:100%;min-width:850px;font-size:12px;text-align:left;color:#244374}
+.hm-table thead{background:#f1f6fd}
+.hm-table th{height:40px;padding:9px 9px;font-size:11px;font-weight:700;white-space:nowrap}
+.hm-table th button{background:transparent;border:0;color:inherit;padding:0;font-weight:700}
+.hm-table td{border-top:1px solid #edf2f8;padding:8px 9px;vertical-align:middle;height:48px}
+.hm-table tbody tr:hover{background:#f8fbff}
+.hm-table tbody tr.hm-row-selected{background:#f0f7ff}
+.hm-medicine-cell{display:flex;align-items:center;text-align:left;gap:8px;background:transparent;color:#163462;border:0;padding:0;white-space:nowrap}
+.hm-medicine-cell strong{font-size:12px}
+.hm-mini-icon{display:grid;place-items:center;width:28px;height:28px;flex:none;border-radius:50%}
+.hm-mini-icon.hm-in{background:#e0f0ff;color:#0876f3}
+.hm-mini-icon.hm-low{background:#fff0d9;color:#f6940d}
+.hm-mini-icon.hm-out{background:#ffe7eb;color:#f13b5a}
+.hm-badge{display:inline-block;padding:5px 8px;border-radius:20px;font-size:10px;font-weight:700;white-space:nowrap}
+.hm-badge-in{color:#07894f;background:#dcf8e9}
+.hm-badge-low{color:#cd760b;background:#fff0d7}
+.hm-badge-out{color:#d42c48;background:#ffe3e9}
+.hm-expiry-mini{display:block;margin-top:5px;color:#d65431;font-size:10px}
+.hm-row-actions{display:flex;gap:3px;white-space:nowrap}
+.hm-row-actions button{width:27px;height:28px;border:0;background:transparent;color:#31598b;border-radius:5px;display:grid;place-items:center}
+.hm-row-actions button:hover{background:#e7f0ff;color:#005fe0}
+.hm-row-actions button:last-child:hover{background:#ffeaef;color:#cb2643}
+.hm-placeholder{text-align:center!important;height:180px!important;color:#7188a8}
+.hm-placeholder svg{vertical-align:middle;margin-right:6px}
+.hm-pagination{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:15px 13px;color:#5e789f;font-size:11px}
+.hm-page-buttons{display:flex;align-items:center;gap:5px}
+.hm-page-buttons button{height:31px;min-width:29px;display:grid;place-items:center;color:#315e98;background:#f7faff;border:1px solid #e7edf6;border-radius:7px}
+.hm-page-buttons span{white-space:nowrap;padding:0 5px}
+.hm-pagination select{width:95px;height:31px}
+.hm-aside{display:flex;flex-direction:column;gap:12px;min-width:0}
+.hm-link{display:flex;align-items:center;gap:5px;border:0;background:transparent;color:#0066ee;font-size:12px;font-weight:700}
+.hm-detail-lead{display:flex;gap:10px;align-items:center;padding:4px 14px 14px}
+.hm-detail-icon{width:45px;height:45px;display:grid;place-items:center;background:#eef6ff;color:#1689fb;border-radius:12px;flex:none}
+.hm-detail-lead>div{min-width:0;flex:1;display:flex;flex-direction:column;gap:4px}
+.hm-detail-lead strong{font-size:13px}
+.hm-detail-lead small{font-size:10px;color:#6c83a6}
+.hm-details-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 14px;margin:0;padding:8px 15px 18px}
+.hm-details-grid div{min-width:0}
+.hm-details-grid dt{color:#7187a7;font-size:10px;margin-bottom:5px}
+.hm-details-grid dd{margin:0;color:#203d6b;font-size:12px;font-weight:600;overflow-wrap:anywhere}
+.hm-muted{padding:8px 15px 17px;margin:0;color:#768aa7;font-size:12px}
+.hm-action-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:0 14px 15px}
+.hm-action-grid button{display:flex;align-items:center;justify-content:center;gap:7px;padding:10px 5px;min-height:36px;background:#f8fbff;border:1px solid #edf2f9;border-radius:8px;color:#1165d8;font-size:11px;font-weight:700}
+.hm-action-grid button:hover{background:#edf6ff}
+.hm-alert-list{padding:0 14px 12px}
+.hm-alert-list button{display:flex;align-items:center;gap:9px;width:100%;padding:9px 2px;background:transparent;border:0;border-bottom:1px solid #ecf1f6;color:#203c68;text-align:left}
+.hm-alert-list button:last-child{border:0}
+.hm-alert-list strong{font-size:11px;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hm-alert-list small{color:#6981a4;font-size:10px;white-space:nowrap}
+.hm-alert-list>button>svg{color:#567cab}
+.hm-alert-symbol{width:27px;height:27px;border-radius:50%;display:grid;place-items:center;background:#fff0d9;color:#f29813;flex:none}
+.hm-modal-backdrop{position:fixed;inset:0;z-index:2000;background:#06172e80;display:grid;place-items:center;padding:16px}
+.hm-modal{width:min(560px,100%);max-height:90vh;overflow-y:auto;background:#fff;border-radius:15px;box-shadow:0 20px 65px #041b3550}
+.hm-modal-title{padding:17px 20px;border-bottom:1px solid #e7eef7;display:flex;align-items:center;justify-content:space-between}
+.hm-modal-title h2{margin:0;font-size:19px}
+.hm-modal-title button{border:0;background:#f3f7fc;color:#526b92;border-radius:7px;width:30px;height:30px;display:grid;place-items:center}
+.hm-modal form>.hm-notice{margin:13px 20px 0}
+.hm-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;padding:19px 20px}
+.hm-form-grid label{display:flex;flex-direction:column;gap:6px;color:#29456f;font-size:12px;font-weight:650}
+.hm-form-grid input{height:38px;border:1px solid #dce7f3;border-radius:8px;padding:0 10px;background:#fbfdff;color:#183762;min-width:0;outline:none}
+.hm-form-grid input:focus{border-color:#3f92f5;box-shadow:0 0 0 3px #1683fa1c}
+.hm-form-hint{grid-column:1/-1;margin:0;font-size:13px;color:#647b9d}
+.hm-modal-footer{padding:14px 20px;border-top:1px solid #e7eef7;display:flex;justify-content:flex-end;gap:9px}
+@keyframes hm-rotate{to{transform:rotate(360deg)}}
+.hm-spin{animation:hm-rotate 1s linear infinite}
+@media(max-width:1350px){
+.hm-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hm-toolbar{grid-template-columns:repeat(3,minmax(0,1fr))}
+.hm-search{grid-column:span 2}
+.hm-layout{grid-template-columns:minmax(0,1.7fr) minmax(290px,.9fr)}
+.hm-hero-quote{display:none}
+}
+@media(max-width:1080px){
+.hm-layout{grid-template-columns:1fr}
+.hm-aside{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.hm-details{grid-row:span 2}
+.hm-hero-end{display:none}
+}
+@media(max-width:700px){
+.hm-page{padding:0 12px 22px}
+.hm-hero{margin:0 -12px 13px;padding:20px 14px;min-height:125px}
+.hm-heading{min-width:0}
+.hm-heading h1{font-size:26px}
+.hm-heading p{font-size:12px}
+.hm-hero-art{display:none}
+.hm-toolbar{grid-template-columns:repeat(2,minmax(0,1fr));padding:9px}
+.hm-search{grid-column:1/-1}
+.hm-toolbar select{min-width:0}
+.hm-toolbar .hm-primary{grid-column:2}
+.hm-stats{gap:8px}
+.hm-stat{padding:12px;min-height:94px}
+.hm-stat-icon{width:38px;height:38px}
+.hm-stat-icon svg{width:22px}
+.hm-stat-copy strong{font-size:23px}
+.hm-stat-bars{display:none}
+.hm-aside{grid-template-columns:1fr}
+.hm-details{grid-row:auto}
+.hm-pagination{justify-content:center}
+.hm-panel-top h2{font-size:14px}
+}
+@media(max-width:400px){
+.hm-stat-copy small{font-size:10px}
+.hm-stat-copy>span{font-size:9px}
+.hm-stat{gap:7px;padding:9px}
+.hm-form-grid{grid-template-columns:1fr}
+.hm-action-grid{grid-template-columns:1fr}
+}
+
+.hm-table tbody tr.hm-selectable {
+  cursor: pointer;
+  transition: background-color .15s ease;
+}
+
+.hm-table tbody tr.hm-selectable:hover {
+  background: #edf5ff;
+}
+
+.hm-table tbody tr.hm-selectable.hm-row-selected {
+  background: #e5f1ff;
+}
+
+.hm-table tbody tr.hm-selectable:focus-visible {
+  outline: 2px solid #0875f5;
+  outline-offset: -2px;
+}
+
+.hm-page-picker {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  white-space: nowrap;
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
+}
+
+.hm-page-picker select {
+  min-width: 58px;
+  height: 34px;
+  padding: 4px 8px;
+  border: 1px solid #dbe4f0;
+  border-radius: 8px;
+  background: #fff;
+  color: #172b4d;
+  font: inherit;
+  cursor: pointer;
+}
+
+.hm-page-picker select:focus-visible {
+  outline: 2px solid #0875f5;
+  outline-offset: 2px;
+}
+
+.hm-page-picker select:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* Integrated medicine source review */
+.hm-layout.hm-integrated-review-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+}
+
+.hm-integrated-review-layout > .hm-inventory {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-width: 0;
+}
+
+.hm-integrated-review-layout .hm-embedded-review {
+    width: 100%;
+    min-width: 0;
+    margin-bottom: 16px;
+    overflow-x: auto;
+}
+
+.hm-integrated-review-layout .hm-embedded-review table {
+    width: 100%;
+}
+
+/* Hide the empty active-stock table, not the imported review data. */
+.hm-integrated-review-layout .hm-review-only > .hm-table-wrap,
+.hm-integrated-review-layout .hm-review-only > .hm-pagination {
+    display: none;
+}
+
+/* Preserve the existing action panels below the full-width list. */
+.hm-integrated-review-layout > .hm-aside {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: 14px;
+    min-width: 0;
+}
+
+@media (max-width: 1100px) {
+    .hm-integrated-review-layout > .hm-aside {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* HITECH_MEDICINES_RIGHT_SIDEBAR_FIX */
+
+/* Restore original left/right layout */
+.hm-layout.hm-integrated-review-layout {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(290px, 380px) !important;
+    align-items: start !important;
+    gap: 16px !important;
+}
+
+/* Medicine list stays on the left */
+.hm-integrated-review-layout > .hm-inventory {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    height: auto !important;
+    align-self: start !important;
+}
+
+/* Medicine Details, Quick Actions and Alerts on right */
+.hm-integrated-review-layout > .hm-aside {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 14px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+}
+
+.hm-integrated-review-layout > .hm-aside > * {
+    width: 100% !important;
+    min-width: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+/* Remove additional nested card appearance */
+.hm-integrated-review-layout .hm-embedded-review {
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+}
+
+.hm-integrated-review-layout .hm-embedded-review > :first-child {
+    margin: 0 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+/* Remove empty active-inventory table and pagination */
+.hm-integrated-review-layout
+.hm-inventory.hm-review-only > .hm-table-wrap,
+
+.hm-integrated-review-layout
+.hm-inventory.hm-review-only > .hm-pagination {
+    display: none !important;
+}
+
+/* Also prevent the empty inventory placeholder from
+   producing an unnecessary card below the source list */
+.hm-integrated-review-layout
+.hm-inventory > .hm-table-wrap:has(.hm-placeholder) {
+    display: none !important;
+}
+
+/* Keep review data table inside the left column */
+.hm-integrated-review-layout
+.hm-embedded-review table {
+    width: 100%;
+}
+
+.hm-integrated-review-layout
+.hm-embedded-review .table-responsive {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+/* Responsive layout for smaller screens */
+@media (max-width: 1100px) {
+    .hm-layout.hm-integrated-review-layout {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+
+    .hm-integrated-review-layout > .hm-inventory {
+        grid-column: 1 !important;
+        grid-row: auto !important;
+    }
+
+    .hm-integrated-review-layout > .hm-aside {
+        grid-column: 1 !important;
+        grid-row: auto !important;
+        display: grid !important;
+        grid-template-columns: repeat(
+            auto-fit,
+            minmax(240px, 1fr)
+        ) !important;
+    }
+}
+
+
+/* HITECH_MEDICINES_FLICKER_FIX_V1 */
+
+/* Keep scrollbar width stable while Medicines page is mounted */
+html:has(.hm-integrated-review-layout) {
+    scrollbar-gutter: stable;
+}
+
+body:has(.hm-integrated-review-layout) {
+    scrollbar-gutter: stable;
+}
+
+/* Stop hover-induced movement of major layout panels */
+.hm-integrated-review-layout > .hm-inventory,
+.hm-integrated-review-layout > .hm-aside,
+.hm-integrated-review-layout > .hm-aside > .hm-panel {
+    transform: none !important;
+    translate: none !important;
+    scale: 1 !important;
+    animation: none !important;
+    min-width: 0 !important;
+}
+
+/* Stop repeated hover position changes */
+.hm-integrated-review-layout > .hm-inventory:hover,
+.hm-integrated-review-layout > .hm-aside:hover,
+.hm-integrated-review-layout > .hm-aside > .hm-panel:hover {
+    transform: none !important;
+    translate: none !important;
+    scale: 1 !important;
+    animation: none !important;
+}
+
+/* Stabilize controls in the right-hand panels */
+.hm-integrated-review-layout > .hm-aside button,
+.hm-integrated-review-layout > .hm-aside a,
+.hm-integrated-review-layout > .hm-aside button:hover,
+.hm-integrated-review-layout > .hm-aside a:hover {
+    transform: none !important;
+    translate: none !important;
+    scale: 1 !important;
+}
+
+/* Stop review buttons from shifting beneath the pointer */
+.hm-integrated-review-layout .hm-embedded-review button:hover {
+    transform: none !important;
+    translate: none !important;
+    scale: 1 !important;
+}
+
+/* Keep the original two-column layout stable */
+.hm-layout.hm-integrated-review-layout {
+    display: grid !important;
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(290px, 380px) !important;
+    align-items: start !important;
+    gap: 16px !important;
+}
+
+/* Medicine list remains in the left column */
+.hm-integrated-review-layout > .hm-inventory {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    align-self: start !important;
+    height: auto !important;
+}
+
+/* Right-side cards stay in a fixed column */
+.hm-integrated-review-layout > .hm-aside {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 14px !important;
+    margin: 0 !important;
+}
+
+/* Eliminate animated card movement without disabling clicks */
+.hm-integrated-review-layout > .hm-aside > .hm-panel {
+    position: relative;
+    width: 100%;
+    transition-property:
+        background-color,
+        border-color,
+        box-shadow !important;
+    transition-duration: 120ms !important;
+}
+
+/* Keep source table width within its own container */
+.hm-integrated-review-layout .hm-embedded-review {
+    max-width: 100%;
+    min-width: 0;
+}
+
+/* Prevent scroll anchoring from moving the table on refresh */
+.hm-integrated-review-layout .hm-embedded-review {
+    overflow-anchor: none;
+}
+
+/* Preserve the responsive layout */
+@media (max-width: 1100px) {
+    .hm-layout.hm-integrated-review-layout {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+
+    .hm-integrated-review-layout > .hm-inventory {
+        grid-column: 1 !important;
+        grid-row: auto !important;
+    }
+
+    .hm-integrated-review-layout > .hm-aside {
+        grid-column: 1 !important;
+        grid-row: auto !important;
+    }
+}
+
+
+/* HITECH_ACTIVE_MEDICINE_EDIT_STOCK_V1 */
+
+.hm-modal.hm-modal-edit {
+    width: min(760px, calc(100vw - 28px));
+    max-height: min(90dvh, 780px);
+}
+
+.hm-modal-edit .hm-modal-title {
+    padding: 19px 23px 14px;
+    border-bottom: none;
+}
+
+.hm-modal-edit .hm-form-grid {
+    padding: 17px 23px;
+    gap: 14px 16px;
+}
+
+.hm-modal-edit .hm-form-grid input {
+    height: 42px;
+    background: #fff;
+    border: 1px solid #ccdaeb;
+    border-radius: 9px;
+}
+
+.hm-modal-edit .hm-edit-intro {
+    margin: 0;
+    padding: 0 23px 12px;
+    color: #6d809d;
+    font-size: 13px;
+}
+
+.hm-modal-edit .hm-edit-stock-panel {
+    margin: 2px 23px 15px;
+    background: #f3f8ff;
+    border: 1px solid #d6e5fa;
+    border-radius: 10px;
+    padding: 14px;
+}
+
+.hm-modal-edit .hm-edit-stock-heading {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+    color: #153e74;
+}
+
+.hm-modal-edit .hm-edit-stock-heading span {
+    color: #47688c;
+    font-size: 12px;
+}
+
+.hm-modal-edit .hm-edit-stock-controls {
+    display: flex;
+    gap: 12px;
+    align-items: end;
+}
+
+.hm-modal-edit .hm-edit-stock-controls label {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.hm-modal-edit .hm-edit-stock-controls input {
+    height: 41px;
+    min-width: 0;
+    padding: 0 12px;
+    background: #fff;
+    border: 1px solid #c8d9ef;
+    border-radius: 8px;
+}
+
+.hm-modal-edit .hm-edit-stock-controls button {
+    height: 41px;
+}
+
+.hm-modal-edit .hm-edit-stock-panel small {
+    display: block;
+    margin-top: 8px;
+    color: #5e7496;
+}
+
+.hm-modal-edit .hm-edit-stock-success {
+    margin: 9px 0 0;
+    color: #17633a;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+@media (max-width: 600px) {
+    .hm-modal-edit .hm-edit-stock-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hm-modal-edit .hm-form-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* HITECH_SOURCE_STYLE_EDIT_V2 */
+.hm-modal.hm-modal-edit { width: min(760px, calc(100vw - 24px)); max-height: 92dvh; overflow-y: auto; }
+.hm-modal-edit .hm-source-form-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 13px 16px; padding: 16px 23px; }
+.hm-modal-edit .hm-source-form-grid > label { min-width: 0; display:flex; flex-direction:column; gap:7px; font-size:12px; font-weight:650; }
+.hm-modal-edit .hm-source-form-grid input, .hm-modal-edit .hm-source-form-grid select, .hm-modal-edit .hm-source-form-grid textarea { width: 100%; box-sizing:border-box; border:1px solid #ccdaeb; border-radius:9px; padding:10px; min-height:41px; color:#243f64; background:#fff; font:inherit; }
+.hm-modal-edit .hm-source-form-grid textarea { min-height:75px; resize:vertical; }
+.hm-modal-edit .hm-source-wide-field, .hm-modal-edit .hm-source-meta-notice { grid-column:1 / -1; }
+.hm-modal-edit .hm-source-meta-notice { margin:0; padding:8px; border-radius:8px; background:#eef5ff; font-size:12px; }
+@media(max-width:600px) { .hm-modal-edit .hm-source-form-grid { grid-template-columns:1fr; } }

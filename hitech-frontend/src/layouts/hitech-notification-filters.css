@@ -1,0 +1,27 @@
+/* HITECH STEP58B — role-scoped notification UI */
+.ht5-bell {position:relative}
+.ht58-bell-count {position:absolute;top:-5px;right:-7px;min-width:17px;height:17px;padding:0 4px;border-radius:10px;background:#1766d3;color:#fff;display:grid;place-items:center;font-size:10px;font-weight:700;line-height:1}
+.ht5-notifications.ht58-notifications {padding:10px 12px 12px;border:1px solid #cedef1;border-radius:16px;box-shadow:0 17px 42px rgba(16,52,103,.16);background:#f7faff;color:#12365e}
+.ht58-heading {display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
+.ht58-heading-actions {display:flex;gap:6px;align-items:center}
+.ht58-action,.ht58-pages button {border:1px solid #d1e0f1;border-radius:8px;padding:5px 9px;color:#14508b;background:#fff;font-weight:600;font-size:11px;cursor:pointer}
+.ht58-filters {display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:8px;margin:10px 0 8px}
+.ht58-filters label {font-size:11px;display:grid;gap:4px;color:#4c6380;font-weight:650}
+.ht58-filters select {width:100%;min-width:0;padding:8px;border:1px solid #c7d9ee;border-radius:9px;background:#fff;color:#123c6a;font-size:12px}
+.ht58-status-tabs {display:flex;gap:7px;margin:8px 0 10px}
+.ht58-tab {border:1px solid #cfddf0;border-radius:9px;background:#fff;color:#245584;padding:6px 13px;font-weight:650;font-size:12px;cursor:pointer}
+.ht58-tab.is-active {border-color:#1c66c9;background:#e3f0ff;color:#0b4c9c}
+.ht58-list {display:grid;gap:9px;padding:1px 3px 4px}
+.ht58-item {display:grid;gap:6px;width:100%;text-align:left;border:1px solid #dae5f3;border-radius:12px;background:#fff;color:#1b395b;box-shadow:0 3px 8px rgba(34,85,145,.07);padding:11px 12px;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.ht58-item.is-unread {border-left:3px solid #2272db;background:#f8fbff}
+.ht58-item-top {display:flex;align-items:start;justify-content:space-between;gap:8px}
+.ht58-item-top strong {font-size:13px}
+.ht58-unread-dot {display:inline-block;flex:0 0 7px;width:7px;height:7px;border-radius:50%;background:#2272db;margin-top:5px}
+.ht58-message {font-size:12px;line-height:1.45;overflow-wrap:anywhere}
+.ht58-item-meta {display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;color:#7186a1;font-size:10px;text-transform:capitalize}
+.ht58-pages {display:flex;align-items:center;justify-content:center;gap:8px;padding:10px 4px 0;color:#607694;font-size:11px}
+.ht58-item:hover:not(:disabled),.ht58-tab:hover:not(:disabled),.ht58-action:hover:not(:disabled),.ht58-pages button:hover:not(:disabled) {transform:translateY(-3px);box-shadow:0 8px 17px rgba(27,84,152,.14);border-color:#a9c5e9}
+.ht58-item:focus-visible,.ht58-tab:focus-visible,.ht58-action:focus-visible,.ht58-filters select:focus-visible {outline:2px solid #4385e3;outline-offset:2px}
+.ht58-item:disabled,.ht58-action:disabled,.ht58-pages button:disabled {opacity:.5;cursor:default}
+@media(max-width:430px){.ht58-filters{grid-template-columns:1fr}.ht5-notifications.ht58-notifications{padding:9px}}
+@media(prefers-reduced-motion:reduce){.ht58-item,.ht58-action,.ht58-tab,.ht58-pages button{transition:none}.ht58-item:hover:not(:disabled),.ht58-action:hover:not(:disabled),.ht58-tab:hover:not(:disabled),.ht58-pages button:hover:not(:disabled){transform:none}}

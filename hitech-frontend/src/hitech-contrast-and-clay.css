@@ -1,0 +1,120 @@
+/* Hi Tech: global visual consistency and accessible contrast */
+:root {
+  --ht-premium-shadow: rgba(30, 64, 109, .16);
+  --ht-premium-light: rgba(255,255,255,.92);
+}
+
+/* Keep saturated primary buttons readable in every interaction state */
+#root :is(
+  .btn-primary,
+  .button-primary,
+  .primary-btn,
+  .primary-button,
+  button.primary,
+  button[class*="btn-primary"],
+  button[class*="primary-btn"]
+) {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+#root :is(
+  .btn-primary,
+  .button-primary,
+  .primary-btn,
+  .primary-button,
+  button.primary,
+  button[class*="btn-primary"],
+  button[class*="primary-btn"]
+):is(:hover,:focus,:focus-visible,:active) {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  filter: brightness(1.065);
+}
+
+#root :is(
+  .btn-primary,
+  .button-primary,
+  .primary-btn,
+  .primary-button,
+  button.primary,
+  button[class*="btn-primary"],
+  button[class*="primary-btn"]
+) :is(span, strong, small, svg) {
+  color: inherit !important;
+  -webkit-text-fill-color: currentColor !important;
+}
+
+/* Existing light buttons retain dark text */
+#root :is(
+  .btn-secondary,
+  .button-secondary,
+  .btn-outline,
+  .button-outline
+):is(:hover,:focus-visible) {
+  color: #173b68;
+  -webkit-text-fill-color: #173b68;
+}
+
+/* Improve hover without changing a page's original accent */
+#root button:not(:disabled),
+#root .btn:not(.disabled) {
+  transition:
+    color .18s ease,
+    background-color .18s ease,
+    border-color .18s ease,
+    box-shadow .2s ease,
+    transform .2s ease;
+}
+
+#root button:not(:disabled):hover,
+#root .btn:not(.disabled):hover {
+  box-shadow:
+    0 7px 17px var(--ht-premium-shadow),
+    inset 1px 1px 2px var(--ht-premium-light);
+}
+
+#root button:not(:disabled):active {
+  transform: translateY(1px);
+}
+
+/* Claymorphism inputs with clear focus indication */
+#root :is(input,select,textarea):not([type="checkbox"]):not([type="radio"]) {
+  border-radius: 11px;
+  box-shadow:
+    inset 2px 2px 4px rgba(39,67,101,.065),
+    inset -2px -2px 4px rgba(255,255,255,.78);
+}
+
+#root :is(input,select,textarea):focus-visible {
+  outline: 2px solid var(--ht-clay-accent, #2865b0);
+  outline-offset: 2px;
+}
+
+/* More premium card depth without recoloring original surfaces */
+#root :is(
+  .mmr-section,
+  .dashboard-card,
+  .stat-card,
+  .kpi-card
+) {
+  box-shadow:
+    0 5px 17px rgba(37,68,107,.075),
+    inset 1px 1px 1px rgba(255,255,255,.9);
+}
+
+/* Keyboard and accessibility */
+#root button:focus-visible,
+#root a:focus-visible {
+  outline: 3px solid #4b91e9;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #root button,
+  #root .btn,
+  #root input,
+  #root select {
+    transition: none !important;
+  }
+}

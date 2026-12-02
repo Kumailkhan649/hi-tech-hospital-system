@@ -1,0 +1,97 @@
+/* HITECH_DAILY_REPORT_NO_PERSON_V3 */
+
+/* Abstract hero surface */
+html body #root :is(
+  .dr-hero,
+  .dr-report-hero,
+  .daily-report-hero,
+  .daily-reports-hero,
+  .dr-banner,
+  .dr-report-banner
+) {
+  position: relative !important;
+  overflow: hidden !important;
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 78% 25%,
+      rgba(34,190,164,.25), transparent 38%),
+    radial-gradient(ellipse at 67% 95%,
+      rgba(48,125,240,.20), transparent 42%),
+    linear-gradient(115deg,
+      #f7fcff 0%,
+      #e6f5ff 48%,
+      #def4ee 100%) !important;
+}
+
+/* Remove background photos from internal hero layers */
+html body #root :is(
+  .dr-hero,
+  .dr-report-hero,
+  .daily-report-hero,
+  .daily-reports-hero,
+  .dr-banner,
+  .dr-report-banner
+) * {
+  background-image: none !important;
+}
+
+/* Remove photos loaded as HTML images */
+html body #root :is(
+  .dr-hero,
+  .dr-report-hero,
+  .daily-report-hero,
+  .daily-reports-hero,
+  .dr-banner,
+  .dr-report-banner
+) :is(img, picture, video) {
+  display: none !important;
+}
+
+/* Remove photos drawn by pseudo-elements */
+html body #root :is(
+  .dr-hero,
+  .dr-report-hero,
+  .daily-report-hero,
+  .daily-reports-hero,
+  .dr-banner,
+  .dr-report-banner
+)::before,
+html body #root :is(
+  .dr-hero,
+  .dr-report-hero,
+  .daily-report-hero,
+  .daily-reports-hero,
+  .dr-banner,
+  .dr-report-banner
+)::after {
+  background-image: none !important;
+}
+
+/* Photo-specific elements outside the main hero wrapper */
+html body #root :is(.dr-page, .daily-report-page) :is(
+  [class*="hero-photo"],
+  [class*="hero-image"],
+  [class*="doctor-photo"],
+  [class*="doctor-image"],
+  [class*="hero-portrait"]
+) {
+  display: none !important;
+}
+
+/* Restore clean quote panels */
+html body #root :is(
+  .dr-hero,
+  .dr-report-hero,
+  .daily-report-hero,
+  .daily-reports-hero,
+  .dr-banner,
+  .dr-report-banner
+) :is(
+  .quote-card,
+  .hero-note,
+  .dr-hero-quote
+) {
+  background-color: rgba(255,255,255,.82) !important;
+  color: #123c64 !important;
+  backdrop-filter: blur(8px);
+}

@@ -1,0 +1,214 @@
+
+.htld-center {
+  margin: 18px 0 4px;
+  padding: 16px;
+  border: 1px solid #d9e9f8;
+  border-radius: 13px;
+  background: #f8fbff;
+}
+
+.htld-heading h3 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0;
+  color: #143e6b;
+  font-size: 14px;
+}
+
+.htld-heading p {
+  margin: 6px 0 14px;
+  color: #708aa4;
+  font-size: 12px;
+}
+
+.htld-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.htld-choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+  padding: 13px 10px;
+  text-align: left;
+  border: 1px solid #d2e3f5;
+  border-radius: 11px;
+  background: #ffffff;
+  color: #076cda;
+  cursor: pointer;
+  transition:
+    background 0.16s,
+    border-color 0.16s;
+}
+
+.htld-choice:hover:not(:disabled) {
+  background: #edf6ff;
+  border-color: #85bcf4;
+}
+
+.htld-choice:disabled {
+  opacity: 0.58;
+  cursor: not-allowed;
+  background: #f3f6fa;
+}
+
+.htld-choice > svg {
+  flex: none;
+}
+
+.htld-choice span {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 5px;
+}
+
+.htld-choice strong {
+  font-size: 12px;
+  color: #1b507d;
+}
+
+.htld-choice small {
+  font-size: 10px;
+  line-height: 1.4;
+  color: #6586a6;
+}
+
+.htld-warning {
+  color: #9a5c1b;
+  background: #fff7e9;
+  padding: 10px 12px;
+  border: 1px solid #f5dcba;
+  border-radius: 9px;
+  font-size: 12px;
+}
+
+.htld-billing {
+  margin-top: 14px;
+  border-top: 1px solid #dae7f3;
+  padding-top: 12px;
+}
+
+.htld-invoice {
+  background: #ffffff;
+  border: 1px solid #dbe8f5;
+  border-radius: 9px;
+  padding: 12px;
+  margin: 8px 0;
+}
+
+.htld-invoice-top,
+.htld-payment {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.htld-invoice-top {
+  padding-bottom: 8px;
+}
+
+.htld-payment {
+  border-top: 1px solid #ecf2f9;
+  padding-top: 10px;
+  margin-top: 9px;
+}
+
+.htld-invoice-top > div,
+.htld-payment > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.htld-invoice strong,
+.htld-payment strong {
+  color: #19436b;
+  font-size: 12px;
+}
+
+.htld-invoice small,
+.htld-payment small {
+  color: #6888a5;
+  font-size: 11px;
+}
+
+.htld-invoice button,
+.htld-payment button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 10px;
+  border: 1px solid #bfdbf7;
+  border-radius: 8px;
+  background: #f0f7ff;
+  color: #145ea5;
+  font-weight: 700;
+  font-size: 11px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.htld-invoice button:hover,
+.htld-payment button:hover {
+  background: #e3f2ff;
+}
+
+.htld-note,
+.htld-footnote {
+  font-size: 11px;
+  line-height: 1.7;
+  color: #657f99;
+  margin: 12px 0;
+}
+
+.htld-invoices-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 9px;
+  color: #086bcb;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.htld-invoices-link:hover {
+  text-decoration: underline;
+}
+
+.htld-spin {
+  animation: htld-rotate 1s linear infinite;
+}
+
+@keyframes htld-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 650px) {
+  .htld-actions {
+    grid-template-columns: 1fr;
+  }
+
+.htld-choice {
+    padding: 11px;
+  }
+
+.htld-invoice-top,
+  .htld-payment {
+    align-items: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .htld-spin {
+    animation: none;
+  }
+}

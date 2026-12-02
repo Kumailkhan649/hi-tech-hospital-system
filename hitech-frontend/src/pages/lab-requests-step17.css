@@ -1,0 +1,191 @@
+
+
+.htl17-page .htl-table-scroll {
+  overflow-x: auto;
+}
+
+.htl17-page .htl-table {
+  min-width: 980px;
+}
+
+.htl17-page .htl-table th:last-child,
+.htl17-page .htl-table td:last-child {
+  min-width: 135px;
+}
+
+.htl17-row-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 6px;
+}
+
+.htl17-row-actions .htl17-icon {
+  border: 1px solid #d2e6fa;
+  background: #f2f8ff;
+  color: #0872dc;
+  border-radius: 8px;
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform .15s ease, background .15s ease;
+}
+
+.htl17-row-actions .htl17-icon:hover {
+  transform: translateY(-2px);
+  background: #e4f1ff;
+}
+
+.htl17-row-actions .htl17-edit {
+  color: #2866ad;
+  background: #edf3ff;
+}
+
+.htl17-row-actions .htl17-print {
+  color: #108b68;
+  background: #eaf9f2;
+  border-color: #cceee0;
+}
+
+.htl17-row-actions .htl17-print:hover {
+  background: #daf6e9;
+}
+
+.htl17-detail-actions {
+  display: grid !important;
+  gap: 9px;
+}
+
+.htl17-detail-actions > button {
+  width: 100%;
+  justify-content: center;
+}
+
+.htl17-side-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 12px;
+  color: #175e9f;
+  background: #f4f9ff;
+  border: 1px solid #dceafb;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.htl17-side-btn:hover {
+  background: #e8f3ff;
+}
+
+.htl17-dialog {
+  width: min(760px, calc(100vw - 25px));
+  max-height: min(92vh, 930px);
+  overflow-y: auto;
+}
+
+.htl17-dialog .htl-view-body {
+  max-height: unset;
+}
+
+.htl17-info {
+  margin-top: 15px;
+}
+
+.htl17-form-body {
+  max-height: min(65vh, 630px);
+  overflow-y: auto;
+}
+
+.htl17-form-body .htl-view-patient {
+  margin-bottom: 12px;
+}
+
+.htl17-form-body textarea {
+  font-family: inherit;
+  line-height: 1.6;
+}
+
+.htl17-form-body input[readonly] {
+  background: #edf4fc;
+  color: #52789c;
+  cursor: default;
+}
+
+.htl17-footer {
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.htl17-warning {
+  padding: 11px;
+  border: 1px solid #efdab1;
+  border-radius: 9px;
+  color: #98611c;
+  background: #fff7e9;
+  font-size: 12px;
+}
+
+.htl17-result-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+}
+
+.htl17-notes {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 9px 10px;
+  background: #f1f8ff;
+  border-radius: 8px;
+  color: #53799b;
+  line-height: 1.6;
+}
+
+.htl17-page .htl-detail-panel {
+  min-width: 0;
+}
+
+.htl17-page button:disabled {
+  cursor: not-allowed;
+  opacity: .55;
+}
+
+@media (max-width: 900px) {
+  .htl17-page .htl-workspace {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .htl17-row-actions .htl17-icon {
+    transition: none;
+  }
+}
+
+.htl17-page .htl-table tbody tr.htl17-clickable-row {
+  cursor: pointer;
+  transition:
+    background-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.htl17-page .htl-table tbody tr.htl17-clickable-row:hover {
+  background-color: #eef7ff;
+}
+
+.htl17-page .htl-table tbody tr.htl17-clickable-row.is-selected {
+  background-color: #e8f3ff;
+}
+
+.htl17-page .htl-table tbody tr.htl17-clickable-row.is-selected:hover {
+  background-color: #ddecff;
+}
+
+.htl17-page .htl17-clickable-row .htl17-row-actions {
+  cursor: default;
+}

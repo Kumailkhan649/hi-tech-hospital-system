@@ -1,0 +1,318 @@
+// hitech-step55-physiotherapy-clinical-condition-catalog
+// Curated rehab condition labels for UI filtering only; not medical diagnosis coding.
+// A clinician must verify each patient's actual condition and treatment plan.
+// Existing custom condition values and database records are NOT modified.
+export const PHYSIOTHERAPY_CONDITION_GROUPS = Object.freeze(
+[
+  {
+    "category": "Spine, Neck & Back",
+    "conditions": [
+      "Acute Low Back Pain",
+      "Chronic Low Back Pain",
+      "Mechanical Low Back Pain",
+      "Lumbar Disc Herniation",
+      "Lumbar Radiculopathy",
+      "Sciatica",
+      "Lumbar Spinal Stenosis",
+      "Spondylolisthesis",
+      "Lumbar Spondylosis",
+      "Cervical Pain",
+      "Cervical Spondylosis",
+      "Cervical Radiculopathy",
+      "Cervical Disc Herniation",
+      "Cervicogenic Headache",
+      "Whiplash-Associated Disorder",
+      "Thoracic Back Pain",
+      "Scoliosis",
+      "Kyphosis",
+      "Postural Dysfunction",
+      "Sacroiliac Joint Pain",
+      "Coccydynia",
+      "Ankylosing Spondylitis"
+    ]
+  },
+  {
+    "category": "Shoulder, Arm & Hand",
+    "conditions": [
+      "Rotator Cuff Tendinopathy",
+      "Rotator Cuff Tear",
+      "Subacromial Pain Syndrome",
+      "Adhesive Capsulitis (Frozen Shoulder)",
+      "Shoulder Instability",
+      "Shoulder Dislocation Rehabilitation",
+      "Acromioclavicular Joint Injury",
+      "Shoulder Osteoarthritis",
+      "Biceps Tendinopathy",
+      "Labral Injury (Shoulder)",
+      "Lateral Epicondylalgia (Tennis Elbow)",
+      "Medial Epicondylalgia (Golfer's Elbow)",
+      "Olecranon Bursitis",
+      "Cubital Tunnel Syndrome",
+      "Carpal Tunnel Syndrome",
+      "De Quervain Tenosynovitis",
+      "Wrist Sprain",
+      "Wrist Fracture Rehabilitation",
+      "Hand Fracture Rehabilitation",
+      "Trigger Finger",
+      "Dupuytren Contracture Rehabilitation",
+      "Thumb Carpometacarpal Osteoarthritis",
+      "Hand Tendon Repair Rehabilitation",
+      "Lymphedema (Upper Limb)"
+    ]
+  },
+  {
+    "category": "Hip, Knee, Ankle & Foot",
+    "conditions": [
+      "Hip Osteoarthritis",
+      "Greater Trochanteric Pain Syndrome",
+      "Hip Labral Injury",
+      "Femoroacetabular Impingement Syndrome",
+      "Hip Flexor Strain",
+      "Hamstring Strain",
+      "Quadriceps Strain",
+      "Groin Strain",
+      "Knee Osteoarthritis",
+      "Patellofemoral Pain Syndrome",
+      "Patellar Tendinopathy",
+      "Iliotibial Band Syndrome",
+      "Anterior Cruciate Ligament (ACL) Injury",
+      "Posterior Cruciate Ligament (PCL) Injury",
+      "Medial Collateral Ligament (MCL) Injury",
+      "Meniscus Injury",
+      "Patellar Dislocation Rehabilitation",
+      "Achilles Tendinopathy",
+      "Achilles Tendon Rupture Rehabilitation",
+      "Plantar Fasciopathy (Plantar Fasciitis)",
+      "Ankle Sprain",
+      "Chronic Ankle Instability",
+      "Ankle Fracture Rehabilitation",
+      "Tibial Stress Injury",
+      "Shin Splints (Medial Tibial Stress Syndrome)",
+      "Metatarsalgia",
+      "Posterior Tibial Tendon Dysfunction",
+      "Hallux Valgus Rehabilitation",
+      "Foot Drop",
+      "Lower Limb Lymphedema"
+    ]
+  },
+  {
+    "category": "Arthritis, Rheumatology & Persistent Pain",
+    "conditions": [
+      "Rheumatoid Arthritis",
+      "Psoriatic Arthritis",
+      "Juvenile Idiopathic Arthritis",
+      "Osteoarthritis (Generalized)",
+      "Fibromyalgia",
+      "Chronic Widespread Pain",
+      "Persistent Musculoskeletal Pain",
+      "Myofascial Pain Syndrome",
+      "Complex Regional Pain Syndrome (CRPS)",
+      "Hypermobility Spectrum Disorder",
+      "Hypermobile Ehlers-Danlos Syndrome",
+      "Osteoporosis Rehabilitation",
+      "Inflammatory Myopathy Rehabilitation",
+      "Polymyalgia Rheumatica Rehabilitation",
+      "Temporomandibular Disorder (TMD)"
+    ]
+  },
+  {
+    "category": "Neurological Rehabilitation",
+    "conditions": [
+      "Stroke Rehabilitation",
+      "Transient Ischemic Attack (Functional Rehabilitation)",
+      "Parkinson Disease",
+      "Multiple Sclerosis",
+      "Cerebral Palsy",
+      "Spinal Cord Injury",
+      "Traumatic Brain Injury",
+      "Acquired Brain Injury",
+      "Peripheral Neuropathy",
+      "Diabetic Peripheral Neuropathy",
+      "Guillain-Barre Syndrome Rehabilitation",
+      "Motor Neuron Disease (ALS) Rehabilitation",
+      "Muscular Dystrophy Rehabilitation",
+      "Myasthenia Gravis Rehabilitation",
+      "Facial Nerve Palsy Rehabilitation",
+      "Post-Polio Syndrome",
+      "Ataxia",
+      "Spasticity Management",
+      "Hemiplegia Rehabilitation",
+      "Paraplegia Rehabilitation",
+      "Tetraplegia Rehabilitation",
+      "Functional Neurological Disorder (Movement)",
+      "Peripheral Nerve Injury Rehabilitation",
+      "Balance Impairment (Neurological)",
+      "Gait Impairment (Neurological)"
+    ]
+  },
+  {
+    "category": "Balance, Vestibular & Falls",
+    "conditions": [
+      "Benign Paroxysmal Positional Vertigo (BPPV)",
+      "Vestibular Hypofunction",
+      "Vestibular Neuritis Rehabilitation",
+      "Persistent Postural-Perceptual Dizziness (PPPD)",
+      "Balance Disorder",
+      "Recurrent Falls",
+      "Age-Related Balance Decline",
+      "Concussion-Related Vestibular Symptoms",
+      "Motion Sensitivity Rehabilitation",
+      "Gait Instability",
+      "Fear of Falling"
+    ]
+  },
+  {
+    "category": "Sports Injuries & Return to Activity",
+    "conditions": [
+      "Sports-Related Muscle Strain",
+      "Sports-Related Ligament Sprain",
+      "Tendinopathy (Overuse)",
+      "Running-Related Injury",
+      "Jumping-Related Injury",
+      "Throwing-Related Shoulder Injury",
+      "Overhead Athlete Shoulder Pain",
+      "Hamstring Injury (Sports)",
+      "Groin Pain (Athletes)",
+      "Recurrent Ankle Sprain (Sports)",
+      "Stress Fracture Rehabilitation",
+      "Concussion (Post-Clearance Rehabilitation)",
+      "Return-to-Sport Rehabilitation",
+      "Athletic Deconditioning"
+    ]
+  },
+  {
+    "category": "Postoperative & Orthopaedic Rehabilitation",
+    "conditions": [
+      "Total Knee Replacement Rehabilitation",
+      "Total Hip Replacement Rehabilitation",
+      "Partial Knee Replacement Rehabilitation",
+      "ACL Reconstruction Rehabilitation",
+      "Meniscus Repair Rehabilitation",
+      "Rotator Cuff Repair Rehabilitation",
+      "Shoulder Arthroplasty Rehabilitation",
+      "Shoulder Stabilization Surgery Rehabilitation",
+      "Spinal Surgery Rehabilitation",
+      "Lumbar Discectomy Rehabilitation",
+      "Spinal Fusion Rehabilitation",
+      "Fracture Fixation Rehabilitation",
+      "Cast Removal Rehabilitation",
+      "Tendon Repair Rehabilitation",
+      "Ligament Reconstruction Rehabilitation",
+      "Amputation Rehabilitation",
+      "Prosthetic Gait Training",
+      "Postoperative Mobility Impairment",
+      "Post-Hospital Deconditioning",
+      "Postoperative Scar Mobility Impairment"
+    ]
+  },
+  {
+    "category": "Respiratory & Cardiovascular Rehabilitation",
+    "conditions": [
+      "Chronic Obstructive Pulmonary Disease (COPD)",
+      "Asthma (Breathing Rehabilitation)",
+      "Bronchiectasis",
+      "Cystic Fibrosis",
+      "Post-Pneumonia Rehabilitation",
+      "Post-COVID-19 Rehabilitation",
+      "Pulmonary Fibrosis Rehabilitation",
+      "Breathing Pattern Disorder",
+      "Chronic Breathlessness",
+      "Airway Clearance Impairment",
+      "Post-Thoracic Surgery Rehabilitation",
+      "Post-Cardiac Surgery Rehabilitation",
+      "Cardiac Rehabilitation (Clinically Cleared)",
+      "Heart Failure Rehabilitation (Clinically Cleared)",
+      "Post-ICU Weakness",
+      "Exercise Intolerance",
+      "Reduced Cardiopulmonary Endurance"
+    ]
+  },
+  {
+    "category": "Pelvic Health & Pregnancy",
+    "conditions": [
+      "Urinary Stress Incontinence",
+      "Urinary Urgency Incontinence",
+      "Mixed Urinary Incontinence",
+      "Pelvic Floor Muscle Dysfunction",
+      "Pelvic Organ Prolapse Rehabilitation",
+      "Pelvic Girdle Pain (Pregnancy)",
+      "Pregnancy-Related Low Back Pain",
+      "Postnatal Core Weakness",
+      "Diastasis Recti Abdominis",
+      "Post-Cesarean Rehabilitation",
+      "Postpartum Pelvic Pain",
+      "Chronic Pelvic Pain",
+      "Vaginismus (Pelvic Floor Physiotherapy)",
+      "Bowel Incontinence (Pelvic Floor)",
+      "Constipation (Pelvic Floor Dysfunction)",
+      "Post-Prostatectomy Incontinence",
+      "Male Pelvic Pain",
+      "Endometriosis-Associated Pelvic Pain (Rehabilitation)"
+    ]
+  },
+  {
+    "category": "Paediatric & Developmental Rehabilitation",
+    "conditions": [
+      "Developmental Motor Delay",
+      "Developmental Coordination Disorder",
+      "Torticollis (Infant)",
+      "Positional Plagiocephaly (Associated Motor Issues)",
+      "Paediatric Cerebral Palsy",
+      "Spina Bifida Rehabilitation",
+      "Paediatric Muscular Weakness",
+      "Paediatric Gait Abnormality",
+      "Toe Walking",
+      "Paediatric Scoliosis",
+      "Down Syndrome (Motor Rehabilitation)",
+      "Autism Spectrum Disorder (Motor Skills Support)",
+      "Paediatric Hypermobility",
+      "Paediatric Sports Injury",
+      "Clubfoot (Post-Correction Rehabilitation)"
+    ]
+  },
+  {
+    "category": "Older Adults, Mobility & Functional Rehabilitation",
+    "conditions": [
+      "Frailty Syndrome",
+      "Sarcopenia",
+      "Age-Related Mobility Decline",
+      "Generalized Weakness",
+      "Difficulty Walking",
+      "Impaired Transfers",
+      "Reduced Activities of Daily Living",
+      "Impaired Functional Balance",
+      "Fall-Related Injury Rehabilitation",
+      "Post-Bedrest Deconditioning",
+      "Mobility Impairment After Hospitalization",
+      "Assistive Device Gait Training",
+      "Wheelchair Mobility Training",
+      "Home Safety and Mobility Rehabilitation"
+    ]
+  },
+  {
+    "category": "Oncology, Burns & Other Rehabilitation",
+    "conditions": [
+      "Cancer-Related Fatigue",
+      "Breast Cancer Postoperative Rehabilitation",
+      "Cancer-Related Lymphedema",
+      "Oncology Deconditioning",
+      "Post-Mastectomy Shoulder Stiffness",
+      "Burn Injury Rehabilitation",
+      "Scar Contracture Rehabilitation",
+      "Skin Graft Rehabilitation",
+      "Chronic Wound-Related Mobility Impairment",
+      "Work-Related Repetitive Strain Injury",
+      "Work-Related Postural Pain",
+      "Ergonomic Rehabilitation",
+      "Chronic Fatigue (Activity Pacing)",
+      "Long COVID (Functional Rehabilitation)",
+      "Chronic Pain Functional Rehabilitation",
+      "Obesity-Related Mobility Limitations",
+      "Post-Immobilization Joint Stiffness"
+    ]
+  }
+]
+.map(group => Object.freeze({
+  category: group.category,
+  conditions: Object.freeze(group.conditions),
+})));

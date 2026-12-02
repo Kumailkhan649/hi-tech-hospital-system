@@ -1,0 +1,211 @@
+:root {
+  --rich-blue: #1e63d6;
+  --rich-blue-deep: #134fae;
+  --rich-blue-soft: #d8e7ff;
+
+  --rich-green: #10a36b;
+  --rich-green-deep: #0c7f53;
+  --rich-green-soft: #d8f4e7;
+
+  --rich-purple: #8a4de8;
+  --rich-purple-deep: #6f35ce;
+  --rich-purple-soft: #eadcff;
+
+  --rich-orange: #e89a1e;
+  --rich-orange-deep: #c97a06;
+  --rich-orange-soft: #fdeccf;
+
+  --rich-cyan: #19a7c8;
+  --rich-cyan-deep: #117f9a;
+  --rich-cyan-soft: #d7f3fa;
+
+  --rich-red: #df5466;
+  --rich-red-soft: #fde1e6;
+
+  --surface-white: #ffffff;
+  --surface-main: #f3f7fd;
+  --surface-card: #ffffff;
+  --border-soft: #d7e3f1;
+  --text-main: #13345c;
+  --text-muted: #6b85a3;
+}
+
+/* Global page feel */
+body {
+  background:
+    radial-gradient(circle at top right, rgba(30,99,214,.06), transparent 28%),
+    radial-gradient(circle at top left, rgba(16,163,107,.04), transparent 24%),
+    #f5f8fd;
+  color: var(--text-main);
+}
+
+/* Cards / sections */
+[class*="card"],
+[class*="panel"],
+[class*="widget"],
+[class*="hero"],
+[class*="summary"],
+[class*="tile"],
+[class*="stat"],
+[class*="box"] {
+  border-color: rgba(166, 191, 219, 0.38) !important;
+}
+
+/* Buttons */
+button,
+.button,
+.btn {
+  transition:
+    transform .18s ease,
+    box-shadow .18s ease,
+    background .18s ease,
+    border-color .18s ease,
+    color .18s ease;
+}
+
+button:hover,
+.button:hover,
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+/* Secondary buttons */
+.btn-secondary,
+.button-secondary {
+  border-color: #bdd2ea;
+  color: var(--rich-blue-deep);
+}
+
+/* Inputs / selects / textareas */
+input,
+select,
+textarea {
+  border-color: #c8d9ec !important;
+  color: var(--text-main) !important;
+  background: rgba(255,255,255,.96) !important;
+  box-shadow: inset 0 1px 2px rgba(20, 53, 92, .03);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--rich-blue) !important;
+  box-shadow: 0 0 0 4px rgba(30,99,214,.12) !important;
+  outline: none !important;
+}
+
+/* Table headers */
+table thead th {
+  color: #20446f !important;
+  background: #eef4fb !important;
+}
+
+/* Global badge / pill feel */
+[class*="badge"],
+[class*="chip"],
+[class*="pill"],
+[class*="tag"] {
+  border-color: transparent !important;
+  font-weight: 600;
+}
+
+/* Rich icon circles - blue */
+svg,
+i {
+  color: inherit;
+}
+
+/* Common dashboard icon bubbles */
+[class*="icon"],
+[class*="avatar"],
+[class*="symbol"] {
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+[class*="icon"]:hover,
+[class*="avatar"]:hover,
+[class*="symbol"]:hover {
+  transform: translateY(-1px);
+}
+
+/* Utility accent classes if already present */
+.bg-blue,
+[class*="blue"] [class*="icon"],
+[class*="blue-icon"] {
+  background-color: var(--rich-blue-soft) !important;
+  color: var(--rich-blue) !important;
+}
+
+.bg-green,
+[class*="green"] [class*="icon"],
+[class*="green-icon"] {
+  background-color: var(--rich-green-soft) !important;
+  color: var(--rich-green) !important;
+}
+
+.bg-purple,
+[class*="purple"] [class*="icon"],
+[class*="purple-icon"] {
+  background-color: var(--rich-purple-soft) !important;
+  color: var(--rich-purple) !important;
+}
+
+.bg-orange,
+[class*="orange"] [class*="icon"],
+[class*="orange-icon"] {
+  background-color: var(--rich-orange-soft) !important;
+  color: var(--rich-orange) !important;
+}
+
+.bg-cyan,
+[class*="cyan"] [class*="icon"],
+[class*="cyan-icon"] {
+  background-color: var(--rich-cyan-soft) !important;
+  color: var(--rich-cyan) !important;
+}
+
+/* Specific visual polish for stat cards */
+[class*="stat"] strong,
+[class*="metric"] strong,
+[class*="kpi"] strong {
+  color: #103a70 !important;
+}
+
+/* Links */
+a {
+  color: var(--rich-blue-deep);
+}
+
+a:hover {
+  color: var(--rich-blue);
+}
+
+/* Soft page-specific accents through common pages */
+body:has(.dashboard),
+body:has([class*="Dashboard"]) {
+  --page-accent: var(--rich-blue);
+}
+
+body:has([class*="Patients"]),
+body:has([class*="Patient"]) {
+  --page-accent: var(--rich-green);
+}
+
+body:has([class*="Doctors"]) {
+  --page-accent: var(--rich-purple);
+}
+
+body:has([class*="Invoices"]) {
+  --page-accent: var(--rich-orange);
+}
+
+body:has([class*="Lab"]) {
+  --page-accent: var(--rich-cyan);
+}
+
+/* Optional accent usage if components support currentColor */
+[class*="page-title"],
+[class*="section-title"],
+h1, h2, h3 {
+  color: var(--text-main);
+}

@@ -1,0 +1,1931 @@
+
+
+.htc-page {
+  color: #102e59;
+  min-width: 0;
+  padding-bottom: 24px;
+  font-size: 13px;
+}
+
+.htc-page * {
+  box-sizing: border-box;
+}
+
+.htc-page button {
+  cursor: pointer;
+}
+
+.htc-page button:disabled {
+  cursor: not-allowed;
+  opacity: .5;
+}
+
+.htc-page a {
+  text-decoration: none;
+}
+
+.htc-page :is(
+  button, input, textarea, select, a
+):focus-visible {
+  outline: 2px solid #2994ff;
+  outline-offset: 2px;
+}
+
+.htc-hero {
+  position: relative;
+  isolation: isolate;
+  min-height: 138px;
+  padding: 18px 23px 23px;
+
+display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+border-radius: 16px 16px 0 0;
+  overflow: hidden;
+  background: #e8f4ff;
+}
+
+.htc-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+
+background:
+    linear-gradient(
+      90deg,
+      rgba(248,252,255,.97) 0%,
+      rgba(235,246,255,.94) 39%,
+      rgba(221,239,255,.52) 75%
+    ),
+    radial-gradient(ellipse at 78% 35%, rgba(52,175,220,.22), transparent 48%) center 28% / cover no-repeat;
+}
+
+.htc-hero h1 {
+  font-size: clamp(25px, 2.1vw, 33px);
+  line-height: 1.2;
+  letter-spacing: -.6px;
+  margin: 8px 0 5px;
+  color: #092248;
+  font-weight: 850;
+}
+
+.htc-hero p {
+  margin: 0;
+  color: #496b91;
+  font-size: 12px;
+}
+
+.htc-crumb {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: #2f629a;
+  font-size: 11px;
+}
+
+.htc-crumb a {
+  color: #46739e;
+}
+
+.htc-quote {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-right: 9%;
+  color: #0a477c;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.25;
+  text-shadow: 0 1px 1px #fff;
+}
+
+.htc-quote small {
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.htc-stats {
+  display: grid;
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+  gap: 11px;
+
+position: relative;
+  z-index: 1;
+  margin-top: -6px;
+  margin-bottom: 14px;
+}
+
+.htc-stat {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+position: relative;
+  min-width: 0;
+  min-height: 101px;
+  padding: 14px;
+
+border: 1px solid #e0eafa;
+  border-radius: 13px;
+  background: #fff;
+
+box-shadow:
+    0 7px 18px rgba(18,68,126,.075);
+
+overflow: hidden;
+}
+
+.htc-stat-icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #e6f2ff;
+  color: #0975e8;
+}
+
+.htc-stat div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  position: relative;
+  z-index: 1;
+}
+
+.htc-stat small {
+  font-size: 11px;
+  color: #456281;
+  font-weight: 700;
+}
+
+.htc-stat strong {
+  font-size: 29px;
+  color: #09234a;
+  line-height: 1.1;
+  font-weight: 850;
+}
+
+.htc-sky .htc-stat-icon {
+  background: #e4f5ff;
+  color: #159ae4;
+}
+
+.htc-green .htc-stat-icon {
+  background: #e3f9ed;
+  color: #0da267;
+}
+
+.htc-violet .htc-stat-icon {
+  background: #f0e8ff;
+  color: #8851e3;
+}
+
+.htc-stat-bars {
+  display: flex;
+  position: absolute;
+  right: 12px;
+  bottom: 13px;
+  align-items: end;
+  gap: 4px;
+  opacity: .44;
+}
+
+.htc-stat-bars i {
+  width: 9px;
+  height: 18px;
+  border-radius: 6px 6px 0 0;
+  background: #6ab6fe;
+}
+
+.htc-stat-bars i:nth-child(2) {
+  height: 32px;
+}
+
+.htc-stat-bars i:nth-child(3) {
+  height: 23px;
+}
+
+.htc-green .htc-stat-bars i {
+  background: #51dba9;
+}
+
+.htc-violet .htc-stat-bars i {
+  background: #ac83ed;
+}
+
+.htc-toolbar,
+.htc-patients,
+.htc-detail {
+  border: 1px solid #e4edf9;
+  background: #fff;
+  border-radius: 14px;
+
+box-shadow:
+    0 8px 19px rgba(22,76,139,.065);
+}
+
+.htc-toolbar {
+  margin-bottom: 13px;
+  overflow: hidden;
+}
+
+.htc-toolbar-top {
+  padding: 11px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  border-bottom: 1px solid #e8f0fa;
+}
+
+.htc-toolbar-top strong {
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.htc-tools-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.htc-tools-right button,
+.htc-filters button,
+.htc-section-head button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px 11px;
+  background: #fff;
+  border: 1px solid #d9e6f6;
+  border-radius: 8px;
+  color: #34628f;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.htc-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 14px;
+
+border: 1px solid #0868e8;
+  border-radius: 8px;
+  color: #fff !important;
+  background: #0868e8;
+
+box-shadow:
+    0 5px 11px rgba(11,106,230,.17);
+
+font-weight: 750;
+  font-size: 11px;
+}
+
+.htc-primary:hover {
+  background: #0054c4;
+}
+
+.htc-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 12px;
+  border: 1px solid #dce9f8;
+  border-radius: 8px;
+  background: white;
+  color: #3d6389 !important;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.htc-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+}
+
+.htc-filters label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 0 10px;
+
+background: #f8fbff;
+  border: 1px solid #e0eaf6;
+  border-radius: 8px;
+  color: #326aab;
+}
+
+.htc-filters label:nth-child(2) {
+  flex: 1;
+  min-width: 200px;
+}
+
+.htc-filters input {
+  border: 0;
+  background: transparent;
+  outline: 0;
+  min-width: 0;
+  font-size: 12px;
+  color: #193b64;
+}
+
+.htc-filters input[type="search"] {
+  width: 100%;
+}
+
+.htc-filters select {
+  min-height: 38px;
+  border: 1px solid #e0eaf6;
+  background: #f8fbff;
+  border-radius: 8px;
+  padding: 0 10px;
+  color: #234f7a;
+  font-size: 12px;
+}
+
+.htc-workspace {
+  display: grid;
+  grid-template-columns:
+    minmax(285px, .76fr)
+    minmax(0, 1.84fr);
+  align-items: stretch;
+  gap: 12px;
+}
+
+.htc-patients {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.htc-section-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+  border-bottom: 1px solid #edf2f9;
+  padding: 13px 15px;
+}
+
+.htc-section-head h2,
+.htc-section-head h3 {
+  font-size: 14px;
+  font-weight: 800;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.htc-section-head span {
+  font-size: 11px;
+  color: #7a94b0;
+}
+
+.htc-patient-list {
+  display: flex;
+  flex-direction: column;
+  max-height: 600px;
+  overflow: auto;
+  padding: 6px;
+}
+
+.htc-patient {
+  appearance: none;
+  border: 0;
+  border-bottom: 1px solid #eef3f9;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 9px;
+  padding: 11px 7px;
+  color: #16375d;
+  width: 100%;
+  min-width: 0;
+  border-radius: 7px;
+}
+
+.htc-patient.active {
+  background: #ecf5ff;
+}
+
+.htc-patient:hover {
+  background: #f3f8ff;
+}
+
+.htc-patient-time {
+  min-width: 63px;
+  white-space: nowrap;
+  color: #507397;
+  font-size: 10px;
+}
+
+.htc-avatar,
+.htc-big-avatar {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #e2efff;
+  color: #0569d4;
+  font-weight: 800;
+}
+
+.htc-avatar {
+  width: 33px;
+  height: 33px;
+  font-size: 10px;
+}
+
+.htc-big-avatar {
+  width: 51px;
+  height: 51px;
+  font-size: 15px;
+}
+
+.htc-patient-name {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+}
+
+.htc-patient-name strong {
+  font-size: 11px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.htc-patient-name small {
+  font-size: 10px;
+  color: #7c95b2;
+}
+
+.htc-status {
+  display: inline-flex;
+  width: max-content;
+  padding: 5px 8px;
+  border-radius: 20px;
+  background: #ffefd7;
+  color: #95620b;
+  font-weight: 750;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.htc-status-in_progress {
+  color: #087fba;
+  background: #def3ff;
+}
+
+.htc-status-completed {
+  color: #0a8950;
+  background: #dff8e9;
+}
+
+.htc-status-cancelled {
+  color: #c73e5c;
+  background: #ffe5ec;
+}
+
+.htc-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 10px;
+  border-top: 1px solid #edf2f9;
+  color: #57789d;
+  font-size: 11px;
+}
+
+.htc-pagination button {
+  border: 1px solid #dce9f8;
+  border-radius: 6px;
+  background: white;
+  color: #3976bd;
+  width: 27px;
+  height: 27px;
+  display: grid;
+  place-items: center;
+}
+
+.htc-small-note {
+  color: #7992ae;
+  font-size: 10px;
+  line-height: 1.55;
+  margin: 8px 13px 13px;
+}
+
+.htc-detail {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.htc-placeholder {
+  display: flex;
+  min-height: 360px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: #6b86a5;
+}
+
+.htc-placeholder h2 {
+  font-size: 19px;
+  margin: 0;
+}
+
+.htc-placeholder p {
+  margin: 0;
+}
+
+.htc-patient-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+
+background:
+    linear-gradient(
+      110deg,
+      #fff,
+      #f4faff
+    );
+}
+
+.htc-identity {
+  flex: 1;
+  min-width: 0;
+}
+
+.htc-identity h2 {
+  font-size: 18px;
+  font-weight: 850;
+  margin: 0 0 5px;
+}
+
+.htc-identity small {
+  color: #7593b4;
+  font-size: 11px;
+}
+
+.htc-patient-meta {
+  margin-left: auto;
+  font-size: 11px;
+  color: #647fa0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  text-align: right;
+}
+
+.htc-patient-meta strong {
+  color: #214e7b;
+}
+
+.htc-tabs {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  padding: 0 13px;
+  border-bottom: 1px solid #e9f0f8;
+}
+
+.htc-tabs button {
+  background: transparent;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  padding: 13px 10px;
+  color: #53739a;
+  font-size: 11px;
+  white-space: nowrap;
+  font-weight: 700;
+}
+
+.htc-tabs button.active {
+  color: #086be7;
+  border-color: #086be7;
+}
+
+.htc-detail-columns {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.25fr)
+    minmax(220px, .85fr);
+}
+
+.htc-notes {
+  min-width: 0;
+  border-right: 1px solid #ecf1f8;
+  padding: 0 14px 15px;
+}
+
+.htc-notes .htc-section-head {
+  margin: 0 -14px 11px;
+}
+
+.htc-notes label,
+.htc-medicine-form label,
+.htc-request-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 750;
+  color: #244970;
+  margin: 10px 0;
+}
+
+.htc-notes textarea,
+.htc-notes input,
+.htc-medicine-form input,
+.htc-medicine-form textarea,
+.htc-request-grid input {
+  width: 100%;
+  border: 1px solid #dce7f4;
+  outline: none;
+  border-radius: 8px;
+  padding: 9px 10px;
+  background: #fbfdff;
+  color: #1c416b;
+  font-size: 12px;
+  font-weight: 500;
+  resize: vertical;
+}
+
+.htc-notes :is(
+  textarea, input
+):focus,
+.htc-medicine-form input:focus {
+  border-color: #62a9f4;
+  box-shadow:
+    0 0 0 3px #e7f3ff;
+}
+
+.htc-notes h4,
+.htc-medicine-form h4 {
+  font-size: 12px;
+  font-weight: 800;
+  margin: 13px 0 9px;
+}
+
+.htc-vitals-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.htc-vitals-grid > div {
+  padding: 10px 7px;
+  border-radius: 9px;
+  min-width: 0;
+  background: #edf6ff;
+  font-size: 10px;
+  color: #5c7c9d;
+}
+
+.htc-vitals-grid > div:nth-child(2) {
+  background: #e9f9f3;
+}
+
+.htc-vitals-grid > div:nth-child(3) {
+  background: #f2f7ff;
+}
+
+.htc-vitals-grid > div:nth-child(4) {
+  background: #f4efff;
+}
+
+.htc-vitals-grid span,
+.htc-vitals-grid strong {
+  display: block;
+}
+
+.htc-vitals-grid strong {
+  font-size: 13px;
+  color: #153c67;
+  margin-top: 5px;
+  word-break: break-word;
+}
+
+.htc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  padding-top: 12px;
+}
+
+.htc-warning {
+  font-size: 10px;
+  color: #906214;
+  background: #fff6e6;
+  border-radius: 7px;
+  padding: 10px;
+  line-height: 1.5;
+}
+
+.htc-prescription-side {
+  min-width: 0;
+  padding: 0 13px 14px;
+}
+
+.htc-prescription-side .htc-section-head {
+  margin: 0 -13px 10px;
+}
+
+.htc-medicine {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border-bottom: 1px solid #edf2f9;
+  padding: 9px 0;
+}
+
+.htc-medicine > span {
+  color: #7594b3;
+  font-size: 10px;
+}
+
+.htc-medicine > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.htc-medicine strong {
+  font-size: 11px;
+  display: block;
+}
+
+.htc-medicine small {
+  font-size: 10px;
+  color: #829bb3;
+  display: block;
+  margin-top: 4px;
+}
+
+.htc-medicine > button {
+  border: none;
+  background: transparent;
+  color: #a54158;
+  padding: 6px;
+}
+
+.htc-empty {
+  margin: 16px;
+  color: #7992ad;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.htc-medicine-form {
+  padding: 12px;
+  margin: 14px 0;
+  border: 1px solid #e2edf8;
+  border-radius: 9px;
+  background: #f8fbff;
+}
+
+.htc-inline-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+}
+
+.htc-requests-shortcut {
+  border-top: 1px solid #e9f1fb;
+  margin-top: 18px;
+  padding-top: 15px;
+}
+
+.htc-requests-shortcut h3 {
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.htc-requests-shortcut button {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid #e2edf8;
+  background: #f9fcff;
+  padding: 10px;
+  border-radius: 9px;
+  margin-top: 8px;
+  color: #2e6fa8;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.htc-requests-shortcut button svg:last-child {
+  margin-left: auto;
+}
+
+.htc-tab-content {
+  padding: 18px;
+  min-height: 290px;
+}
+
+.htc-tab-content > h3 {
+  font-size: 16px;
+  font-weight: 800;
+  margin: 0 0 14px;
+}
+
+.htc-record {
+  padding: 13px;
+  border: 1px solid #e2edf8;
+  background: #fbfdff;
+  border-radius: 9px;
+  margin-bottom: 10px;
+}
+
+.htc-record > strong {
+  color: #173f69;
+  font-size: 12px;
+}
+
+.htc-record > span {
+  font-size: 10px;
+  color: #7591ab;
+  margin-left: 8px;
+}
+
+.htc-record p {
+  margin: 8px 0 0;
+  color: #6a83a1;
+  font-size: 12px;
+}
+
+.htc-record .htc-vitals-grid {
+  margin-top: 10px;
+}
+
+.htc-request-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+}
+
+.htc-request-grid label {
+  padding: 13px;
+  border: 1px solid #e2edf8;
+  border-radius: 10px;
+  background: #f8fbff;
+}
+
+.htc-request-grid button {
+  background: #e8f2ff;
+  border: 1px solid #b9d8fa;
+  color: #1665a7;
+  border-radius: 7px;
+  padding: 9px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.htc-error,
+.htc-success {
+  margin: 11px 14px;
+  padding: 11px 12px;
+  border: 1px solid #ffd1d9;
+  background: #fff1f3;
+  color: #ac304c;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.htc-success {
+  border-color: #bceacf;
+  background: #f0fff5;
+  color: #137e50;
+}
+
+@media (max-width: 1350px) {
+  .htc-workspace {
+    grid-template-columns:
+      minmax(260px, .8fr)
+      minmax(0, 1.6fr);
+  }
+
+.htc-detail-columns {
+    grid-template-columns: 1fr;
+  }
+
+.htc-notes {
+    border-right: 0;
+    border-bottom: 1px solid #ecf1f8;
+  }
+
+.htc-prescription-side {
+    padding-top: 6px;
+  }
+
+.htc-stat-bars {
+    opacity: .2;
+  }
+}
+
+@media (max-width: 980px) {
+  .htc-workspace {
+    grid-template-columns: 1fr;
+  }
+
+.htc-patient-list {
+    max-height: 320px;
+  }
+
+.htc-detail-columns {
+    grid-template-columns:
+      minmax(0, 1.25fr)
+      minmax(230px, .85fr);
+  }
+
+.htc-notes {
+    border-right: 1px solid #ecf1f8;
+    border-bottom: none;
+  }
+
+.htc-stats {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .htc-quote {
+    display: none;
+  }
+
+.htc-hero {
+    min-height: 110px;
+  }
+
+.htc-detail-columns {
+    grid-template-columns: 1fr;
+  }
+
+.htc-notes {
+    border-right: none;
+    border-bottom: 1px solid #ecf1f8;
+  }
+
+.htc-patient-header {
+    flex-wrap: wrap;
+  }
+
+.htc-patient-meta {
+    width: 100%;
+    margin: 0;
+    text-align: left;
+  }
+
+.htc-vitals-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+.htc-request-grid {
+    grid-template-columns: 1fr;
+  }
+
+.htc-filters label {
+    flex: 1 1 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .htc-hero {
+    padding: 16px;
+  }
+
+.htc-stat {
+    padding: 10px;
+  }
+
+.htc-stat strong {
+    font-size: 24px;
+  }
+
+.htc-stat-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+.htc-patient-time {
+    min-width: 55px;
+  }
+
+.htc-patient-name strong {
+    font-size: 10px;
+  }
+
+.htc-tools-right {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .htc-page * {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.htc-request-grid select {
+  width: 100%;
+  min-height: 40px;
+  padding: 9px 10px;
+  border: 1px solid #dce7f4;
+  border-radius: 8px;
+  outline: none;
+  background: #fbfdff;
+  color: #1c416b;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.htc-request-grid select:focus {
+  border-color: #62a9f4;
+  box-shadow: 0 0 0 3px #e7f3ff;
+}
+
+.htc-record-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.htc-record-heading h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.htc-record-heading .htc-primary {
+  flex-shrink: 0;
+}
+
+.htc-record-line {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.htc-record-line > div:first-child {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.htc-record-line strong {
+  font-size: 13px;
+  color: #183b64;
+}
+
+.htc-record-line span {
+  font-size: 11px;
+  color: #748da9;
+}
+
+.htc-record-actions {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.htc-record-actions button {
+  display: grid;
+  place-items: center;
+  width: 31px;
+  height: 31px;
+
+border: 1px solid #dfebf8;
+  border-radius: 8px;
+
+background: #f7fbff;
+  color: #2367a7;
+
+cursor: pointer;
+}
+
+.htc-record-actions button:hover {
+  background: #eaf4ff;
+}
+
+.htc-record-actions button[title^="Delete"] {
+  color: #c14360;
+  background: #fff8f9;
+  border-color: #f6dce2;
+}
+
+.htc-record-actions button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.htc-tab-content .htc-record {
+  margin-bottom: 12px;
+  padding: 16px;
+}
+
+.htc-tab-content .htc-record .htc-vitals-grid {
+  margin-top: 12px;
+}
+
+.htc-vitals-extra {
+  font-size: 11px;
+  color: #637f9d;
+  margin: 10px 0 0;
+}
+
+.htc-medicine .htc-record-actions {
+  margin-left: auto;
+}
+
+.htc-medicine .htc-record-actions button {
+  padding: 0;
+}
+
+.htc-request-grid select {
+  width: 100%;
+  min-height: 40px;
+  padding: 9px 10px;
+  border: 1px solid #dce7f4;
+  border-radius: 8px;
+  background: #fbfdff;
+  color: #1c416b;
+  font-size: 12px;
+}
+
+.htc-record-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+
+display: flex;
+  align-items: center;
+  justify-content: center;
+
+padding: 20px;
+
+background: rgba(9, 28, 57, 0.56);
+  backdrop-filter: blur(3px);
+}
+
+.htc-record-dialog {
+  width: min(100%, 620px);
+  max-height: min(90vh, 780px);
+
+overflow-y: auto;
+
+background: #fff;
+  border-radius: 16px;
+
+box-shadow:
+    0 20px 70px rgba(8, 32, 70, 0.25);
+
+color: #17395f;
+}
+
+.htc-record-dialog * {
+  box-sizing: border-box;
+}
+
+.htc-record-dialog-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+
+padding: 20px 22px;
+
+border-bottom: 1px solid #e7eef8;
+
+background:
+    linear-gradient(115deg, #f8fbff, #eaf4ff);
+}
+
+.htc-record-dialog-head h2 {
+  font-size: 19px;
+  margin: 0 0 5px;
+  font-weight: 800;
+  color: #102e59;
+}
+
+.htc-record-dialog-head p {
+  font-size: 12px;
+  color: #6482a2;
+  margin: 0;
+}
+
+.htc-record-dialog-head button {
+  display: grid;
+  place-items: center;
+
+width: 34px;
+  height: 34px;
+
+border: 1px solid #dbe8f6;
+  border-radius: 9px;
+
+background: #fff;
+  color: #3a6490;
+  cursor: pointer;
+}
+
+.htc-record-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+
+padding: 20px 22px;
+}
+
+.htc-record-form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+
+font-size: 12px;
+  font-weight: 750;
+  color: #294f76;
+}
+
+.htc-record-form-grid .htc-field-wide {
+  grid-column: 1 / -1;
+}
+
+.htc-record-form-grid input,
+.htc-record-form-grid select,
+.htc-record-form-grid textarea {
+  width: 100%;
+
+font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+
+border: 1px solid #d6e4f4;
+  border-radius: 9px;
+
+padding: 10px 11px;
+
+outline: none;
+  color: #20446d;
+  background: #fcfdff;
+}
+
+.htc-record-form-grid textarea {
+  resize: vertical;
+}
+
+.htc-record-form-grid input:focus,
+.htc-record-form-grid select:focus,
+.htc-record-form-grid textarea:focus {
+  border-color: #4b9bf0;
+
+box-shadow:
+    0 0 0 3px rgba(49, 147, 237, 0.13);
+}
+
+.htc-record-dialog .htc-error {
+  margin: 0 22px 14px;
+}
+
+.htc-form-help {
+  font-size: 11px;
+  color: #6984a1;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.htc-record-dialog-footer {
+  padding: 15px 22px;
+
+border-top: 1px solid #e8eff8;
+
+display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+
+background: #f9fbff;
+}
+
+.htc-record-dialog-footer button {
+  cursor: pointer;
+}
+
+.htc-record-dialog-footer button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 580px) {
+  .htc-record-backdrop {
+    padding: 10px;
+  }
+
+.htc-record-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+.htc-record-dialog-head,
+  .htc-record-form-grid,
+  .htc-record-dialog-footer {
+    padding: 15px;
+  }
+
+.htc-record-heading {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+}
+
+.htc-page {
+  --htc-ink: #12345c;
+  --htc-muted: #6784a5;
+  --htc-blue: #0869e5;
+  --htc-border: #e1ebf7;
+  --htc-shadow: 0 10px 26px rgba(20, 68, 129, 0.075);
+  color: var(--htc-ink);
+  font-size: 13px;
+}
+
+.htc-page .htc-hero {
+  min-height: 164px;
+  padding: 22px 28px 26px;
+  border: 1px solid #dfeefa;
+  border-radius: 16px 16px 12px 12px;
+  box-shadow: 0 7px 20px rgba(14, 70, 138, 0.055);
+}
+
+.htc-page .htc-hero::before {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(249, 253, 255, 0.99) 0%,
+      rgba(246, 252, 255, 0.96) 33%,
+      rgba(234, 246, 255, 0.67) 57%,
+      rgba(229, 242, 253, 0.28) 78%,
+      rgba(238, 249, 255, 0.50) 100%
+    ),
+    radial-gradient(ellipse at 78% 35%, rgba(52,175,220,.22), transparent 48%);
+
+background-size: cover, cover;
+  background-position: center, center 36%;
+  background-repeat: no-repeat;
+  filter: saturate(0.94);
+}
+
+.htc-page .htc-hero h1 {
+  margin: 10px 0 6px;
+  font-size: clamp(28px, 2.1vw, 36px);
+  letter-spacing: -0.8px;
+  color: #0b2b55;
+  font-weight: 850;
+}
+
+.htc-page .htc-hero p {
+  max-width: 550px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #476d94;
+}
+
+.htc-page .htc-crumb,
+.htc-page .htc-crumb a {
+  font-size: 12px;
+  color: #4776a6;
+}
+
+.htc-page .htc-quote {
+  margin: 0 1% 0 12px;
+  padding: 13px 17px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.78);
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 7px 22px rgba(18, 58, 111, 0.08);
+  backdrop-filter: blur(10px);
+  text-shadow: none;
+  color: #07559a;
+  font-size: 18px;
+  line-height: 1.32;
+  flex-shrink: 0;
+}
+
+.htc-page .htc-quote small {
+  font-size: 11px;
+  color: #5a7ca0;
+}
+
+.htc-page .htc-stats {
+  margin-top: -10px;
+  margin-bottom: 16px;
+  gap: 12px;
+}
+
+.htc-page .htc-stat {
+  min-height: 107px;
+  padding: 16px 17px;
+  gap: 13px;
+  border-radius: 13px;
+  border-color: #dfeaf8;
+  box-shadow: var(--htc-shadow);
+}
+
+.htc-page .htc-stat small {
+  font-size: 12px;
+  line-height: 1.45;
+  color: #456587;
+}
+
+.htc-page .htc-stat strong {
+  font-size: 30px;
+  letter-spacing: -0.5px;
+}
+
+.htc-page .htc-stat-icon {
+  width: 47px;
+  height: 47px;
+}
+
+.htc-page .htc-toolbar,
+.htc-page .htc-patients,
+.htc-page .htc-detail {
+  border-color: var(--htc-border);
+  box-shadow: var(--htc-shadow);
+  border-radius: 13px;
+}
+
+.htc-page .htc-toolbar {
+  margin-bottom: 14px;
+}
+
+.htc-page .htc-toolbar-top {
+  padding: 13px 17px;
+}
+
+.htc-page .htc-toolbar-top > strong {
+  font-size: 14px;
+}
+
+.htc-page .htc-filters {
+  padding: 12px 14px;
+  gap: 10px;
+}
+
+.htc-page .htc-filters label,
+.htc-page .htc-filters select {
+  min-height: 41px;
+  border-color: #d9e6f5;
+  background: #fbfdff;
+}
+
+.htc-page .htc-filters input,
+.htc-page .htc-filters select,
+.htc-page .htc-tools-right button,
+.htc-page .htc-filters button {
+  font-size: 12px;
+}
+
+.htc-page .htc-primary,
+.htc-page .htc-secondary {
+  min-height: 37px;
+  font-size: 12px;
+  transition:
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.htc-page .htc-workspace {
+  grid-template-columns:
+    minmax(325px, 0.86fr)
+    minmax(0, 2.14fr);
+  gap: 14px;
+}
+
+.htc-page .htc-section-head {
+  padding: 15px 16px;
+}
+
+.htc-page .htc-section-head h2,
+.htc-page .htc-section-head h3 {
+  font-size: 14px;
+  color: #103660;
+}
+
+.htc-page .htc-patient-list {
+  padding: 8px;
+  max-height: 610px;
+  scrollbar-width: thin;
+  scrollbar-color: #c4d7eb transparent;
+}
+
+.htc-page .htc-patient {
+  min-height: 61px;
+  padding: 10px 9px;
+  gap: 10px;
+  border: 1px solid transparent;
+  border-bottom-color: #edf3f9;
+  border-radius: 10px;
+
+transition:
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    box-shadow 0.18s ease,
+    transform 0.18s ease;
+}
+
+.htc-page .htc-patient.active {
+  background: linear-gradient(
+    100deg,
+    #e9f3ff,
+    #f1f8ff
+  );
+  border-color: #d9eaff;
+  box-shadow: inset 3px 0 0 #1475ee;
+}
+
+.htc-page .htc-patient:hover {
+  background: #edf6ff;
+}
+
+.htc-page .htc-patient-time {
+  min-width: 67px;
+  font-size: 11px;
+}
+
+.htc-page .htc-avatar {
+  width: 37px;
+  height: 37px;
+  font-size: 11px;
+}
+
+.htc-page .htc-patient-name strong {
+  font-size: 12px;
+}
+
+.htc-page .htc-patient-name small {
+  font-size: 10px;
+}
+
+.htc-page .htc-status {
+  font-size: 10px;
+  padding: 6px 9px;
+}
+
+.htc-page .htc-patient-header {
+  padding: 18px 19px;
+  gap: 13px;
+  background: linear-gradient(
+    107deg,
+    #ffffff,
+    #f0f8ff
+  );
+  border-bottom: 1px solid #e7eff9;
+}
+
+.htc-page .htc-big-avatar {
+  width: 56px;
+  height: 56px;
+  font-size: 17px;
+}
+
+.htc-page .htc-identity h2 {
+  font-size: 20px;
+}
+
+.htc-page .htc-identity small,
+.htc-page .htc-patient-meta {
+  font-size: 11px;
+}
+
+.htc-page .htc-tabs {
+  gap: 3px;
+  padding-inline: 15px;
+}
+
+.htc-page .htc-tabs button {
+  padding: 14px 11px;
+  font-size: 12px;
+
+transition:
+    color 0.18s ease,
+    background-color 0.18s ease;
+}
+
+.htc-page .htc-tabs button:hover {
+  color: #0b6fe6;
+  background-color: #f7fbff;
+}
+
+.htc-page .htc-notes {
+  padding: 0 17px 19px;
+}
+
+.htc-page .htc-notes .htc-section-head {
+  margin: 0 -17px 14px;
+}
+
+.htc-page .htc-notes label,
+.htc-page .htc-medicine-form label,
+.htc-page .htc-request-grid label {
+  font-size: 12px;
+  gap: 7px;
+  margin-block: 13px;
+}
+
+.htc-page .htc-notes textarea,
+.htc-page .htc-notes input,
+.htc-page .htc-medicine-form textarea,
+.htc-page .htc-medicine-form input,
+.htc-page .htc-request-grid input,
+.htc-page .htc-request-grid select {
+  font-size: 12px;
+  min-height: 39px;
+  padding: 10px 11px;
+  line-height: 1.5;
+  border-color: #d9e5f4;
+  background-color: #fcfdff;
+}
+
+.htc-page .htc-notes textarea {
+  min-height: 75px;
+}
+
+.htc-page .htc-notes h4,
+.htc-page .htc-requests-shortcut h3 {
+  font-size: 13px;
+  margin-top: 18px;
+}
+
+.htc-page .htc-vitals-grid {
+  gap: 9px;
+}
+
+.htc-page .htc-vitals-grid > div {
+  padding: 12px 10px;
+  border: 1px solid rgba(118, 162, 208, 0.10);
+  border-radius: 10px;
+  font-size: 11px;
+}
+
+.htc-page .htc-vitals-grid strong {
+  font-size: 15px;
+}
+
+.htc-page .htc-prescription-side {
+  padding: 0 16px 17px;
+}
+
+.htc-page .htc-prescription-side .htc-section-head {
+  margin-inline: -16px;
+  margin-bottom: 12px;
+}
+
+.htc-page .htc-medicine {
+  padding-block: 12px;
+  gap: 10px;
+}
+
+.htc-page .htc-medicine strong {
+  font-size: 12px;
+}
+
+.htc-page .htc-medicine small {
+  font-size: 11px;
+}
+
+.htc-page .htc-requests-shortcut button {
+  padding: 12px;
+  font-size: 12px;
+}
+
+.htc-page .htc-tab-content {
+  padding: 21px;
+}
+
+.htc-page .htc-record {
+  border-color: #dfeaf8;
+  border-radius: 12px;
+  background: #fcfdff;
+}
+
+.htc-page .htc-record-heading h3,
+.htc-page .htc-tab-content > h3 {
+  font-size: 17px;
+}
+
+.htc-page .htc-record-actions button {
+  transition:
+    background-color 0.18s ease,
+    border-color 0.18s ease;
+}
+
+@media (max-width: 1450px) {
+  .htc-page .htc-workspace {
+    grid-template-columns:
+      minmax(295px, 0.86fr)
+      minmax(0, 2.14fr);
+  }
+
+.htc-page .htc-detail-columns {
+    grid-template-columns:
+      minmax(0, 1.15fr)
+      minmax(220px, 0.85fr);
+  }
+
+.htc-page .htc-quote {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 1150px) {
+  .htc-page .htc-detail-columns {
+    grid-template-columns: 1fr;
+  }
+
+.htc-page .htc-notes {
+    border-right: none;
+    border-bottom: 1px solid #ecf1f8;
+  }
+
+.htc-page .htc-stat {
+    padding: 13px 12px;
+  }
+}
+
+@media (max-width: 980px) {
+  .htc-page .htc-workspace {
+    grid-template-columns: 1fr;
+  }
+
+.htc-page .htc-patient-list {
+    max-height: 360px;
+  }
+
+.htc-page .htc-detail-columns {
+    grid-template-columns:
+      minmax(0, 1.15fr)
+      minmax(225px, 0.85fr);
+  }
+
+.htc-page .htc-notes {
+    border-right: 1px solid #ecf1f8;
+    border-bottom: none;
+  }
+
+.htc-page .htc-quote {
+    display: none;
+  }
+}
+
+@media (max-width: 720px) {
+  .htc-page .htc-hero {
+    min-height: 145px;
+    padding: 19px;
+  }
+
+.htc-page .htc-hero::before {
+    background-position: center, 58% 38%;
+  }
+
+.htc-page .htc-stats {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+.htc-page .htc-detail-columns {
+    grid-template-columns: 1fr;
+  }
+
+.htc-page .htc-notes {
+    border-right: none;
+    border-bottom: 1px solid #ecf1f8;
+  }
+
+.htc-page .htc-patient-meta {
+    width: 100%;
+    text-align: left;
+    margin: 0;
+  }
+
+.htc-page .htc-vitals-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+.htc-page .htc-tabs button {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .htc-page .htc-hero h1 {
+    font-size: 26px;
+  }
+
+.htc-page .htc-stats {
+    gap: 8px;
+  }
+
+.htc-page .htc-stat strong {
+    font-size: 25px;
+  }
+
+.htc-page .htc-stat-icon {
+    width: 37px;
+    height: 37px;
+  }
+
+.htc-page .htc-patient-time {
+    min-width: 55px;
+  }
+
+.htc-page .htc-toolbar-top,
+  .htc-page .htc-tools-right {
+    flex-wrap: wrap;
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .htc-page .htc-patient:hover:not(.active) {
+    transform: translateX(2px);
+  }
+
+.htc-page .htc-stat:hover {
+    border-color: #bedaf6;
+    box-shadow:
+      0 14px 29px rgba(19, 81, 150, 0.12);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .htc-page * {
+    transition: none !important;
+  }
+}
+/* HITECH_CONSULTATION_ABSTRACT_V2 */
+
+#root .htc-page .htc-hero {
+    background: linear-gradient(
+        115deg,
+        #f8fcff 0%,
+        #e9f7fb 55%,
+        #e5efff 100%
+    ) !important;
+}
+
+#root .htc-page .htc-hero::before {
+    background:
+        radial-gradient(
+            ellipse at 82% 28%,
+            rgba(35,177,195,.24),
+            transparent 37%
+        ),
+        radial-gradient(
+            ellipse at 68% 100%,
+            rgba(72,115,231,.16),
+            transparent 45%
+        ),
+        linear-gradient(
+            110deg,
+            rgba(255,255,255,.94),
+            rgba(223,245,251,.48)
+        ) !important;
+
+    filter: none !important;
+}
+
+#root .htc-page .htc-hero > * {
+    position: relative;
+    z-index: 1;
+}

@@ -1,0 +1,81 @@
+/* Hi Tech Diagnostic Centre — reversible visual-only enhancement.
+   Does not alter sizes, positioning, business rules, state, or APIs. */
+:root {
+  --ht-clay-accent: #32659b;
+  --ht-clay-pale: #e8f2fd;
+  --ht-clay-shadow: rgba(58, 94, 143, .18);
+  --ht-clay-border: rgba(126, 152, 185, .27);
+}
+html[data-hitech-page="dashboard"] { --ht-clay-accent:#2865b0; --ht-clay-pale:#e5efff; --ht-clay-shadow:rgba(40,101,176,.18); }
+html[data-hitech-page="patients"] { --ht-clay-accent:#008b82; --ht-clay-pale:#e2f5f1; --ht-clay-shadow:rgba(0,139,130,.18); }
+html[data-hitech-page="appointments"] { --ht-clay-accent:#4864c1; --ht-clay-pale:#edf0ff; --ht-clay-shadow:rgba(72,100,193,.18); }
+html[data-hitech-page="consultation"] { --ht-clay-accent:#327b93; --ht-clay-pale:#e6f3f6; --ht-clay-shadow:rgba(50,123,147,.18); }
+html[data-hitech-page="doctors"] { --ht-clay-accent:#7655b7; --ht-clay-pale:#f1eafa; --ht-clay-shadow:rgba(118,85,183,.18); }
+html[data-hitech-page="departments"] { --ht-clay-accent:#1b816b; --ht-clay-pale:#e6f5ed; --ht-clay-shadow:rgba(27,129,107,.18); }
+html[data-hitech-page="invoices"] { --ht-clay-accent:#ad6f2f; --ht-clay-pale:#fff3e5; --ht-clay-shadow:rgba(173,111,47,.18); }
+html[data-hitech-page="daily-report"] { --ht-clay-accent:#5877ae; --ht-clay-pale:#edf2fc; --ht-clay-shadow:rgba(88,119,174,.18); }
+html[data-hitech-page="medicines"] { --ht-clay-accent:#216d92; --ht-clay-pale:#e7f1f7; --ht-clay-shadow:rgba(33,109,146,.18); }
+html[data-hitech-page="dispensing"] { --ht-clay-accent:#a75e75; --ht-clay-pale:#fceef3; --ht-clay-shadow:rgba(167,94,117,.18); }
+html[data-hitech-page="lab-requests"] { --ht-clay-accent:#3485a5; --ht-clay-pale:#e6f4fa; --ht-clay-shadow:rgba(52,133,165,.18); }
+html[data-hitech-page="radiology-requests"] { --ht-clay-accent:#675eab; --ht-clay-pale:#efecfc; --ht-clay-shadow:rgba(103,94,171,.18); }
+html[data-hitech-page="physiotherapy"] { --ht-clay-accent:#3b907b; --ht-clay-pale:#e9f8f1; --ht-clay-shadow:rgba(59,144,123,.18); }
+html[data-hitech-page="staff"] { --ht-clay-accent:#7d67a6; --ht-clay-pale:#f2eef9; --ht-clay-shadow:rgba(125,103,166,.18); }
+html[data-hitech-page="hospital-settings"] { --ht-clay-accent:#56728b; --ht-clay-pale:#edf3f8; --ht-clay-shadow:rgba(86,114,139,.18); }
+html[data-hitech-page="login"] { --ht-clay-accent:#386ca4; --ht-clay-pale:#eaf2fb; --ht-clay-shadow:rgba(56,108,164,.18); }
+
+/* Existing selectors keep priority for layout; these are surface-only effects. */
+.hitech-main :where(button:not(.hitech-sidebar-overlay), .btn, [role="button"]),
+html[data-hitech-page="login"] #root :where(button, .btn) {
+  border-radius: max(10px, 0.7em);
+  box-shadow: 4px 5px 12px var(--ht-clay-shadow), -3px -3px 9px rgba(255,255,255,.80), inset 1px 2px 2px rgba(255,255,255,.58);
+  transition: transform .2s ease, box-shadow .2s ease, filter .2s ease, background-color .2s ease;
+}
+.hitech-main :where(button:not(:disabled), .btn:not(.disabled), [role="button"]):hover,
+html[data-hitech-page="login"] #root button:not(:disabled):hover {
+  transform: translateY(-2px);
+  box-shadow: 6px 9px 18px var(--ht-clay-shadow), -3px -3px 10px rgba(255,255,255,.76), inset 1px 2px 3px rgba(255,255,255,.56);
+  filter: brightness(1.025);
+}
+.hitech-main :where(button:not(:disabled), .btn:not(.disabled), [role="button"]):active,
+html[data-hitech-page="login"] #root button:not(:disabled):active {
+  transform: translateY(1px) scale(.985);
+  box-shadow: inset 3px 3px 7px var(--ht-clay-shadow), inset -2px -2px 5px rgba(255,255,255,.75);
+}
+.hitech-main :where(input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]), select, textarea),
+html[data-hitech-page="login"] #root :where(input:not([type="checkbox"]):not([type="radio"]), select, textarea) {
+  border-radius: 12px;
+  box-shadow: inset 2px 2px 5px rgba(43,73,112,.075), inset -2px -2px 5px rgba(255,255,255,.75);
+  transition: box-shadow .2s ease, border-color .2s ease;
+}
+.hitech-main :where(input:not([type="checkbox"]):not([type="radio"]), select, textarea):focus-visible,
+html[data-hitech-page="login"] #root :where(input, select, textarea):focus-visible {
+  outline: 2px solid var(--ht-clay-accent);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px var(--ht-clay-pale), inset 2px 2px 4px rgba(43,73,112,.07);
+}
+.hitech-main :where(form, [role="dialog"], .modal-content),
+html[data-hitech-page="login"] #root :where(form) {
+  border-radius: 18px;
+  box-shadow: 0 3px 11px rgba(50,69,96,.055), inset 1px 1px 1px rgba(255,255,255,.68);
+}
+.hitech-main :where(table) thead {
+  background: linear-gradient(110deg, var(--ht-clay-pale), rgba(255,255,255,.75));
+}
+.hitech-main :where(button, a, input, select, textarea):focus-visible {
+  outline: 2px solid var(--ht-clay-accent);
+  outline-offset: 2px;
+}
+.hitech-main :where(button:disabled, [aria-disabled="true"]) { cursor: not-allowed; }
+
+/* Per-page distinctive accent on information and field focus, not business logic. */
+.hitech-main :where(input, select, textarea):focus {
+  border-color: var(--ht-clay-accent);
+}
+@media (prefers-reduced-motion: reduce) {
+  .hitech-main :where(button, .btn, [role="button"], input, select, textarea),
+  html[data-hitech-page="login"] #root :where(button, .btn, input) { transition: none; }
+  .hitech-main :where(button, .btn, [role="button"]):hover,
+  .hitech-main :where(button, .btn, [role="button"]):active { transform: none; }
+}
+.hitech-main .hitech-sort-control {display:inline-flex; align-items:center; gap:9px; font-size:13px; font-weight:650; color:var(--ht-clay-accent);}
+.hitech-main .hitech-sort-control select {min-height:38px; padding:6px 12px; border:1px solid var(--ht-clay-border); background:linear-gradient(145deg,#fff,var(--ht-clay-pale));}

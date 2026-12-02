@@ -1,0 +1,358 @@
+.mmr-section {
+  margin: 20px 0;
+  border: 1px solid #dce5f0;
+  border-radius: 16px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.mmr-toggle {
+  width: 100%;
+  border: 0;
+  background: #f5f8fd;
+  color: #173458;
+  padding: 18px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.mmr-toggle span:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.mmr-toggle strong {
+  font-size: 16px;
+}
+
+.mmr-toggle small,
+.mmr-summary span {
+  font-size: 13px;
+  color: #62748c;
+}
+
+.mmr-content {
+  padding: 20px;
+}
+
+.mmr-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.mmr-search {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-bottom: 16px;
+}
+
+.mmr-search input {
+  flex: 1 1 230px;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid #d5dfeb;
+  border-radius: 8px;
+}
+
+.mmr-search button,
+.mmr-pagination button {
+  padding: 9px 14px;
+  border: 1px solid #cfdbea;
+  border-radius: 8px;
+  background: #f3f7fd;
+  color: #183e68;
+  cursor: pointer;
+}
+
+.mmr-search button:disabled,
+.mmr-pagination button:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+}
+
+.mmr-table-wrap {
+  overflow-x: auto;
+}
+
+.mmr-table {
+  width: 100%;
+  min-width: 890px;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.mmr-table th,
+.mmr-table td {
+  padding: 12px;
+  border-bottom: 1px solid #e9edf3;
+  text-align: left;
+  vertical-align: top;
+}
+
+.mmr-table th {
+  background: #f6f8fc;
+  color: #344b67;
+}
+
+.mmr-table td {
+  overflow-wrap: anywhere;
+}
+
+.mmr-error {
+  color: #b42318;
+  padding: 10px;
+}
+
+.mmr-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+  font-size: 13px;
+}
+
+.mmr-pagination div {
+  display: flex;
+  gap: 8px;
+}
+
+.mmr-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.mmr-actions button { border: 1px solid #b9ccdf; background: #f5f8fc; color: #173458; padding: 7px 12px; border-radius: 8px; cursor: pointer; font: inherit; }
+.mmr-actions .mmr-delete { border-color: #fecaca; background: #fff1f2; color: #b91c1c; }
+.mmr-actions button:disabled { opacity: .5; cursor: not-allowed; }
+.mmr-success { color: #166534; margin: 8px 0 14px; font-size: 13px; }
+.mmr-modal-backdrop { position: fixed; inset: 0; z-index: 10000; background: rgba(10,23,45,.58); display: flex; justify-content: center; align-items: center; padding: 20px; }
+.mmr-modal { width: min(760px, 100%); max-height: min(90vh, 850px); overflow-y: auto; background: #fff; color: #173458; border-radius: 16px; padding: 24px; box-shadow: 0 18px 70px rgba(0,0,0,.22); }
+.mmr-modal h3 { margin: 0 0 6px; font-size: 20px; }
+.mmr-modal > p { color: #60728a; margin: 0 0 18px; font-size: 13px; }
+.mmr-edit-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
+.mmr-edit-grid label { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 13px; }
+.mmr-edit-grid input,.mmr-edit-grid select,.mmr-edit-grid textarea { width: 100%; box-sizing: border-box; border: 1px solid #cbd5e1; border-radius: 8px; background: #fff; color: #0f2748; padding: 10px; font: inherit; }
+.mmr-edit-grid .mmr-wide { grid-column: 1/-1; }
+.mmr-modal-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 20px; }
+.mmr-modal-actions button { border-radius: 8px; border: 1px solid #bdd0e3; padding: 10px 16px; background: #f4f7fb; color: #173458; cursor: pointer; }
+.mmr-modal-actions button[type="submit"] { background: #14568d; color: white; border-color: #14568d; }
+.mmr-modal-actions button:disabled { opacity: .5; cursor: not-allowed; }
+@media (max-width: 580px) { .mmr-edit-grid { grid-template-columns: 1fr; } .mmr-modal { padding: 16px; } }
+
+/* HITECH_MADISON_CLAY_NEUMORPH_V1 */
+
+.mmr-section .mmr-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 4px;
+}
+
+.mmr-section .mmr-actions button {
+    position: relative;
+    isolation: isolate;
+    appearance: none;
+    min-height: 39px;
+    padding: 9px 16px;
+    overflow: hidden;
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,.92);
+    background: linear-gradient(
+        145deg,
+        #ffffff 0%,
+        #ecf4ff 45%,
+        #dce8f7 100%
+    );
+    color: #245589;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: .2px;
+    cursor: pointer;
+    box-shadow:
+        5px 6px 12px rgba(116,143,178,.26),
+        -4px -4px 11px rgba(255,255,255,.95),
+        inset 2px 2px 3px rgba(255,255,255,.95),
+        inset -2px -3px 5px rgba(129,157,192,.13);
+    transform: translateY(0) scale(1);
+    transition:
+        transform .22s cubic-bezier(.2,.8,.2,1),
+        box-shadow .22s ease,
+        background .22s ease,
+        color .22s ease;
+}
+
+.mmr-section .mmr-actions button::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 4px;
+    right: 4px;
+    height: 45%;
+    border-radius: 10px 10px 6px 6px;
+    background: linear-gradient(
+        180deg,
+        rgba(255,255,255,.85),
+        rgba(255,255,255,0)
+    );
+    pointer-events: none;
+}
+
+.mmr-section .mmr-actions button:not(:disabled):hover {
+    transform: translateY(-4px) scale(1.045);
+    background: linear-gradient(
+        145deg,
+        #ffffff,
+        #d9eaff
+    );
+    color: #123d73;
+    box-shadow:
+        7px 11px 19px rgba(90,126,170,.32),
+        -5px -5px 13px rgba(255,255,255,.95),
+        inset 2px 2px 4px #ffffff;
+}
+
+.mmr-section .mmr-actions button:not(:disabled):active {
+    transform: translateY(1px) scale(.97);
+    box-shadow:
+        inset 4px 4px 8px rgba(121,150,186,.32),
+        inset -3px -3px 7px #ffffff;
+}
+
+.mmr-section .mmr-actions .mmr-delete {
+    background: linear-gradient(
+        145deg,
+        #fffafa,
+        #ffe0e5
+    );
+    color: #ae3349;
+    border-color: rgba(255,240,242,.95);
+    box-shadow:
+        5px 6px 12px rgba(190,93,110,.19),
+        -4px -4px 10px #ffffff,
+        inset 2px 2px 3px rgba(255,255,255,.95),
+        inset -2px -2px 5px rgba(225,130,150,.14);
+}
+
+.mmr-section .mmr-actions .mmr-delete:not(:disabled):hover {
+    background: linear-gradient(
+        145deg,
+        #fff5f6,
+        #ffcbd5
+    );
+    color: #9d213c;
+    box-shadow:
+        7px 11px 19px rgba(192,69,96,.27),
+        -5px -5px 12px #ffffff,
+        inset 2px 2px 4px #ffffff;
+}
+
+.mmr-section .mmr-actions button:focus-visible {
+    outline: 3px solid #6599db;
+    outline-offset: 3px;
+}
+
+.mmr-section .mmr-actions button:disabled {
+    opacity: .48;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mmr-section .mmr-actions button {
+        transition: none;
+    }
+
+    .mmr-section .mmr-actions button:hover,
+    .mmr-section .mmr-actions button:active {
+        transform: none;
+    }
+}
+.mmr-name-alert {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 10px;
+  background: #fff0e6;
+  color: #92400e;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.mmr-ocr-note {
+  display: block;
+  margin-top: 5px;
+  font-size: 11px;
+  color: #64748b;
+}
+
+/* HITECH_MEDICINE_MODAL_V3 */
+
+body > .mmr-modal-backdrop {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 2147483000 !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  padding: 20px !important;
+  box-sizing: border-box !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  pointer-events: auto !important;
+}
+
+body > .mmr-modal-backdrop > * {
+  position: relative !important;
+  z-index: 1 !important;
+  width: min(780px, 100%) !important;
+  max-height: calc(100dvh - 40px) !important;
+  overflow-y: auto !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+  margin: auto !important;
+}
+
+@media (max-width: 600px) {
+  body > .mmr-modal-backdrop {
+    padding: 10px !important;
+  }
+
+  body > .mmr-modal-backdrop > * {
+    max-height: calc(100dvh - 20px) !important;
+  }
+}
+
+/* HITECH_SOURCE_MEDICINE_ROW_SELECTION_V1 */
+
+.mmr-table tbody tr.mmr-clickable-row {
+    cursor: pointer;
+    transition: background-color 120ms ease;
+}
+
+.mmr-table tbody tr.mmr-clickable-row:hover {
+    background-color: #eef5ff;
+}
+
+.mmr-table tbody tr.mmr-selected-row,
+.mmr-table tbody tr.mmr-selected-row:hover {
+    background-color: #e1ecff;
+}
+
+.mmr-table tbody tr.mmr-clickable-row:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: -2px;
+}
+
+.mmr-table tbody tr.mmr-clickable-row button {
+    cursor: pointer;
+}

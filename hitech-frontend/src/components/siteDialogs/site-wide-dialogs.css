@@ -1,0 +1,30 @@
+/* HITECH_STEP31_SITE_DIALOGS: isolated UI, no global resets. */
+.hitech-site-dialog-backdrop {position:fixed;inset:0;z-index:2147483500;display:flex;justify-content:center;align-items:center;padding:20px;background:rgba(5,22,45,.59);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);animation:hitechDlgFade .16s ease-out}
+.hitech-site-dialog-card {width:min(100%,520px);background:linear-gradient(152deg,rgba(255,255,255,.99),rgba(242,248,255,.98));border:1px solid rgba(190,208,231,.9);border-radius:23px;overflow:hidden;box-shadow:0 28px 90px rgba(5,23,55,.30);font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;color:#0f2c4d;animation:hitechDlgRise .2s ease-out}
+.hitech-site-dialog-head {display:flex;align-items:center;gap:14px;padding:24px 26px 18px;border-bottom:1px solid rgba(199,215,233,.7)}
+.hitech-site-dialog-symbol {flex:0 0 49px;width:49px;height:49px;display:grid;place-items:center;border-radius:16px;color:#1666d6;background:linear-gradient(135deg,#e5f1ff,#f6fbff);box-shadow:0 7px 22px rgba(24,109,220,.09)}
+.hitech-site-dialog-card--danger .hitech-site-dialog-symbol {color:#cf3447;background:linear-gradient(135deg,#ffeaef,#fff9fa)}
+.hitech-site-dialog-card--warning .hitech-site-dialog-symbol {color:#bd7c10;background:linear-gradient(135deg,#fff1d9,#fffaf1)}
+.hitech-site-dialog-overline {font-size:10px;letter-spacing:.095em;color:#7891af;font-weight:750}
+.hitech-site-dialog-head h2 {font-size:20px;line-height:1.2;margin:5px 0 0;font-weight:760;letter-spacing:-.02em;color:#102b4b}
+.hitech-site-dialog-x {margin-left:auto;align-self:flex-start;border:1px solid #d8e5f5;border-radius:10px;background:white;color:#6884a6;display:grid;place-items:center;width:33px;height:33px;cursor:pointer}
+.hitech-site-dialog-x:hover {background:#eef5ff}
+.hitech-site-dialog-body {font-size:14px;line-height:1.78;color:#47617e;white-space:pre-line;overflow-wrap:anywhere;padding:23px 26px 24px;max-height:50vh;overflow-y:auto}
+.hitech-site-dialog-foot {display:flex;justify-content:flex-end;align-items:center;gap:11px;padding:17px 26px 22px;background:rgba(233,242,253,.43);border-top:1px solid #e2ecf7}
+.hitech-site-dialog-foot button {min-height:42px;border-radius:11px;padding:10px 19px;font-size:13px;font-weight:750;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease}
+.hitech-site-dialog-foot button:hover {transform:translateY(-1px)}
+.hitech-site-dialog-cancel {background:#fff;border:1px solid #cbdcf1;color:#315780}
+.hitech-site-dialog-accept {background:linear-gradient(135deg,#1175f2,#0957c2);color:#fff;border:1px solid #0969df;box-shadow:0 7px 16px rgba(15,100,217,.20)}
+.hitech-site-dialog-card--danger .hitech-site-dialog-accept {background:linear-gradient(135deg,#e74756,#bd2537);border-color:#ca2f41;box-shadow:0 7px 16px rgba(204,46,64,.18)}
+.hitech-site-dialog-card--warning .hitech-site-dialog-accept {background:linear-gradient(135deg,#176fe0,#1155ac);border-color:#155dbd}
+.hitech-site-dialog-foot button:focus-visible,.hitech-site-dialog-x:focus-visible,.hitech-global-toast button:focus-visible {outline:3px solid #70adff;outline-offset:3px}
+.hitech-global-toast-stack {position:fixed;z-index:2147483400;top:82px;right:18px;width:min(400px,calc(100vw - 36px));display:flex;flex-direction:column;gap:10px;pointer-events:none}
+.hitech-global-toast {pointer-events:auto;display:flex;gap:11px;align-items:flex-start;border:1px solid #d6e5f8;border-left:4px solid #176ae1;border-radius:15px;padding:13px 12px;background:rgba(255,255,255,.98);box-shadow:0 14px 40px rgba(11,53,110,.16);backdrop-filter:blur(15px);animation:hitechDlgRise .2s ease-out}
+.hitech-global-toast--success {border-left-color:#10aa82}.hitech-global-toast--error {border-left-color:#e34455}.hitech-global-toast--warning {border-left-color:#e6a32a}
+.hitech-global-toast-icon {color:#176ae1;padding-top:1px}.hitech-global-toast--success .hitech-global-toast-icon {color:#119a76}.hitech-global-toast--error .hitech-global-toast-icon {color:#d53247}
+.hitech-global-toast-text {flex:1;font-size:13px;line-height:1.5;overflow-wrap:anywhere;color:#234465}
+.hitech-global-toast button {border:0;background:transparent;color:#637f9c;cursor:pointer;padding:2px;display:grid;place-items:center}
+@keyframes hitechDlgFade {from{opacity:0}to{opacity:1}}@keyframes hitechDlgRise {from{opacity:0;transform:translateY(10px) scale(.99)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(max-width:530px){.hitech-site-dialog-head{padding:20px 17px 15px}.hitech-site-dialog-body{padding:18px 18px 22px}.hitech-site-dialog-foot{padding:15px 17px 19px}.hitech-site-dialog-head h2{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.hitech-site-dialog-backdrop,.hitech-site-dialog-card,.hitech-global-toast{animation:none}.hitech-site-dialog-foot button{transition:none}}
+@media print {.hitech-site-dialog-backdrop,.hitech-global-toast-stack{display:none!important}}

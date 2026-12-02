@@ -1,0 +1,143 @@
+
+.ht-activities-panel {
+  min-width: 0;
+  min-height: 340px;
+  padding: 22px 17px;
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: 18px;
+  background: linear-gradient(145deg, #ffffff, #f5f9fe);
+  box-shadow:
+    0 7px 18px rgba(30, 65, 104, 0.07),
+    0 2px 4px rgba(30, 65, 104, 0.03);
+}
+
+.ht-activities-heading {
+  gap: 8px;
+}
+
+.ht-activities-heading h2 {
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+.ht-activities-view-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 0;
+  border: 0;
+  background: transparent;
+  color: #5481b8;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.ht-activities-view-all:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.ht-activities-disclaimer {
+  margin: 12px 0 12px;
+  color: #59728f;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.ht-activities-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ht-activities-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  padding: 11px 0;
+  border-bottom: 1px solid #eaf0f7;
+}
+
+.ht-activities-item:last-child {
+  border-bottom: 0;
+}
+
+.ht-activity-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 37px;
+  height: 37px;
+  border-radius: 12px;
+}
+
+.ht-activity-icon--blue {
+  color: #0675ec;
+  background: #e0efff;
+}
+
+.ht-activity-icon--purple {
+  color: #843cff;
+  background: #eee4ff;
+}
+
+.ht-activity-icon--green {
+  color: #05a56b;
+  background: #e0f9ed;
+}
+
+.ht-activity-icon--orange {
+  color: #f09b15;
+  background: #fff0d9;
+}
+
+.ht-activity-copy {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.ht-activity-copy strong {
+  color: #102a4c;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.ht-activity-copy > span {
+  color: #5a7492;
+  font-size: 10px;
+  line-height: 1.35;
+}
+
+.ht-activity-time {
+  flex: 0 0 auto;
+  align-self: flex-start;
+  padding-top: 5px;
+  color: #6681a3;
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+@media (max-width: 575.98px) {
+  .ht-activities-panel {
+    padding: 16px;
+  }
+
+.ht-activity-time {
+    font-size: 9px;
+  }
+}
+
+@media print {
+  .ht-activities-panel {
+    box-shadow: none;
+    border: 1px solid #ddd;
+    break-inside: avoid;
+  }
+}

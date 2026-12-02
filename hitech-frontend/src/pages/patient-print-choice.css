@@ -1,0 +1,14 @@
+/* HiTech STEP45 — local patient print choice modal */
+.htp-print-choice-overlay{position:fixed;inset:0;z-index:10040;display:flex;align-items:center;justify-content:center;background:rgba(4,20,48,.58);backdrop-filter:blur(5px);padding:20px}
+.htp-print-choice-dialog{width:min(100%,475px);background:#fff;border:1px solid #e0e9f5;border-radius:22px;box-shadow:0 28px 80px rgba(5,28,60,.24);overflow:hidden;color:#112a52}
+.htp-print-choice-header{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;padding:24px 26px 19px;background:linear-gradient(125deg,#f6faff,#ebf4ff)}
+.htp-print-choice-eyebrow{font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:#3273b6;font-weight:800;margin-bottom:6px}
+.htp-print-choice-header h2{font-size:22px;line-height:1.25;font-weight:800;margin:0 0 6px;color:#0c315d}
+.htp-print-choice-header p{margin:0;font-size:13px;color:#607693}
+.htp-print-choice-close{border:1px solid #d4e2f2;background:white;color:#40638a;min-width:34px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.htp-print-choice-options{padding:20px 20px 8px;display:grid;gap:12px}
+.htp-print-choice-option{width:100%;display:flex;align-items:center;gap:14px;padding:16px 14px;text-align:left;cursor:pointer;background:#fff;border:1px solid #d9e4f2;border-radius:14px;color:#133765;transition:background .15s,border-color .15s,transform .15s}
+.htp-print-choice-option:hover{background:#f2f8ff;border-color:#83b8f8;transform:translateY(-1px)}
+.htp-print-choice-option:focus-visible{outline:3px solid #3a8efe;outline-offset:2px}
+.htp-print-choice-option>span:nth-child(2){display:grid;gap:4px;flex:1}.htp-print-choice-option strong{font-weight:800;font-size:15px}.htp-print-choice-option small{font-size:11px;line-height:1.4;color:#667d99}.htp-print-choice-icon{display:grid;place-items:center;background:#e6f1ff;color:#0d6bdc;width:43px;height:43px;border-radius:13px;flex-shrink:0}
+.htp-print-choice-note{font-size:11px;line-height:1.5;color:#6b8098;margin:4px 24px 22px}

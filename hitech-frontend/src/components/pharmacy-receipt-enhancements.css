@@ -1,0 +1,29 @@
+/* Printable pharmacy receipt contact information */
+.pb-hospital-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-top: 6px;
+  font-size: 11px;
+  line-height: 1.45;
+  color: #526780;
+  overflow-wrap: anywhere;
+}
+
+.pb-custom-footer {
+  text-align: center;
+  font-size: 11px;
+  margin: 15px 0 0;
+  color: #526780;
+}
+
+@media print {
+  .pb-hospital-contact {
+    font-size: 10pt;
+    color: #111 !important;
+  }
+
+  .pb-custom-footer {
+    color: #111 !important;
+  }
+}

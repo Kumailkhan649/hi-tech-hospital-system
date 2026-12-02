@@ -1,0 +1,224 @@
+
+.hd-prescription-section {
+  margin-top: 18px;
+}
+
+.hd-prescription-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+.hd-prescription-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px;
+  min-width: 0;
+  border: 1px solid #e1ebf8;
+  border-radius: 10px;
+  background: #f7fbff;
+}
+
+.hd-prescription-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.hd-prescription-copy strong {
+  color: #173966;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.hd-prescription-copy small {
+  color: #7087a7;
+  font-size: 10px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.hd-prescription-row .hd-add-medicine {
+  flex: none;
+}
+
+.hd-batch-cart {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.hd-batch-line {
+  margin: 0;
+  border: 1px solid #dbe8f8;
+  border-radius: 11px;
+  background: #f7fbff;
+  padding: 15px;
+  transition: border-color .15s ease;
+}
+
+.hd-batch-line:hover {
+  border-color: #b4d2fa;
+}
+
+.hd-batch-line .hd-selected-medicine-top {
+  gap: 12px;
+}
+
+.hd-batch-line .hd-selected-medicine-name {
+  flex: 1;
+  min-width: 0;
+}
+
+.hd-batch-line .hd-selected-medicine-name strong {
+  font-size: 13px;
+  font-weight: 800;
+  color: #143667;
+}
+
+.hd-batch-line .hd-selected-medicine-name small {
+  line-height: 1.5;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.hd-batch-line .hd-medicine-stats {
+  margin: 14px 0;
+}
+
+.hd-batch-line .hd-medicine-stats span {
+  background: #fff;
+  border: 1px solid #edf2fa;
+}
+
+.hd-batch-line .hd-qty-row {
+  grid-template-columns: minmax(0, 1fr) minmax(160px, 1fr);
+}
+
+.hd-batch-line .hd-qty-total {
+  background: #e2faef;
+}
+
+.hd-batch-hint {
+  padding: 11px 13px;
+  margin: 9px 0;
+  border: 1px solid #d9e9ff;
+  border-radius: 8px;
+  background: #f1f7ff;
+  color: #4e729f;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.hd-batch-line .hd-icon-button {
+  flex: none;
+}
+
+.hd-batch-line input[type="number"] {
+  min-width: 0;
+}
+
+.hd-summary-panel .hd-summary-total {
+  margin-top: 12px;
+}
+
+@media (max-width: 650px) {
+  .hd-prescription-row {
+    padding: 9px;
+  }
+
+.hd-batch-line {
+    padding: 11px;
+  }
+
+.hd-batch-line .hd-qty-row {
+    grid-template-columns: 1fr;
+  }
+
+.hd-batch-line .hd-medicine-stats {
+    gap: 6px;
+  }
+
+.hd-batch-line .hd-medicine-stats span {
+    min-width: 100px;
+  }
+
+.hd-prescription-copy strong {
+    font-size: 11px;
+  }
+}
+
+/* Quantity adjustment controls */
+#hd-dispensing-form { scroll-margin-top: 92px; }
+
+.hd-quantity-stepper {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  width: min(220px, 100%);
+}
+
+.hd-quantity-stepper > button {
+  border: 1px solid #c7daf4;
+  border-radius: 8px;
+  background: #eef6ff;
+  color: #1355a5;
+  width: 39px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.hd-quantity-stepper > button:disabled {
+  cursor: not-allowed;
+  opacity: .4;
+}
+
+.hd-quantity-stepper > input {
+  min-width: 0;
+  width: 80px;
+  text-align: center;
+  flex: 1;
+}
+
+/* HITECH_DISPENSING_SAVED_SETTINGS_V2: clean inventory Edit / Save / Cancel controls */
+.hd-batch-line .hd-inventory-settings { flex: 1; min-width: 185px; display: flex; flex-direction: column; gap: 8px; border: 1px solid #d7e4f7; border-radius: 11px; padding: 11px; background: #fff; }
+.hd-batch-line .hd-inventory-settings .hd-inventory-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.hd-batch-line .hd-inventory-settings .hd-inventory-meta strong { font-size: 11px; color: #173b69; }
+.hd-batch-line .hd-inventory-settings .hd-inventory-meta button, .hd-batch-line .hd-inventory-settings .hd-inventory-actions button { padding: 6px 10px; border: 1px solid #bed6f5; border-radius: 8px; background: #edf6ff; color: #1153a2; cursor: pointer; font-size: 11px; font-weight: 700; }
+.hd-batch-line .hd-inventory-settings .hd-inventory-meta button:disabled, .hd-batch-line .hd-inventory-settings .hd-inventory-actions button:disabled { opacity: .5; cursor: not-allowed; }
+.hd-batch-line .hd-inventory-settings .hd-inventory-actions { display: flex; gap: 7px; flex-wrap: wrap; }
+.hd-batch-line .hd-inventory-settings .hd-inventory-actions .hd-save-settings { background: #1168de; color: white; border-color: #1168de; }
+.hd-batch-line .hd-inventory-settings .hd-inventory-fields { display: grid; grid-template-columns: repeat(2, minmax(120px,1fr)); gap: 8px; }
+.hd-batch-line .hd-inventory-settings .hd-inventory-fields label { display: flex; flex-direction: column; gap: 5px; font-size: 11px; color: #23466f; font-weight: 700; }
+.hd-batch-line .hd-inventory-settings input { box-sizing: border-box; min-width: 0; width: 100%; height: 36px; border: 1px solid #bdd3ee; border-radius: 8px; padding: 6px 8px; color: #123b6a; background: white; }
+.hd-batch-line .hd-inventory-settings .hd-inventory-values { display: grid; grid-template-columns: repeat(2, minmax(110px,1fr)); gap: 8px; }
+.hd-batch-line .hd-inventory-settings .hd-inventory-values span { min-width: 0; padding: 4px; border: none; background: none; font-size: 11px; color: #607c9f; }
+.hd-batch-line .hd-inventory-settings .hd-inventory-values b { display: block; margin-top: 4px; color: #0c3262; font-size: 13px; }
+.hd-batch-line .hd-inventory-settings .hd-inventory-error { color: #b82d44; font-size: 11px; }
+.hd-batch-line .hd-inventory-settings .hd-inventory-ok { color: #14875e; font-size: 10px; }
+@media (max-width: 700px) { .hd-batch-line .hd-inventory-settings .hd-inventory-fields { grid-template-columns: 1fr; } }
+
+/* HITECH_STEP60B: Super Admin-only cancellation action */
+.hd-cancel-dispensing { color: #a52d37; border-color: #efd0d3; background: #fff; white-space: nowrap; }
+.hd-cancel-dispensing:hover { background: #fff4f4; transform: translateY(-2px); box-shadow: 0 8px 18px rgba(102, 31, 39, .12); }
+.hd-cancel-overlay { position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center; padding: 18px; background: rgba(9,25,54,.6); }
+.hd-cancel-dialog { width: min(100%, 460px); background: #fff; color: #16345b; border-radius: 16px; padding: 20px; box-shadow: 0 25px 65px rgba(8,31,67,.27); display: grid; gap: 10px; }
+.hd-cancel-dialog h2 { display: flex; align-items: center; gap: 9px; margin: 0; font-size: 18px; }
+.hd-cancel-dialog p { margin: 0; font-size: 13px; line-height: 1.6; }
+.hd-cancel-warning { background: #fff3ed; border: 1px solid #f4d7c7; padding: 10px; border-radius: 8px; }
+.hd-cancel-dialog label { font-size: 12px; font-weight: 650; }
+.hd-cancel-dialog textarea { width: 100%; resize: vertical; border-radius: 8px; border: 1px solid #c8d8eb; padding: 10px; font: inherit; }
+.hd-cancel-check { display: flex; gap: 9px; align-items: flex-start; line-height: 1.5; }
+.hd-cancel-check input { margin-top: 3px; }
+.hd-cancel-actions { display: flex; justify-content: flex-end; gap: 10px; }
+.hd-cancel-confirm { color: #fff; background: #a62a34; border: 1px solid #a62a34; }
+.hd-cancel-confirm:disabled { opacity: .55; cursor: not-allowed; }
+@media (max-width: 560px) { .hd-cancel-dialog { padding: 16px; } }

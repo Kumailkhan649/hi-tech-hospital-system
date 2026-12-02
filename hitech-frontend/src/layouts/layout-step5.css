@@ -1,0 +1,519 @@
+
+
+.hitech-shell {
+  --ht5-surface: #fff;
+  --ht5-ink: #102746;
+  --ht5-muted: #607994;
+  --ht5-line: #e3ecf7;
+  --ht5-page: #edf4fb;
+
+--ht5-popover-shadow:
+    0 20px 50px rgba(10, 38, 75, 0.17);
+
+background: var(--ht5-page);
+}
+
+.hitech-shell
+.hitech-sidebar-container
+.sidebar-v2 {
+  background: linear-gradient(
+    158deg,
+    #123c5e 0%,
+    #0c2b49 46%,
+    #081f37 100%
+  );
+
+box-shadow:
+    5px 0 22px rgba(5, 35, 76, 0.12);
+}
+
+.hitech-shell .sidebar-v2-brand {
+  position: relative;
+  padding: 22px 17px 19px;
+
+border-bottom:
+    1px solid rgba(255, 255, 255, 0.09);
+}
+
+.hitech-shell .sidebar-v2-brand img {
+  border: 2px solid rgba(255, 255, 255, 0.88);
+  border-radius: 50%;
+
+box-shadow:
+    0 4px 13px rgba(52, 172, 255, 0.28);
+}
+
+.hitech-shell .sidebar-v2-tagline {
+  color: #b4cde5;
+}
+
+.hitech-shell .sidebar-v2-nav {
+  padding: 16px 12px 14px;
+
+scrollbar-color:
+    rgba(179, 212, 243, 0.35) transparent;
+
+scrollbar-width: thin;
+}
+
+.hitech-shell .sidebar-v2-link {
+  position: relative;
+
+min-height: 42px;
+  margin-bottom: 4px;
+
+border-radius: 11px;
+  color: #bdd2e8;
+  font-size: 13px;
+
+transform-origin: left center;
+
+transition:
+    background 0.22s ease,
+    color 0.22s ease,
+    transform 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+.hitech-shell .sidebar-v2-link:hover {
+  color: #fff;
+  background: rgba(86, 155, 232, 0.17);
+
+transform:
+    perspective(420px)
+    translateX(4px)
+    rotateY(-3deg);
+}
+
+.hitech-shell .sidebar-v2-link.active {
+  color: #fff;
+
+background: linear-gradient(
+    115deg,
+    #1668d8,
+    #174785
+  );
+
+box-shadow:
+    0 8px 22px rgba(0, 93, 204, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.13);
+}
+
+.hitech-shell .sidebar-v2-link.active::before {
+  content: '';
+
+position: absolute;
+  left: 0;
+  top: 22%;
+
+height: 56%;
+  width: 3px;
+
+border-radius: 0 4px 4px 0;
+
+background: #5fddff;
+  box-shadow: 0 0 12px #58caff;
+}
+
+.hitech-shell .sidebar-v2-link.active svg {
+  filter: drop-shadow(
+    0 0 4px rgba(255, 255, 255, 0.3)
+  );
+}
+
+.hitech-shell .sidebar-v2-help {
+  border:
+    1px solid rgba(161, 210, 247, 0.10);
+
+background: linear-gradient(
+    145deg,
+    rgba(111, 170, 229, 0.15),
+    rgba(111, 170, 229, 0.07)
+  );
+
+box-shadow:
+    0 8px 24px rgba(0, 0, 0, 0.10);
+}
+
+.hitech-shell .hitech-header {
+  background: rgba(247, 250, 255, 0.94);
+
+border-bottom:
+    1px solid var(--ht5-line);
+
+backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.hitech-shell .hitech-header .topbar-v2 {
+  height: 70px;
+  min-height: 70px;
+
+gap: 14px;
+  background: transparent;
+}
+
+.ht5-topbar {
+  color: var(--ht5-ink);
+}
+
+.ht5-topbar-spacer {
+  flex: 1 1 auto;
+  min-width: 4px;
+}
+
+.ht5-search-wrap {
+  flex: 0 1 540px;
+  min-width: 0;
+}
+
+.hitech-shell .ht5-search-wrap input {
+  width: 100%;
+  height: 42px;
+
+padding: 10px 77px 10px 42px;
+
+border:
+    1px solid var(--ht5-line);
+
+border-radius: 13px;
+
+background: var(--ht5-surface);
+  color: var(--ht5-ink);
+
+font-size: 13px;
+
+box-shadow:
+    0 4px 15px rgba(23, 68, 122, 0.04);
+}
+
+.hitech-shell .ht5-search-wrap input:focus {
+  border-color: #6fa6fd;
+
+box-shadow:
+    0 0 0 3px rgba(35, 119, 235, 0.12);
+}
+
+.hitech-shell
+.ht5-search-wrap input::placeholder {
+  color: var(--ht5-muted);
+}
+
+.ht5-search-key {
+  position: absolute;
+
+right: 11px;
+  top: 50%;
+
+transform: translateY(-50%);
+
+padding: 5px 7px;
+
+border:
+    1px solid var(--ht5-line);
+
+border-radius: 7px;
+
+background: var(--ht5-page);
+  color: var(--ht5-muted);
+
+font-size: 11px;
+  white-space: nowrap;
+
+pointer-events: none;
+}
+
+.hitech-shell .ht5-bell {
+  width: 39px;
+  height: 39px;
+
+color: var(--ht5-ink);
+  background: var(--ht5-surface);
+
+border: 1px solid var(--ht5-line);
+
+transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.ht5-bell:hover {
+  transform: translateY(-2px);
+
+box-shadow:
+    0 8px 18px rgba(17, 69, 125, 0.12);
+}
+
+.ht5-popover-anchor {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.ht5-user-button {
+  display: flex;
+  align-items: center;
+
+gap: 10px;
+
+padding: 4px 8px 4px 2px;
+
+border: 0;
+  border-radius: 12px;
+
+background: transparent;
+  color: var(--ht5-ink);
+
+text-align: left;
+  cursor: pointer;
+}
+
+.ht5-user-button:hover {
+  background: rgba(55, 130, 221, 0.07);
+}
+
+.hitech-shell
+.ht5-user-button
+.topbar-v2-avatar {
+  width: 39px;
+  height: 39px;
+
+background: linear-gradient(
+    135deg,
+    #0758ab,
+    #0b294e
+  );
+}
+
+.ht5-user-details {
+  display: flex;
+  flex-direction: column;
+
+gap: 3px;
+  min-width: 0;
+}
+
+.ht5-user-details strong {
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.1;
+
+max-width: 170px;
+
+overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.ht5-user-details small {
+  font-size: 11px;
+  color: var(--ht5-muted);
+
+text-transform: capitalize;
+}
+
+.ht5-chevron {
+  color: var(--ht5-muted);
+
+transition: transform 0.2s ease;
+}
+
+.ht5-chevron.is-open {
+  transform: rotate(180deg);
+}
+
+.ht5-popover {
+  position: absolute;
+
+top: calc(100% + 12px);
+  right: 0;
+
+z-index: 1100;
+
+width: min(310px, calc(100vw - 24px));
+
+overflow: hidden;
+
+border: 1px solid var(--ht5-line);
+  border-radius: 14px;
+
+background: var(--ht5-surface);
+  color: var(--ht5-ink);
+
+box-shadow: var(--ht5-popover-shadow);
+}
+
+.ht5-search-results {
+  left: 0;
+  right: auto;
+
+width: min(410px, calc(100vw - 30px));
+}
+
+.ht5-popover-title {
+  padding: 13px 15px 9px;
+
+color: var(--ht5-muted);
+
+font-size: 11px;
+  font-weight: 800;
+
+text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+
+.ht5-search-result,
+.ht5-menu-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+gap: 10px;
+
+width: 100%;
+  padding: 11px 15px;
+
+border: none;
+  background: transparent;
+
+color: var(--ht5-ink);
+  font-size: 13px;
+
+text-align: left;
+  text-decoration: none;
+
+cursor: pointer;
+}
+
+.ht5-search-result:hover,
+.ht5-menu-item:hover {
+  color: #2285fa;
+  background: rgba(44, 120, 233, 0.09);
+}
+
+.ht5-popover-foot {
+  border-top: 1px solid var(--ht5-line);
+
+padding: 10px 14px;
+
+color: var(--ht5-muted);
+  font-size: 10px;
+}
+
+.ht5-empty {
+  padding: 10px 15px 18px;
+  margin: 0;
+
+color: var(--ht5-muted);
+
+font-size: 12px;
+  line-height: 1.5;
+}
+
+.ht5-profile-heading {
+  display: flex;
+  flex-direction: column;
+
+gap: 5px;
+
+padding: 16px;
+
+border-bottom: 1px solid var(--ht5-line);
+}
+
+.ht5-profile-heading strong {
+  font-size: 13px;
+}
+
+.ht5-profile-heading span {
+  font-size: 11px;
+  color: var(--ht5-muted);
+
+text-transform: capitalize;
+}
+
+.ht5-menu-item {
+  justify-content: flex-start;
+}
+
+.ht5-logout {
+  border-top: 1px solid var(--ht5-line);
+  color: #e05262;
+}
+
+.ht5-logout:hover {
+  color: #ff7786;
+}
+
+.ht5-user-button:focus-visible,
+.ht5-bell:focus-visible,
+.ht5-search-result:focus-visible,
+.ht5-menu-item:focus-visible,
+.hitech-shell .sidebar-v2-link:focus-visible {
+  outline: 2px solid #49a6ff;
+  outline-offset: 3px;
+}
+
+@media (max-width: 991.98px) {
+  .hitech-shell
+  .hitech-header .topbar-v2 {
+    padding: 0 12px;
+    gap: 9px;
+  }
+
+.ht5-search-wrap {
+    flex: 1 1 auto;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .hitech-shell
+  .hitech-header .topbar-v2 {
+    padding: 0 8px;
+    gap: 6px;
+  }
+
+.ht5-search-key,
+  .ht5-user-details {
+    display: none;
+  }
+
+.hitech-shell .ht5-search-wrap input {
+    padding-right: 10px;
+    font-size: 12px;
+  }
+
+.ht5-user-button {
+    padding: 0 2px;
+    gap: 3px;
+  }
+
+.ht5-chevron {
+    display: none;
+  }
+
+.hitech-shell
+  .ht5-user-button .topbar-v2-avatar,
+  .hitech-shell .ht5-bell {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+@media (hover: none),
+(prefers-reduced-motion: reduce) {
+  .hitech-shell .sidebar-v2-link:hover,
+  .ht5-bell:hover {
+    transform: none;
+  }
+
+.ht5-bell,
+  .hitech-shell .sidebar-v2-link {
+    transition: none;
+  }
+}
+
+@media print {
+  .ht5-popover {
+    display: none !important;
+  }
+}
